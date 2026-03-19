@@ -61,6 +61,6 @@ The game has been published on GameJolt:https://gamejolt.com/games/Break_the_bat
 
 and taptap:https://www.taptap.cn/app/785818?os=pc
 
-爱发电支持:https://afdian.com/a/j1506584510
+爱发电支持:https://ifdian.net/a/j1506584510
 
 thanks for your download and have fun!!!   j435
