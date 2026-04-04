@@ -1,0 +1,393 @@
+{
+    "asset": {
+        "version": "2.0",
+        "generator": "Open Asset Import Library (assimp v3.1.118612264)"
+    },
+    "accessors": [
+        {
+            "bufferView": 0,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 608,
+            "type": "VEC3",
+            "max": [
+                1.0,
+                1.0000001192092896,
+                0.9999998807907105
+            ],
+            "min": [
+                -1.0,
+                -1.0000001192092896,
+                -0.9999998807907105
+            ]
+        },
+        {
+            "bufferView": 1,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 608,
+            "type": "VEC3",
+            "max": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "min": [
+                -1.0,
+                -1.0,
+                -1.0
+            ]
+        },
+        {
+            "bufferView": 2,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 608,
+            "type": "VEC4",
+            "max": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "min": [
+                -0.999555766582489,
+                -0.9996243715286255,
+                -0.9999997019767761,
+                -0.999555766582489
+            ]
+        },
+        {
+            "bufferView": 3,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 608,
+            "type": "VEC2",
+            "max": [
+                0.9891211986541748,
+                0.9607480764389038
+            ],
+            "min": [
+                0.010878890752792359,
+                0.04129517078399658
+            ]
+        },
+        {
+            "bufferView": 4,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 608,
+            "type": "VEC2",
+            "max": [
+                1.0000001192092896,
+                1.0
+            ],
+            "min": [
+                0.0,
+                -1.1920928955078126e-7
+            ]
+        },
+        {
+            "bufferView": 5,
+            "byteOffset": 0,
+            "componentType": 5123,
+            "count": 1296,
+            "type": "SCALAR",
+            "max": [
+                607.0
+            ],
+            "min": [
+                0.0
+            ]
+        },
+        {
+            "bufferView": 6,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 134,
+            "type": "VEC3",
+            "max": [
+                0.04438198730349541,
+                0.8815995454788208,
+                0.3527602255344391
+            ],
+            "min": [
+                -0.04438198730349541,
+                -0.8815993666648865,
+                -0.35694292187690737
+            ]
+        },
+        {
+            "bufferView": 7,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 134,
+            "type": "VEC3",
+            "max": [
+                0.0000019437090941210046,
+                1.0,
+                6.381878847605549e-7
+            ],
+            "min": [
+                -0.0000019437090941210046,
+                -1.0,
+                -0.0000063952820710255768
+            ]
+        },
+        {
+            "bufferView": 8,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 134,
+            "type": "VEC4",
+            "max": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "min": [
+                -0.9999390840530396,
+                -0.9993937611579895,
+                -0.9996380805969238,
+                -0.9999390840530396
+            ]
+        },
+        {
+            "bufferView": 9,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 134,
+            "type": "VEC2",
+            "max": [
+                0.8241543769836426,
+                0.9657524824142456
+            ],
+            "min": [
+                0.17552530765533448,
+                0.03629422187805176
+            ]
+        },
+        {
+            "bufferView": 10,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 134,
+            "type": "VEC2",
+            "max": [
+                1.0000001192092896,
+                1.0
+            ],
+            "min": [
+                0.0,
+                -1.1920928955078126e-7
+            ]
+        },
+        {
+            "bufferView": 11,
+            "byteOffset": 0,
+            "componentType": 5123,
+            "count": 240,
+            "type": "SCALAR",
+            "max": [
+                133.0
+            ],
+            "min": [
+                0.0
+            ]
+        }
+    ],
+    "buffers": [
+        {
+            "byteLength": 44624,
+            "uri": "ammo_box.bin"
+        }
+    ],
+    "bufferViews": [
+        {
+            "buffer": 0,
+            "byteOffset": 0,
+            "byteLength": 7296,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 7296,
+            "byteLength": 7296,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 14592,
+            "byteLength": 9728,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 24320,
+            "byteLength": 4864,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 29184,
+            "byteLength": 4864,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 34048,
+            "byteLength": 2592,
+            "target": 34963
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 36640,
+            "byteLength": 1608,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 38248,
+            "byteLength": 1608,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 39856,
+            "byteLength": 2144,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 42000,
+            "byteLength": 1072,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 43072,
+            "byteLength": 1072,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 44144,
+            "byteLength": 480,
+            "target": 34963
+        }
+    ],
+    "materials": [
+        {
+            "name": "ammo_box",
+            "pbrMetallicRoughness": {
+                "baseColorFactor": [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1.0
+                ],
+                "metallicFactor": 0.0
+            }
+        },
+        {
+            "name": "light",
+            "pbrMetallicRoughness": {
+                "baseColorFactor": [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1.0
+                ],
+                "metallicFactor": 0.0
+            }
+        }
+    ],
+    "meshes": [
+        {
+            "name": "ammo_box",
+            "primitives": [
+                {
+                    "mode": 4,
+                    "material": 0,
+                    "indices": 5,
+                    "attributes": {
+                        "POSITION": 0,
+                        "NORMAL": 1,
+                        "TANGENT": 2,
+                        "TEXCOORD_0": 3,
+                        "TEXCOORD_1": 4
+                    }
+                },
+                {
+                    "mode": 4,
+                    "material": 1,
+                    "indices": 11,
+                    "attributes": {
+                        "POSITION": 6,
+                        "NORMAL": 7,
+                        "TANGENT": 8,
+                        "TEXCOORD_0": 9,
+                        "TEXCOORD_1": 10
+                    }
+                }
+            ]
+        }
+    ],
+    "nodes": [
+        {
+            "name": "RootNode",
+            "matrix": [
+                0.009999999776482582,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.009999999776482582,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.009999999776482582,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "children": [
+                1
+            ]
+        },
+        {
+            "name": "ammo_box",
+            "matrix": [
+                141.4515380859375,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -0.000023045380658004434,
+                -141.4515380859375,
+                0.0,
+                0.0,
+                97.28964233398438,
+                -0.000015850495401537047,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "mesh": 0
+        }
+    ],
+    "scenes": [
+        {
+            "nodes": [
+                0
+            ]
+        }
+    ],
+    "scene": 0
+}
