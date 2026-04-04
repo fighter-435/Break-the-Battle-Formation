@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://oyto4rkelptg"
 path.s3tc="res://.godot/imported/hanele2_Normal_OpenGL.png-ba04387009576f6002f9011fe0b58664.s3tc.ctex"
+path.etc2="res://.godot/imported/hanele2_Normal_OpenGL.png-ba04387009576f6002f9011fe0b58664.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/sword/hanele2_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/hanele2_Normal_OpenGL.png-ba04387009576f6002f9011fe0b58664.s3tc.ctex"]
+dest_files=["res://.godot/imported/hanele2_Normal_OpenGL.png-ba04387009576f6002f9011fe0b58664.s3tc.ctex", "res://.godot/imported/hanele2_Normal_OpenGL.png-ba04387009576f6002f9011fe0b58664.etc2.ctex"]
 
 [params]
 

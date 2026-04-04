@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d26cqx6ac23vw"]
+
+[ext_resource type="Texture2D" uid="uid://lbr1onke3p3e" path="res://assets/zombies/zombie1/256/middleage_asian_male_Base_color.png" id="1_bh5ka"]
+[ext_resource type="Texture2D" uid="uid://0jx0s0h7muum" path="res://assets/zombies/zombie1/256/middleage_asian_male_Metallic.png" id="2_ayb5o"]
+[ext_resource type="Texture2D" uid="uid://bjd0jyddpqued" path="res://assets/zombies/zombie1/256/middleage_asian_male_Normal_DirectX.png" id="3_1nleq"]
+[ext_resource type="Texture2D" uid="uid://emx04hih2iwl" path="res://assets/zombies/zombie1/256/middleage_asian_male_Roughness.png" id="4_85rxr"]
+
+[resource]
+albedo_texture = ExtResource("1_bh5ka")
+metallic = 1.0
+metallic_texture = ExtResource("2_ayb5o")
+roughness_texture = ExtResource("4_85rxr")
+normal_enabled = true
+normal_texture = ExtResource("3_1nleq")
+anisotropy_enabled = true

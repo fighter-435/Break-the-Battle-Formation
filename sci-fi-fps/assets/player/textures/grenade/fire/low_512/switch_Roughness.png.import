@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c3jkbvlmwvlsl"
 path.s3tc="res://.godot/imported/switch_Roughness.png-a5313e9cfe636b3e006e3cc10c306a0c.s3tc.ctex"
+path.etc2="res://.godot/imported/switch_Roughness.png-a5313e9cfe636b3e006e3cc10c306a0c.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/grenade/fire/low_512/switch_Roughness.png"
-dest_files=["res://.godot/imported/switch_Roughness.png-a5313e9cfe636b3e006e3cc10c306a0c.s3tc.ctex"]
+dest_files=["res://.godot/imported/switch_Roughness.png-a5313e9cfe636b3e006e3cc10c306a0c.s3tc.ctex", "res://.godot/imported/switch_Roughness.png-a5313e9cfe636b3e006e3cc10c306a0c.etc2.ctex"]
 
 [params]
 

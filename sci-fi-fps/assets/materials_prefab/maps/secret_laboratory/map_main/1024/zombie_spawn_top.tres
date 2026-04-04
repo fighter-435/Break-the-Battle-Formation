@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b2okswokcsj5j"]
+
+[ext_resource type="Texture2D" uid="uid://884co747tkhc" path="res://assets/scenes/secret_laboratory/map_main/1024/zombie_spawn_top_Base_color.png" id="1_25cp4"]
+[ext_resource type="Texture2D" uid="uid://b4tmwi76pwcy5" path="res://assets/scenes/secret_laboratory/map_main/1024/zombie_spawn_top_Metallic.png" id="2_xxjmo"]
+[ext_resource type="Texture2D" uid="uid://di84jq2gyj0wp" path="res://assets/scenes/secret_laboratory/map_main/1024/zombie_spawn_top_Normal_OpenGL.png" id="3_1wdyy"]
+[ext_resource type="Texture2D" uid="uid://eo1xwmjajqh6" path="res://assets/scenes/secret_laboratory/map_main/1024/zombie_spawn_top_Roughness.png" id="4_fbyel"]
+
+[resource]
+albedo_texture = ExtResource("1_25cp4")
+metallic = 1.0
+metallic_texture = ExtResource("2_xxjmo")
+roughness_texture = ExtResource("4_fbyel")
+normal_enabled = true
+normal_texture = ExtResource("3_1wdyy")
+clearcoat_enabled = true

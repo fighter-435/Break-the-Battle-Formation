@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b2p12lqi1s7lp"
 path.s3tc="res://.godot/imported/sword_Base_color.png-f1fe4798c5c51b9246c61b23d8ad69a9.s3tc.ctex"
+path.etc2="res://.godot/imported/sword_Base_color.png-f1fe4798c5c51b9246c61b23d8ad69a9.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/sword/sword_Base_color.png"
-dest_files=["res://.godot/imported/sword_Base_color.png-f1fe4798c5c51b9246c61b23d8ad69a9.s3tc.ctex"]
+dest_files=["res://.godot/imported/sword_Base_color.png-f1fe4798c5c51b9246c61b23d8ad69a9.s3tc.ctex", "res://.godot/imported/sword_Base_color.png-f1fe4798c5c51b9246c61b23d8ad69a9.etc2.ctex"]
 
 [params]
 

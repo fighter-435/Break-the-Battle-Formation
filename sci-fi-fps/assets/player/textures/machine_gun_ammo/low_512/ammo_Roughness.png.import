@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://ubx5kavckk5x"
 path.s3tc="res://.godot/imported/ammo_Roughness.png-c9ff8703a282087995f2c1b988da366a.s3tc.ctex"
+path.etc2="res://.godot/imported/ammo_Roughness.png-c9ff8703a282087995f2c1b988da366a.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/machine_gun_ammo/low_512/ammo_Roughness.png"
-dest_files=["res://.godot/imported/ammo_Roughness.png-c9ff8703a282087995f2c1b988da366a.s3tc.ctex"]
+dest_files=["res://.godot/imported/ammo_Roughness.png-c9ff8703a282087995f2c1b988da366a.s3tc.ctex", "res://.godot/imported/ammo_Roughness.png-c9ff8703a282087995f2c1b988da366a.etc2.ctex"]
 
 [params]
 

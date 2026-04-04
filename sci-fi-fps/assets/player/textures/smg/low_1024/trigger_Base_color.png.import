@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://botnhmappirvu"
 path.s3tc="res://.godot/imported/trigger_Base_color.png-42039af3efa73a51d40fd18c4dfb63ee.s3tc.ctex"
+path.etc2="res://.godot/imported/trigger_Base_color.png-42039af3efa73a51d40fd18c4dfb63ee.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/smg/low_1024/trigger_Base_color.png"
-dest_files=["res://.godot/imported/trigger_Base_color.png-42039af3efa73a51d40fd18c4dfb63ee.s3tc.ctex"]
+dest_files=["res://.godot/imported/trigger_Base_color.png-42039af3efa73a51d40fd18c4dfb63ee.s3tc.ctex", "res://.godot/imported/trigger_Base_color.png-42039af3efa73a51d40fd18c4dfb63ee.etc2.ctex"]
 
 [params]
 

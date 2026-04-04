@@ -983,7 +983,7 @@ mesh = SubResource("QuadMesh_4ocna")
 surface_material_override/0 = SubResource("StandardMaterial3D_fo3kb")
 
 [node name="RP2" type="MeshInstance3D" parent="gun_main/sight" unique_id=673660064]
-transform = Transform3D(0.217984, 0, 0, 0, -6.35226e-09, 0.196186, 0, -0.145323, -8.57555e-09, 0, 0.51152, -0.312207)
+transform = Transform3D(0.113, 0, 0, 0, -3.2783543e-09, 0.102, 0, -0.075, -4.4585615e-09, 0, 0.51152, -0.312207)
 mesh = SubResource("QuadMesh_4ocna")
 surface_material_override/0 = SubResource("StandardMaterial3D_soomu")
 

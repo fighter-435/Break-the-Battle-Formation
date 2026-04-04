@@ -179,14 +179,130 @@ func _ready() -> void:
 	#using_weapon=["rifle","pistol","smg","sniper","shotgun","machine_gun"].pick_random()
 	if player_type=="rifle_man":
 		using_weapon="rifle"
+		#$Skeleton/Skeleton3D/right_hand/rifle.queue_free()
+		$Skeleton/Skeleton3D/right_hand/smg.queue_free()
+		$Skeleton/Skeleton3D/right_hand/sniper.queue_free()
+		$Skeleton/Skeleton3D/right_hand/shotgun.queue_free()
+		$Skeleton/Skeleton3D/right_hand/machine_gun.queue_free()
+		
+		#$Skeleton/Skeleton3D/left_hand/rifle1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/smg1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/sniper1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/machine_gun_mag_3rd.queue_free()
+		$Skeleton/Skeleton3D/thumb_left/shotgun_ammo_model_3rd.queue_free()
+		
+		#$hero_anim_1st_all_weapons.rifle_model.queue_free()
+		$hero_anim_1st_all_weapons.smg_model.queue_free()
+		$hero_anim_1st_all_weapons.sniper_model.queue_free()
+		$hero_anim_1st_all_weapons.shotgun_model.queue_free()
+		$hero_anim_1st_all_weapons.machine_gun_model.queue_free()
+		
+		#$hero_anim_1st_all_weapons.rifle_mag_model.queue_free()
+		$hero_anim_1st_all_weapons.smg_mag_model.queue_free()
+		$hero_anim_1st_all_weapons.sniper_mag_model.queue_free()
+		$hero_anim_1st_all_weapons.shotgun_mag_model.queue_free()
+		$hero_anim_1st_all_weapons.machine_gun_mag_model.queue_free()
 	if player_type=="smg_man":
 		using_weapon="smg"
+		$Skeleton/Skeleton3D/right_hand/rifle.queue_free()
+		#$Skeleton/Skeleton3D/right_hand/smg.queue_free()
+		$Skeleton/Skeleton3D/right_hand/sniper.queue_free()
+		$Skeleton/Skeleton3D/right_hand/shotgun.queue_free()
+		$Skeleton/Skeleton3D/right_hand/machine_gun.queue_free()
+		
+		$Skeleton/Skeleton3D/left_hand/rifle1_mag.queue_free()
+		#$Skeleton/Skeleton3D/left_hand/smg1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/sniper1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/machine_gun_mag_3rd.queue_free()
+		$Skeleton/Skeleton3D/thumb_left/shotgun_ammo_model_3rd.queue_free()
+		
+		$hero_anim_1st_all_weapons.rifle_model.queue_free()
+		#$hero_anim_1st_all_weapons.smg_model.queue_free()
+		$hero_anim_1st_all_weapons.sniper_model.queue_free()
+		$hero_anim_1st_all_weapons.shotgun_model.queue_free()
+		$hero_anim_1st_all_weapons.machine_gun_model.queue_free()
+		
+		$hero_anim_1st_all_weapons.rifle_mag_model.queue_free()
+		#$hero_anim_1st_all_weapons.smg_mag_model.queue_free()
+		$hero_anim_1st_all_weapons.sniper_mag_model.queue_free()
+		$hero_anim_1st_all_weapons.shotgun_mag_model.queue_free()
+		$hero_anim_1st_all_weapons.machine_gun_mag_model.queue_free()
 	if player_type=="shotgun_man":
 		using_weapon="shotgun"
+		$Skeleton/Skeleton3D/right_hand/rifle.queue_free()
+		$Skeleton/Skeleton3D/right_hand/smg.queue_free()
+		$Skeleton/Skeleton3D/right_hand/sniper.queue_free()
+		#$Skeleton/Skeleton3D/right_hand/shotgun.queue_free()
+		$Skeleton/Skeleton3D/right_hand/machine_gun.queue_free()
+		
+		$Skeleton/Skeleton3D/left_hand/rifle1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/smg1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/sniper1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/machine_gun_mag_3rd.queue_free()
+		#$Skeleton/Skeleton3D/thumb_left/shotgun_ammo_model_3rd.queue_free()
+		
+		$hero_anim_1st_all_weapons.rifle_model.queue_free()
+		$hero_anim_1st_all_weapons.smg_model.queue_free()
+		$hero_anim_1st_all_weapons.sniper_model.queue_free()
+		#$hero_anim_1st_all_weapons.shotgun_model.queue_free()
+		$hero_anim_1st_all_weapons.machine_gun_model.queue_free()
+		
+		$hero_anim_1st_all_weapons.rifle_mag_model.queue_free()
+		$hero_anim_1st_all_weapons.smg_mag_model.queue_free()
+		$hero_anim_1st_all_weapons.sniper_mag_model.queue_free()
+		#$hero_anim_1st_all_weapons.shotgun_mag_model.queue_free()
+		$hero_anim_1st_all_weapons.machine_gun_mag_model.queue_free()
 	if player_type=="sniper_man":
 		using_weapon="sniper"
+		$Skeleton/Skeleton3D/right_hand/rifle.queue_free()
+		$Skeleton/Skeleton3D/right_hand/smg.queue_free()
+		#$Skeleton/Skeleton3D/right_hand/sniper.queue_free()
+		$Skeleton/Skeleton3D/right_hand/shotgun.queue_free()
+		$Skeleton/Skeleton3D/right_hand/machine_gun.queue_free()
+		
+		$Skeleton/Skeleton3D/left_hand/rifle1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/smg1_mag.queue_free()
+		#$Skeleton/Skeleton3D/left_hand/sniper1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/machine_gun_mag_3rd.queue_free()
+		$Skeleton/Skeleton3D/thumb_left/shotgun_ammo_model_3rd.queue_free()
+		
+		$hero_anim_1st_all_weapons.rifle_model.queue_free()
+		$hero_anim_1st_all_weapons.smg_model.queue_free()
+		#$hero_anim_1st_all_weapons.sniper_model.queue_free()
+		$hero_anim_1st_all_weapons.shotgun_model.queue_free()
+		$hero_anim_1st_all_weapons.machine_gun_model.queue_free()
+		
+		$hero_anim_1st_all_weapons.rifle_mag_model.queue_free()
+		$hero_anim_1st_all_weapons.smg_mag_model.queue_free()
+		#$hero_anim_1st_all_weapons.sniper_mag_model.queue_free()
+		$hero_anim_1st_all_weapons.shotgun_mag_model.queue_free()
+		$hero_anim_1st_all_weapons.machine_gun_mag_model.queue_free()
 	if player_type=="machine_gun_man":
 		using_weapon="machine_gun"
+		$Skeleton/Skeleton3D/right_hand/rifle.queue_free()
+		$Skeleton/Skeleton3D/right_hand/smg.queue_free()
+		$Skeleton/Skeleton3D/right_hand/sniper.queue_free()
+		$Skeleton/Skeleton3D/right_hand/shotgun.queue_free()
+		#$Skeleton/Skeleton3D/right_hand/machine_gun.queue_free()
+		
+		$Skeleton/Skeleton3D/left_hand/rifle1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/smg1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/sniper1_mag.queue_free()
+		#$Skeleton/Skeleton3D/left_hand/machine_gun_mag_3rd.queue_free()
+		$Skeleton/Skeleton3D/thumb_left/shotgun_ammo_model_3rd.queue_free()
+		
+		$hero_anim_1st_all_weapons.rifle_model.queue_free()
+		$hero_anim_1st_all_weapons.smg_model.queue_free()
+		$hero_anim_1st_all_weapons.sniper_model.queue_free()
+		$hero_anim_1st_all_weapons.shotgun_model.queue_free()
+		#$hero_anim_1st_all_weapons.machine_gun_model.queue_free()
+		
+		$hero_anim_1st_all_weapons.rifle_mag_model.queue_free()
+		$hero_anim_1st_all_weapons.smg_mag_model.queue_free()
+		$hero_anim_1st_all_weapons.sniper_mag_model.queue_free()
+		$hero_anim_1st_all_weapons.shotgun_mag_model.queue_free()
+		#$hero_anim_1st_all_weapons.machine_gun_mag_model.queue_free()
+	
 	
 	set_floor_snap_length(10)
 	rifle_model.player_master=self
@@ -454,6 +570,9 @@ func _physics_process(delta: float) -> void:
 	if scene_root.game_over==true:
 		control_lock=false
 	
+	if Main_Menu_Global.xbox_input_mode==true:
+		joy_turning()
+		joy_change_weapon_class()
 	player_input()
 	player_state_control()
 	player_move()
@@ -530,7 +649,52 @@ func _input(event: InputEvent) -> void:
 		else:
 			if event is InputEventMouseMotion:
 				$SpringArm3D.rotation_degrees.y-=event.relative.x*mouse_speed
-		
+				
+func joy_turning():
+	if control_lock:
+		if player_die==false:
+			self.rotation_degrees.y-=Input.get_vector("turn_left_xbox","turn_right_xbox","turn_up_xbox","turn_down_xbox").x*mouse_speed*20
+			$hero_anim_1st_all_weapons.rotation_degrees.x+=Input.get_vector("turn_left_xbox","turn_right_xbox","turn_up_xbox","turn_down_xbox").y*mouse_speed*20
+			$hero_anim_1st_all_weapons.rotation_degrees.x=clamp($hero_anim_1st_all_weapons.rotation_degrees.x,-70,70)
+			$recoil_force_handle.rotation_degrees=$hero_anim_1st_all_weapons.rotation_degrees
+		else:
+			$SpringArm3D.rotation_degrees.y-=Input.get_vector("turn_left_xbox","turn_right_xbox","turn_up_xbox","turn_down_xbox").x*mouse_speed*20
+
+var joy_class_id=1
+var joy_change_lock=false
+func joy_change_weapon_class():
+	if Input.is_action_pressed("change_weapon_class"):
+		if Input.is_action_just_pressed("change_weapon_xbox"):
+			if joy_class_id<5:
+				joy_class_id+=1
+				joy_change_lock=true
+			else:
+				joy_class_id=1
+				joy_change_lock=true
+		if joy_class_id==1:
+			$hero_anim_1st_all_weapons.joy_select_class_1()
+		elif joy_class_id==2:
+			$hero_anim_1st_all_weapons.joy_select_class_2()
+		elif joy_class_id==3:
+			$hero_anim_1st_all_weapons.joy_select_class_3()
+		elif joy_class_id==4:
+			$hero_anim_1st_all_weapons.joy_select_class_4()
+		elif joy_class_id==5:
+			$hero_anim_1st_all_weapons.joy_select_class_5()
+	else:
+		if joy_change_lock==true:
+			if joy_class_id==1:
+				set_weapon_type("rifle_man")
+			elif joy_class_id==2:
+				set_weapon_type("smg_man")
+			elif joy_class_id==3:
+				set_weapon_type("shotgun_man")
+			elif joy_class_id==4:
+				set_weapon_type("sniper_man")
+			elif joy_class_id==5:
+				set_weapon_type("machine_gun_man")
+			joy_change_lock=false
+	
 	
 #-------------------鼠标旋转-------------------------
 var player_state:String=""
@@ -807,7 +971,6 @@ func player_animation():
 						if semi_automatic_weapon_shot==false:
 							hand_state_1st_anim.travel(using_weapon+"_idle_shoot")
 							semi_automatic_weapon_shot=true
-							#Input.action_release("shoot")
 					else:
 						hand_state_1st_anim.travel(using_weapon+"_idle")
 				elif player_state=="aiming_fire":
@@ -1277,32 +1440,38 @@ var semi_automatic_weapon_shot:bool=false
 var rifle_current_ammos:int=30
 var rifle_current_max_ammos:int=30
 var rifle_ammos_needed:int=0
-var rifle_spare_ammos:int=360
+var rifle_spare_ammos:int=120
+var rifle_all_ammos:int=120
 
 var pistol_current_ammos:int=12
 var pistol_current_max_ammos:int=12
 var pistol_ammos_needed:int=0
-var pistol_spare_ammos:int=120
+var pistol_spare_ammos:int=72
+var pistol_all_ammos:int=72
 
 var smg_current_ammos:int=60
 var smg_current_max_ammos:int=60
 var smg_ammos_needed:int=0
-var smg_spare_ammos:int=1200
+var smg_spare_ammos:int=300
+var smg_all_ammos:int=300
 
 var sniper_current_ammos:int=4
 var sniper_current_max_ammos:int=4
 var sniper_ammos_needed:int=0
 var sniper_spare_ammos:int=32
+var sniper_all_ammos:int=32
 
 var shotgun_current_ammos:int=6
 var shotgun_current_max_ammos:int=6
 var shotgun_ammos_needed:int=0
-var shotgun_spare_ammos:int=120
+var shotgun_spare_ammos:int=36
+var shotgun_all_ammos:int=36
 
 var machine_gun_current_ammos:int=100
 var machine_gun_current_max_ammos:int=100
 var machine_gun_ammos_needed:int=0
-var machine_gun_spare_ammos:int=1200
+var machine_gun_spare_ammos:int=300
+var machine_gun_all_ammos:int=300
 
 var using_weapon_current_ammos:int=0
 var using_weapon_current_max_ammos:int=0
@@ -1375,30 +1544,6 @@ func player_weapons():
 					if player_state=="idle_moving"||player_state=="idle":
 						if using_weapon!="pistol":
 							using_weapon="pistol"
-			#if Input.is_action_just_pressed("weapon1"):
-				#if player_state=="idle_moving"||player_state=="idle":
-					#if using_weapon!="rifle":
-						#using_weapon="rifle"
-			#if Input.is_action_just_pressed("weapon2"):
-				#if player_state=="idle_moving"||player_state=="idle":
-					#if using_weapon!="pistol":
-						#using_weapon="pistol"
-			#if Input.is_action_just_pressed("weapon3"):
-				#if player_state=="idle_moving"||player_state=="idle":
-					#if using_weapon!="smg":
-						#using_weapon="smg"
-			#if Input.is_action_just_pressed("weapon4"):
-				#if player_state=="idle_moving"||player_state=="idle":
-					#if using_weapon!="sniper":
-						#using_weapon="sniper"
-			#if Input.is_action_just_pressed("weapon5"):
-				#if player_state=="idle_moving"||player_state=="idle":
-					#if using_weapon!="shotgun":
-						#using_weapon="shotgun"
-			#if Input.is_action_just_pressed("weapon6"):
-				#if player_state=="idle_moving"||player_state=="idle":
-					#if using_weapon!="machine_gun":
-						#using_weapon="machine_gun"
 						
 						
 	#---------ammos-------------
@@ -1542,146 +1687,31 @@ func player_weapons():
 	if using_weapon=="rifle":
 		full_automatic_weapon=true
 		semi_automatic_weapon=false
-		if Input.is_action_pressed("aiming"):
-			#$hero_anim_1st_all_weapons.rifle_crosshair_ui.visible=false
-			pass
-		else:
-			#$hero_anim_1st_all_weapons.rifle_crosshair_ui.visible=true
-			pass
-		#$hero_anim_1st_all_weapons.rifle_icon_ui.visible=true
-		
-		#$hero_anim_1st_all_weapons.pistol_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.pistol_icon_ui.visible=false
-		
-		#$hero_anim_1st_all_weapons.smg_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.smg_icon_ui.visible=false
-		
-		#$hero_anim_1st_all_weapons.sniper_icon_ui.visible=false
-		
-		#$hero_anim_1st_all_weapons.shotgun_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.shotgun_icon_ui.visible=false
-		
-		#$hero_anim_1st_all_weapons.machine_gun_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.machine_gun_icon_ui.visible=false
 		
 	if using_weapon=="pistol":
 		full_automatic_weapon=false
 		semi_automatic_weapon=true
-		#$hero_anim_1st_all_weapons.rifle_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.rifle_icon_ui.visible=false
-		if Input.is_action_pressed("aiming"):
-			#$hero_anim_1st_all_weapons.pistol_crosshair_ui.visible=false
-			pass
-		else:
-			#$hero_anim_1st_all_weapons.pistol_crosshair_ui.visible=true
-			pass
-		#$hero_anim_1st_all_weapons.pistol_icon_ui.visible=true
-		
-		#$hero_anim_1st_all_weapons.smg_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.smg_icon_ui.visible=false
-		
-		#$hero_anim_1st_all_weapons.sniper_icon_ui.visible=false
-		
-		#$hero_anim_1st_all_weapons.shotgun_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.shotgun_icon_ui.visible=false
-		
-		#$hero_anim_1st_all_weapons.machine_gun_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.machine_gun_icon_ui.visible=false
+
 	if using_weapon=="smg":
 		full_automatic_weapon=true
 		semi_automatic_weapon=false
-		#$hero_anim_1st_all_weapons.rifle_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.rifle_icon_ui.visible=false
-		
-		#$hero_anim_1st_all_weapons.pistol_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.pistol_icon_ui.visible=false
-		if Input.is_action_pressed("aiming"):
-			#$hero_anim_1st_all_weapons.smg_crosshair_ui.visible=false
-			pass
-		else:
-			#$hero_anim_1st_all_weapons.smg_crosshair_ui.visible=true
-			pass
-		#$hero_anim_1st_all_weapons.smg_icon_ui.visible=true
-		
-		#$hero_anim_1st_all_weapons.sniper_icon_ui.visible=false
-		
-		#$hero_anim_1st_all_weapons.shotgun_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.shotgun_icon_ui.visible=false
-		
-		#$hero_anim_1st_all_weapons.machine_gun_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.machine_gun_icon_ui.visible=false
 	if using_weapon=="sniper":
 		full_automatic_weapon=false
 		semi_automatic_weapon=true
-		#$hero_anim_1st_all_weapons.rifle_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.rifle_icon_ui.visible=false
-		
-		#$hero_anim_1st_all_weapons.pistol_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.pistol_icon_ui.visible=false
-		
-		#$hero_anim_1st_all_weapons.smg_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.smg_icon_ui.visible=false
-		
-		#$hero_anim_1st_all_weapons.sniper_icon_ui.visible=true
-		
-		#$hero_anim_1st_all_weapons.shotgun_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.shotgun_icon_ui.visible=false
-		
-		#$hero_anim_1st_all_weapons.machine_gun_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.machine_gun_icon_ui.visible=false
+
 	if using_weapon=="shotgun":
 		full_automatic_weapon=false
 		semi_automatic_weapon=true
-		#$hero_anim_1st_all_weapons.rifle_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.rifle_icon_ui.visible=false
-		
-		#$hero_anim_1st_all_weapons.pistol_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.pistol_icon_ui.visible=false
-		
-		#$hero_anim_1st_all_weapons.smg_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.smg_icon_ui.visible=false
-		
-		#$hero_anim_1st_all_weapons.sniper_icon_ui.visible=false
-		if Input.is_action_pressed("aiming"):
-			#$hero_anim_1st_all_weapons.shotgun_crosshair_ui.visible=false
-			pass
-		else:
-			#$hero_anim_1st_all_weapons.shotgun_crosshair_ui.visible=true
-			pass
-		#$hero_anim_1st_all_weapons.shotgun_icon_ui.visible=true
-		
-		#$hero_anim_1st_all_weapons.machine_gun_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.machine_gun_icon_ui.visible=false
 	if using_weapon=="machine_gun":
 		full_automatic_weapon=true
 		semi_automatic_weapon=false
-		#$hero_anim_1st_all_weapons.rifle_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.rifle_icon_ui.visible=false
-		
-		#$hero_anim_1st_all_weapons.pistol_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.pistol_icon_ui.visible=false
-		
-		#$hero_anim_1st_all_weapons.smg_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.smg_icon_ui.visible=false
-		
-		#$hero_anim_1st_all_weapons.sniper_icon_ui.visible=false
-		
-		#$hero_anim_1st_all_weapons.shotgun_crosshair_ui.visible=false
-		#$hero_anim_1st_all_weapons.shotgun_icon_ui.visible=false
-		if Input.is_action_pressed("aiming"):
-			#$hero_anim_1st_all_weapons.machine_gun_crosshair_ui.visible=false
-			pass
-		else:
-			#$hero_anim_1st_all_weapons.machine_gun_crosshair_ui.visible=true
-			pass
-		#$hero_anim_1st_all_weapons.machine_gun_icon_ui.visible=true
+
 	#---------后坐力--------
 	$hero_anim_1st_all_weapons.rotation_degrees.x=$hero_anim_1st_all_weapons.rotation_degrees.lerp($recoil_force_handle.rotation_degrees,0.3).x
 	$hero_anim_1st_all_weapons.rotation_degrees.x=clamp($hero_anim_1st_all_weapons.rotation_degrees.x,-70,70)
 	#---------后坐力--------
 	
 	#---------机瞄相机移动--------
-	#if (hand_state_1st_anim.get_current_node()==(using_weapon+"_aiming")||hand_state_1st_anim2.get_current_node()==(using_weapon+"_aiming"))&&hand_state_1st_anim.get_current_node()==(using_weapon+"_aiming_shoot"):
 	if (player_state=="aiming"||player_state=="aiming_moving")||(player_state=="aiming_fire"):
 		$hero_anim_1st_all_weapons.camera_main.position=$hero_anim_1st_all_weapons.camera_main.position.lerp($hero_anim_1st_all_weapons.camera_aiming_pos_node.position,0.2)
 	else:
@@ -1745,41 +1775,44 @@ func player_die_state():
 		#$hero_anim_1st_all_weapons.sub_viewport_ui.visible=false
 		$hero_anim_1st_all_weapons.visible=false
 		
-		rifle_model.die_cast_shadows()
-		pistol_model.die_cast_shadows()
-		smg_model.die_cast_shadows()
-		sniper_model.die_cast_shadows()
-		shotgun_model.die_cast_shadows()
-		machine_gun_model.die_cast_shadows()
+		if player_type=="rifle_man":
+			rifle_model.die_cast_shadows()
+			rifle_model.sight_node.die_cast_shadows()
+		if player_type=="smg_man":
+			smg_model.die_cast_shadows()
+			smg_model.die_cast_shadows()
+		if player_type=="sniper_man":
+			sniper_model.die_cast_shadows()
+			$Skeleton/Skeleton3D/right_hand/sniper/sniper1_bullet_set.die_cast_shadows()
+		if player_type=="shotgun_man":
+			shotgun_model.die_cast_shadows()
+			$Skeleton/Skeleton3D/right_hand/shotgun/shotgun_handle_3rd.die_cast_shadows()
+		if player_type=="machine_gun_man":
+			machine_gun_model.die_cast_shadows()
+			$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D/ammo.cast_shadow=1
+			$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D2/ammo.cast_shadow=1
+			$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D3/ammo.cast_shadow=1
+			$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D4/ammo.cast_shadow=1
+			$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D5/ammo.cast_shadow=1
+			$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D6/ammo.cast_shadow=1
+			$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D7/ammo.cast_shadow=1
+			$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D8/ammo.cast_shadow=1
+			$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D9/ammo.cast_shadow=1
+			$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D10/ammo.cast_shadow=1
+			$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D11/ammo.cast_shadow=1
+			$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D12/ammo.cast_shadow=1
+			$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D13/ammo.cast_shadow=1
+			$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D14/ammo.cast_shadow=1
+			$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D15/ammo.cast_shadow=1
+			$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D16/ammo.cast_shadow=1
+			$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D17/ammo.cast_shadow=1
 		
+		pistol_model.die_cast_shadows()
 		sword_model.die_cast_shadows()
 		
 		grenade_fire_model.die_cast_shadows()
 		grenade_smoke_model.die_cast_shadows()
 		grenade_flash_model.die_cast_shadows()
-		
-		rifle_model.sight_node.die_cast_shadows()
-		smg_model.die_cast_shadows()
-		$Skeleton/Skeleton3D/right_hand/sniper/sniper1_bullet_set.die_cast_shadows()
-		$Skeleton/Skeleton3D/right_hand/shotgun/shotgun_handle_3rd.die_cast_shadows()
-		
-		$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D/ammo.cast_shadow=1
-		$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D2/ammo.cast_shadow=1
-		$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D3/ammo.cast_shadow=1
-		$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D4/ammo.cast_shadow=1
-		$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D5/ammo.cast_shadow=1
-		$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D6/ammo.cast_shadow=1
-		$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D7/ammo.cast_shadow=1
-		$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D8/ammo.cast_shadow=1
-		$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D9/ammo.cast_shadow=1
-		$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D10/ammo.cast_shadow=1
-		$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D11/ammo.cast_shadow=1
-		$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D12/ammo.cast_shadow=1
-		$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D13/ammo.cast_shadow=1
-		$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D14/ammo.cast_shadow=1
-		$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D15/ammo.cast_shadow=1
-		$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D16/ammo.cast_shadow=1
-		$Skeleton/Skeleton3D/right_hand/machine_gun/Path3D_machine_gun_ammos/PathFollow3D17/ammo.cast_shadow=1
 		#visual_instance
 		
 		#move
@@ -1836,13 +1869,25 @@ func player_die_state():
 		$Skeleton/Skeleton3D/hand_R_bone_pos/Area3D.set_collision_layer_value(6,false)
 		
 		
-		for p in range(scene_root.players.size()):
-			if scene_root.players[p]==self:
-				scene_root.players.remove_at(p)
-				break
+		if scene_root.mode=="free_for_all":
+			for p in range(scene_root.players.size()):
+				if scene_root.players[p]==self:
+					scene_root.players.remove_at(p)
+					break
+		elif scene_root.mode=="team_death_match":
+			for p in range(scene_root.players.size()):
+				if scene_root.players[p]==self:
+					scene_root.players.remove_at(p)
+					break
+		
 		die_time+=get_physics_process_delta_time()
 		if die_time>=die_time_main:
-			call_deferred("player_respawn")
+			if scene_root.mode=="free_for_all":
+				call_deferred("player_respawn")
+			elif scene_root.mode=="team_death_match":
+				call_deferred("player_respawn")
+			elif scene_root.mode=="zombie":
+				scene_root.game_over=true
 			pass
 		#console
 		if scene_root.has_method("print_A_kills_B"):
@@ -2026,24 +2071,9 @@ var d_vec=Vector2()
 var k_run:int=0
 var m_left:int=0
 var m_right:int=0
+
 func player_input():
 	if control_lock:
-		if Input.is_action_pressed("move_forward"):
-			k_up=1
-		else:
-			k_up=0
-		if Input.is_action_pressed("move_back"):
-			k_down=1
-		else:
-			k_down=0
-		if Input.is_action_pressed("move_left"):
-			k_left=1
-		else:
-			k_left=0
-		if Input.is_action_pressed("move_right"):
-			k_right=1
-		else:
-			k_right=0
 		if Input.is_action_pressed("shoot"):
 			m_left=1
 		else:
@@ -2052,11 +2082,62 @@ func player_input():
 			m_right=1
 		else:
 			m_right=0
-		if Input.is_action_pressed("run"):
-			k_run=1
-		else:
-			k_run=0
-		d_vec=Vector2(k_right-k_left,k_up-k_down)
+		if Main_Menu_Global.pc_input_mode==true:
+			#pc
+			if Input.is_action_pressed("move_forward"):
+				k_up=1
+			else:
+				k_up=0
+			if Input.is_action_pressed("move_back"):
+				k_down=1
+			else:
+				k_down=0
+			if Input.is_action_pressed("move_left"):
+				k_left=1
+			else:
+				k_left=0
+			if Input.is_action_pressed("move_right"):
+				k_right=1
+			else:
+				k_right=0
+			if Input.is_action_pressed("run"):
+				k_run=1
+			else:
+				k_run=0
+			d_vec=Vector2(k_right-k_left,k_up-k_down)
+		
+		elif Main_Menu_Global.xbox_input_mode==true:
+		#xbox
+			if Input.get_vector("left_xbox","right_xbox","back_xbox","forward_xbox").y>0.5:
+				k_up=1
+			else:
+				k_up=0
+			if Input.get_vector("left_xbox","right_xbox","back_xbox","forward_xbox").y<-0.5:
+				k_down=1
+			else:
+				k_down=0
+			if Input.get_vector("left_xbox","right_xbox","back_xbox","forward_xbox").x<-0.5:
+				k_left=1
+			else:
+				k_left=0
+			if Input.get_vector("left_xbox","right_xbox","back_xbox","forward_xbox").x>0.5:
+				k_right=1
+			else:
+				k_right=0
+			if Input.is_action_pressed("run_xbox"):
+				k_run=1
+			else:
+				k_run=0
+			d_vec=Vector2(k_right-k_left,k_up-k_down)
+			
+			if Input.get_action_strength("shoot_xbox")>0.5:
+				Input.action_press("shoot")
+			else:
+				Input.action_release("shoot")
+			if Input.get_action_strength("aiming_xbox")>0.5:
+				Input.action_press("aiming")
+			else:
+				Input.action_release("aiming")
 	else:
 		k_up=0
 		k_down=0
@@ -2066,13 +2147,14 @@ func player_input():
 		k_run=0
 		m_left=0
 		m_right=0
-
-var rifle_bullet_speed:float=200
-var pistol_bullet_speed:float=200
-var smg_bullet_speed:float=200
-var sniper_bullet_speed:float=300
-var shotgun_bullet_speed:float=200
-var machine_gun_bullet_speed:float=200
+	
+	
+var rifle_bullet_speed:float=1000
+var pistol_bullet_speed:float=1000
+var smg_bullet_speed:float=1000
+var sniper_bullet_speed:float=1000
+var shotgun_bullet_speed:float=1000
+var machine_gun_bullet_speed:float=1000
 func gun_shoot_anim_event():
 	if using_weapon=="rifle":
 		rifle_current_ammos-=1
@@ -2893,17 +2975,6 @@ func player_ui_control():
 		$hero_anim_1st_all_weapons.shotgun_weapon_icon.visible=false
 		$hero_anim_1st_all_weapons.machine_gun_weapon_icon.visible=true
 	
-	#if Input.is_action_pressed("scoreboard"):
-		#if scene_root.mode=="team_death_match":
-			#$hero_anim_1st_all_weapons.scoreboard_TDM.visible=true
-			#$hero_anim_1st_all_weapons.scoreboard_FFA.visible=false
-		#if scene_root.mode=="free_for_all":
-			#$hero_anim_1st_all_weapons.scoreboard_TDM.visible=false
-			#$hero_anim_1st_all_weapons.scoreboard_FFA.visible=true
-	#else:
-		#$hero_anim_1st_all_weapons.scoreboard_TDM.visible=false
-		#$hero_anim_1st_all_weapons.scoreboard_FFA.visible=false
-	
 	if scene_root.game_start:
 		if Input.is_action_just_pressed("quit_game"):
 			if get_tree().paused==false:
@@ -2927,14 +2998,38 @@ func player_ui_control():
 	if scene_root.mode=="team_death_match":
 		$hero_anim_1st_all_weapons.TDM_ui.visible=true
 		$hero_anim_1st_all_weapons.FFA_ui.visible=false
+		$hero_anim_1st_all_weapons.ZOM_ui.visible=false
 		$hero_anim_1st_all_weapons.blue_score_node_ui.text=str(scene_root.blue_team_score)
 		$hero_anim_1st_all_weapons.red_score_node_ui.text=str(scene_root.red_team_score)
+		
+		$hero_anim_1st_all_weapons.game_time_ui.text=str(scene_root.game_time_min[1])+" "+":"+" "+str(scene_root.game_time_sec[0])+str(scene_root.game_time_sec[1])
 	if scene_root.mode=="free_for_all":
 		$hero_anim_1st_all_weapons.TDM_ui.visible=false
 		$hero_anim_1st_all_weapons.FFA_ui.visible=true
+		$hero_anim_1st_all_weapons.ZOM_ui.visible=false
 		$hero_anim_1st_all_weapons.player_score_node_ui.text=str(player_kill_score_FFA)
 	
-	$hero_anim_1st_all_weapons.game_time_ui.text=str(scene_root.game_time_min[1])+" "+":"+" "+str(scene_root.game_time_sec[0])+str(scene_root.game_time_sec[1])
+		$hero_anim_1st_all_weapons.game_time_ui.text=str(scene_root.game_time_min[1])+" "+":"+" "+str(scene_root.game_time_sec[0])+str(scene_root.game_time_sec[1])
+	
+	if scene_root.mode=="zombie":
+		$hero_anim_1st_all_weapons.TDM_ui.visible=false
+		$hero_anim_1st_all_weapons.FFA_ui.visible=false
+		$hero_anim_1st_all_weapons.ZOM_ui.visible=true
+		
+		$hero_anim_1st_all_weapons.game_time_ui.visible=false
+		
+		$hero_anim_1st_all_weapons.zom_next_waves_time_en_ui.text="next wave arrival time:"+str(int(scene_root.wait_time),"/"+str(scene_root.break_time))
+		$hero_anim_1st_all_weapons.zom_next_waves_time_cn_ui.text="下一波的抵达时间:"+str(int(scene_root.wait_time),"/"+str(scene_root.break_time))
+		$hero_anim_1st_all_weapons.zom_waves_en_ui.text="wave "+str(scene_root.wave_n)
+		$hero_anim_1st_all_weapons.zom_waves_cn_ui.text="第"+str(scene_root.wave_n)+"波"
+		$hero_anim_1st_all_weapons.zom_zombies_num_ui.text=str(scene_root.zombies_list)
+		
+		if scene_root.instance_over==true&&scene_root.zombies_list==0:
+			$hero_anim_1st_all_weapons.zom_next_waves_time_cn_ui.visible=true
+			$hero_anim_1st_all_weapons.zom_next_waves_time_en_ui.visible=true
+		else:
+			$hero_anim_1st_all_weapons.zom_next_waves_time_cn_ui.visible=false
+			$hero_anim_1st_all_weapons.zom_next_waves_time_en_ui.visible=false
 	
 	if m_right:
 		$hero_anim_1st_all_weapons.rifle_crosshair_visible.visible=false
@@ -3071,6 +3166,12 @@ func game_over_func():
 							
 		if scene_root.mode=="free_for_all":
 			$hero_anim_1st_all_weapons.game_over_icon.visible=true
+			if GOF_bool==false:
+				$hero_anim_1st_all_weapons.ui_animation_tree["parameters/game_over/request"]=AnimationNodeOneShot.ONE_SHOT_REQUEST_FIRE
+				GOF_bool=true
+				
+		if scene_root.mode=="zombie":
+			$hero_anim_1st_all_weapons.game_over_zom_icon.visible=true
 			if GOF_bool==false:
 				$hero_anim_1st_all_weapons.ui_animation_tree["parameters/game_over/request"]=AnimationNodeOneShot.ONE_SHOT_REQUEST_FIRE
 				GOF_bool=true
@@ -3225,39 +3326,88 @@ func flash_my_eyes():
 	flash_my_eyes_bool=true
 
 func sword_attack_anim_event():
-	var audio_id:Array[int]=[0,1,2]
-	var a_id:int=audio_id.pick_random()
-	if a_id==0:
-		var sword_attack_audio:Resource=preload("res://assets/audios/sword_attack_audio.tscn")
-		var saa:Node=sword_attack_audio.instantiate()
-		saa.get_children()[0].autoplay=true
-		$hero_anim_1st_all_weapons.add_child(saa)
-	elif a_id==1:
-		var sword_attack_audio:Resource=preload("res://assets/audios/sword_attack_audio.tscn")
-		var saa:Node=sword_attack_audio.instantiate()
-		saa.get_children()[1].autoplay=true
-		$hero_anim_1st_all_weapons.add_child(saa)
-	elif a_id==2:
-		var sword_attack_audio:Resource=preload("res://assets/audios/sword_attack_audio.tscn")
-		var saa:Node=sword_attack_audio.instantiate()
-		saa.get_children()[2].autoplay=true
-		$hero_anim_1st_all_weapons.add_child(saa)
+	if player_die==false:
+		var audio_id:Array[int]=[0,1,2]
+		var a_id:int=audio_id.pick_random()
+		if a_id==0:
+			var sword_attack_audio:Resource=preload("res://assets/audios/sword_attack_audio.tscn")
+			var saa:Node=sword_attack_audio.instantiate()
+			saa.get_children()[0].autoplay=true
+			$hero_anim_1st_all_weapons.add_child(saa)
+		elif a_id==1:
+			var sword_attack_audio:Resource=preload("res://assets/audios/sword_attack_audio.tscn")
+			var saa:Node=sword_attack_audio.instantiate()
+			saa.get_children()[1].autoplay=true
+			$hero_anim_1st_all_weapons.add_child(saa)
+		elif a_id==2:
+			var sword_attack_audio:Resource=preload("res://assets/audios/sword_attack_audio.tscn")
+			var saa:Node=sword_attack_audio.instantiate()
+			saa.get_children()[2].autoplay=true
+			$hero_anim_1st_all_weapons.add_child(saa)
 func sword_attack1_anim_event():
-	if $hero_anim_1st_all_weapons.sword_trigger.has_overlapping_bodies():
-		for st in $hero_anim_1st_all_weapons.sword_trigger.get_overlapping_bodies():
-			if st!=self:
-				if scene_root.mode=="team_death_match":
-					if st.TDM_team!=TDM_team:
+	if player_die==false:
+		if $hero_anim_1st_all_weapons.sword_trigger.has_overlapping_bodies():
+			for st in $hero_anim_1st_all_weapons.sword_trigger.get_overlapping_bodies():
+				if st!=self:
+					if scene_root.mode=="team_death_match":
+						if st.TDM_team!=TDM_team:
+							st.hit_loss_health_event(100)
+							st.murderer=self
+							var sword_kill_audio:Resource=preload("res://assets/audios/sword_kill_enemy_audio.tscn")
+							var ska:Node=sword_kill_audio.instantiate()
+							ska.position=$hero_anim_1st_all_weapons.global_position
+							scene_root.add_child(ska)
+					if scene_root.mode=="free_for_all":
 						st.hit_loss_health_event(100)
 						st.murderer=self
 						var sword_kill_audio:Resource=preload("res://assets/audios/sword_kill_enemy_audio.tscn")
 						var ska:Node=sword_kill_audio.instantiate()
 						ska.position=$hero_anim_1st_all_weapons.global_position
 						scene_root.add_child(ska)
-				if scene_root.mode=="free_for_all":
-					st.hit_loss_health_event(100)
-					st.murderer=self
-					var sword_kill_audio:Resource=preload("res://assets/audios/sword_kill_enemy_audio.tscn")
-					var ska:Node=sword_kill_audio.instantiate()
-					ska.position=$hero_anim_1st_all_weapons.global_position
-					scene_root.add_child(ska)
+		if $hero_anim_1st_all_weapons.sword_trigger.has_overlapping_areas():
+			for st in $hero_anim_1st_all_weapons.sword_trigger.get_overlapping_areas():
+				if st!=self:
+					if scene_root.mode=="zombie":
+						st.hit_loss_health_event(100)
+						st.murderer=self
+						var sword_kill_audio:Resource=preload("res://assets/audios/sword_kill_enemy_audio.tscn")
+						var ska:Node=sword_kill_audio.instantiate()
+						ska.position=$hero_anim_1st_all_weapons.global_position
+						scene_root.add_child(ska)
+
+func supply_ammos():
+	if rifle_spare_ammos<rifle_all_ammos:
+		if (rifle_spare_ammos+30)>rifle_all_ammos:
+			rifle_spare_ammos=rifle_all_ammos
+		else:
+			rifle_spare_ammos+=30
+
+	if pistol_spare_ammos<pistol_all_ammos:
+		if (pistol_spare_ammos+30)>pistol_all_ammos:
+			pistol_spare_ammos=pistol_all_ammos
+		else:
+			pistol_spare_ammos+=30
+	
+	if smg_spare_ammos<smg_all_ammos:
+		if (smg_spare_ammos+30)>smg_all_ammos:
+			smg_spare_ammos=smg_all_ammos
+		else:
+			smg_spare_ammos+=30
+
+	if sniper_spare_ammos<sniper_all_ammos:
+		if (sniper_spare_ammos+30)>sniper_all_ammos:
+			sniper_spare_ammos=sniper_all_ammos
+		else:
+			sniper_spare_ammos+=30
+
+	if shotgun_spare_ammos<shotgun_all_ammos:
+		if (shotgun_spare_ammos+30)>shotgun_all_ammos:
+			shotgun_spare_ammos=shotgun_all_ammos
+		else:
+			shotgun_spare_ammos+=30
+
+	if machine_gun_spare_ammos<machine_gun_all_ammos:
+		if (machine_gun_spare_ammos+30)>machine_gun_all_ammos:
+			machine_gun_spare_ammos=machine_gun_all_ammos
+		else:
+			machine_gun_spare_ammos+=30

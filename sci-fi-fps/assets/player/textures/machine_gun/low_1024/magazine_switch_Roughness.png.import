@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://4lfplo57h42d"
 path.s3tc="res://.godot/imported/magazine_switch_Roughness.png-328d8698c12297bc07877b2294422ed0.s3tc.ctex"
+path.etc2="res://.godot/imported/magazine_switch_Roughness.png-328d8698c12297bc07877b2294422ed0.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/machine_gun/low_1024/magazine_switch_Roughness.png"
-dest_files=["res://.godot/imported/magazine_switch_Roughness.png-328d8698c12297bc07877b2294422ed0.s3tc.ctex"]
+dest_files=["res://.godot/imported/magazine_switch_Roughness.png-328d8698c12297bc07877b2294422ed0.s3tc.ctex", "res://.godot/imported/magazine_switch_Roughness.png-328d8698c12297bc07877b2294422ed0.etc2.ctex"]
 
 [params]
 

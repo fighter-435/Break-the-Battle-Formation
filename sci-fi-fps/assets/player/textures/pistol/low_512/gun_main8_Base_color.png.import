@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cglgkor4d04ew"
 path.s3tc="res://.godot/imported/gun_main8_Base_color.png-389be083afe341e24b371ed3628229db.s3tc.ctex"
+path.etc2="res://.godot/imported/gun_main8_Base_color.png-389be083afe341e24b371ed3628229db.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/pistol/low_512/gun_main8_Base_color.png"
-dest_files=["res://.godot/imported/gun_main8_Base_color.png-389be083afe341e24b371ed3628229db.s3tc.ctex"]
+dest_files=["res://.godot/imported/gun_main8_Base_color.png-389be083afe341e24b371ed3628229db.s3tc.ctex", "res://.godot/imported/gun_main8_Base_color.png-389be083afe341e24b371ed3628229db.etc2.ctex"]
 
 [params]
 

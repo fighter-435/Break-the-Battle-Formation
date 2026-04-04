@@ -13,11 +13,14 @@ extends Control
 @onready var office_map_TDM:String="res://assets/scenes/main_game_scenes/Team_Death_Match/office/office_team_death_match.tscn"
 @onready var office_map_FFA:String="res://assets/scenes/main_game_scenes/Free_For_All/office/office_free_for_all.tscn"
 
+@onready var secret_laboratory_ZOM:String="res://assets/scenes/main_game_scenes/Zombies_Mode/secret_laboratory/secret_laboratory_zombie_mode.tscn"
 
+var map_type1=["Blood Strike","Space Station Simple","Snow Basin","Office"]
+var map_type2=["Secret Laboratory"]
 func _ready() -> void:
 	if FileAccess.file_exists("user://SaveUser0.3.data"):
 		UserData.user_data_load()
-	if FileAccess.file_exists("user://SaveOptions0.4.data"):
+	if FileAccess.file_exists("user://SaveOptions0.41.data"):
 		UserData.user_options_load()
 		apply_options()
 	else:
@@ -27,6 +30,7 @@ func _ready() -> void:
 	#resolution_button.text=reslution_text_default
 	if UserData.user_name_data==""&&FileAccess.file_exists("user://SaveUser0.3.data")==false:
 		$user_first_login.visible=true
+		
 	else:
 		$user_first_login.visible=false
 	$TextureRect.modulate=Color(1,1,1,0)
@@ -36,6 +40,7 @@ func _ready() -> void:
 	$loading_progress_bar.visible=false
 	$user_career.visible=false
 	$user_options.visible=false
+	$key_board.visible=false
 	about_the_game_menu.visible=false
 	
 	
@@ -48,12 +53,22 @@ func _ready() -> void:
 @onready var snow_basin_icon:Resource=load("res://assets/scenes/map_icons/snow_basin_icon.png")
 @onready var office_icon:Resource=load("res://assets/scenes/map_icons/office_icon.png")
 
+@onready var secret_laboratory_icon:Resource=load("res://assets/scenes/map_icons/secret_laboratory.png")
+
 @onready var loading_ProgressBar:Node=$loading_progress_bar/MarginContainer/VBoxContainer/loading_ProgressBar/ProgressBar
 func _process(delta: float) -> void:
+	if Main_Menu_Global.xbox_input_mode:
+		joy_control_menu()
+		Input.set_mouse_mode(1)
+	if Main_Menu_Global.pc_input_mode:
+		Input.set_mouse_mode(0)
+	
+	if $user_first_login.visible==true:
+		$Control_button_menu.visible=false
+	
 	if $user_options.visible==false:
 		user_data_text_control()
 	#print(DisplayServer.screen_get_size())
-	Input.set_mouse_mode(0)
 	if get_tree().paused==true:
 		get_tree().paused=false
 	Main_Menu_Global.map=map_label_text.text
@@ -79,6 +94,9 @@ func _process(delta: float) -> void:
 		map_texture_node.texture=snow_basin_icon
 	if map_label_text.text=="Office":
 		map_texture_node.texture=office_icon
+	
+	if map_label_text.text=="Secret Laboratory":
+		map_texture_node.texture=secret_laboratory_icon
 	
 	if game_start_loading==true:
 		$Control_button_menu.visible=false
@@ -157,33 +175,84 @@ func _process(delta: float) -> void:
 				if progress[0]==1:
 					var packed_scene:Resource=ResourceLoader.load_threaded_get(office_map_FFA)
 					get_tree().change_scene_to_packed(packed_scene)
-					
+		
+		if map_label_text.text=="Secret Laboratory":
+			if mode_label_text.text=="Zombie":
+				var progress:Array[float]=[]
+				ResourceLoader.load_threaded_request(secret_laboratory_ZOM)
+				ResourceLoader.load_threaded_get_status(secret_laboratory_ZOM,progress)
+				loading_ProgressBar.value=progress[0]*100
+				if progress[0]==1:
+					var packed_scene:Resource=ResourceLoader.load_threaded_get(secret_laboratory_ZOM)
+					get_tree().change_scene_to_packed(packed_scene)
+	
+	if mode_label_text.text=="Zombie":
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer.set_tab_hidden(2,true)
+		
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Button_blood_strike.visible=false
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Button_space_station_simple.visible=false
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Button_snow_basin.visible=false
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Button_office.visible=false
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Secret_Laboratory.visible=true
+		
+	elif mode_label_text.text=="Free For All":
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer.set_tab_hidden(2,false)
+		
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Button_blood_strike.visible=true
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Button_space_station_simple.visible=true
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Button_snow_basin.visible=true
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Button_office.visible=true
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Secret_Laboratory.visible=false
+	elif mode_label_text.text=="Team Death Match":
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer.set_tab_hidden(2,false)
+		
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Button_blood_strike.visible=true
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Button_space_station_simple.visible=true
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Button_snow_basin.visible=true
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Button_office.visible=true
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Secret_Laboratory.visible=false
+		
 #Control_button_menu
 func _on_texture_button_start_pressed() -> void:
 	$main_menu_button_press_audio.play()
 	if $Control_button_menu.visible==true&&$user_first_login.visible==false:
-		if $game_load.visible==false:
-			$game_load.visible=true
-			$Control_button_menu.visible=false
+		if $user_options.visible==false:
+			if $user_career.visible==false:
+				if $game_load.visible==false:
+					if $quit_verify.visible==false:
+						$game_load.visible=true
+						$Control_button_menu.visible=false
 
 
 func _on_texture_button_load_pressed() -> void:
 	$main_menu_button_press_audio.play()
 	if $Control_button_menu.visible==true&&$user_first_login.visible==false:
-		if $user_career.visible==false:
-			$user_career.visible=true
+		if $user_options.visible==false:
+			if $user_career.visible==false:
+				if $game_load.visible==false:
+					if $quit_verify.visible==false:
+						$user_career.visible=true
+						$Control_button_menu.visible=false
 
 func _on_texture_button_options_pressed() -> void:
 	$main_menu_button_press_audio.play()
 	if $Control_button_menu.visible==true&&$user_first_login.visible==false:
 		if $user_options.visible==false:
-			$user_options.visible=true
+			if $user_career.visible==false:
+				if $game_load.visible==false:
+					if $quit_verify.visible==false:
+						$user_options.visible=true
+						$Control_button_menu.visible=false
 
 func _on_texture_button_quit_pressed() -> void:
 	$main_menu_button_press_audio.play()
 	if $Control_button_menu.visible==true&&$user_first_login.visible==false:
-		if $quit_verify.visible==false:
-			$quit_verify.visible=true
+		if $user_options.visible==false:
+			if $user_career.visible==false:
+				if $game_load.visible==false:
+					if $quit_verify.visible==false:
+						$quit_verify.visible=true
+						$Control_button_menu.visible=false
 #Control_button_menu
 
 
@@ -201,6 +270,7 @@ func _on_no_button_button_down() -> void:
 	if $quit_verify.visible==true:
 		if $quit_verify.visible==true:
 			$quit_verify.visible=false
+			$Control_button_menu.visible=true
 #quit_verify
 
 
@@ -383,7 +453,21 @@ var game_start_loading:bool=false
 func _on_start_button_button_down() -> void:
 	$user_manu_button_press_audio.play()
 	if $game_load.visible==true:
-		game_start_loading=true
+		if mode_label_text.text=="Free For All":
+			if map_type1.has(map_label_text.text):
+				game_start_loading=true
+			elif map_type2.has(map_label_text.text):
+				$mode_alert.visible=true
+		if mode_label_text.text=="Team Death Match":
+			if map_type1.has(map_label_text.text):
+				game_start_loading=true
+			elif map_type2.has(map_label_text.text):
+				$mode_alert.visible=true
+		if mode_label_text.text=="Zombie":
+			if map_type1.has(map_label_text.text):
+				$mode_alert.visible=true
+			elif map_type2.has(map_label_text.text):
+				game_start_loading=true
 #game_start
 
 #game_load
@@ -403,6 +487,7 @@ func _on_button_ok_button_down() -> void:
 			UserData.user_name_data=name_line_edit.text
 			UserData.user_data_save()
 			$user_first_login.visible=false
+			$Control_button_menu.visible=true
 
 @onready var user_name_text_label:Node=$user_career/PanelContainer/MarginContainer/HBoxContainer/player_career_names/HBoxContainer/user_name2
 @onready var kills_text_label:Node=$user_career/PanelContainer/MarginContainer/HBoxContainer/player_career_names/HBoxContainer2/kills2
@@ -421,6 +506,7 @@ func _on_exit_button_down() -> void:
 	$user_manu_button_press_audio.play()
 	if $user_career.visible==true:
 		$user_career.visible=false
+		$Control_button_menu.visible=true
 
 func user_data_text_control():
 	user_name_text_label.text=UserData.user_name_data
@@ -437,12 +523,31 @@ func user_data_text_control():
 	elif UserData.vsync_data==DisplayServer.VSYNC_DISABLED:
 		vsync_button.text="close"
 	
+	if UserData.graphic_quality_data=="low":
+		graphic_quality_button.text="low"
+	elif UserData.graphic_quality_data=="medium":
+		graphic_quality_button.text="medium"
+	elif UserData.graphic_quality_data=="high":
+		graphic_quality_button.text="high"
+	elif UserData.graphic_quality_data=="ultra":
+		graphic_quality_button.text="ultra"
+	
 	if UserData.anti_aliasing_msaa_data==Viewport.MSAA_2X:
 		anti_aliasing_msaa_button.text="2x"
 	elif UserData.anti_aliasing_msaa_data==Viewport.MSAA_4X:
 		anti_aliasing_msaa_button.text="4x"
 	elif UserData.anti_aliasing_msaa_data==Viewport.MSAA_8X:
 		anti_aliasing_msaa_button.text="8x"
+	elif UserData.anti_aliasing_msaa_data==Viewport.MSAA_DISABLED:
+		anti_aliasing_msaa_button.text="disabled"
+	
+	if UserData.screen_space_aa_data==Viewport.SCREEN_SPACE_AA_FXAA:
+		screen_space_button.text="FXAA"
+	elif UserData.screen_space_aa_data==Viewport.SCREEN_SPACE_AA_SMAA:
+		screen_space_button.text="SMAA"
+	elif UserData.screen_space_aa_data==Viewport.SCREEN_SPACE_AA_DISABLED:
+		screen_space_button.text="disabled"
+	
 	if UserData.ssao_data==true:
 		ssao_button.text="open"
 	else:
@@ -480,7 +585,9 @@ func user_data_text_control():
 		$change_name/MarginContainer/VBoxContainer/Input_user_name_alert_cn.visible=true
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer/resolution_cn.visible=true
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer10/vsync_cn.visible=true
+		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer20/graphic_quality_cn.visible=true
 		$"user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer8/anti-aliasing_msaa_cn".visible=true
+		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer19/screen_space_aa_cn.visible=true
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer2/ssao_cn.visible=true
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer3/ssil_cn.visible=true
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer4/sdfgi_cn.visible=true
@@ -502,6 +609,7 @@ func user_data_text_control():
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/about_the_game/about_the_game_menu/MarginContainer/VBoxContainer/HBoxContainer5/about5_cn.visible=true
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/about_the_game/about_the_game_menu/MarginContainer/VBoxContainer/HBoxContainer6/about6_cn.visible=true
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/about_the_game/about_the_game_menu/MarginContainer/VBoxContainer/HBoxContainer7/about7_cn.visible=true
+		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/about_the_game/about_the_game_menu/MarginContainer/VBoxContainer/HBoxContainer8/about8_cn.visible=true
 		$Control_button_menu/button_menu/PanelContainer/VBoxContainer/TextureButton_start/start_cn.visible=true
 		$Control_button_menu/button_menu/PanelContainer/VBoxContainer/TextureButton_load/data_cn.visible=true
 		$Control_button_menu/button_menu/PanelContainer/VBoxContainer/TextureButton_options/options_cn.visible=true
@@ -521,7 +629,9 @@ func user_data_text_control():
 		$change_name/MarginContainer/VBoxContainer/Input_user_name_alert_en.visible=false
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer/resolution_en.visible=false
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer10/vsync_en.visible=false
+		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer20/graphic_quality_en.visible=false
 		$"user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer8/anti-aliasing_msaa_en".visible=false
+		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer19/screen_space_aa_en.visible=false
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer2/ssao_en.visible=false
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer3/ssil_en.visible=false
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer4/sdfgi_en.visible=false
@@ -543,6 +653,7 @@ func user_data_text_control():
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/about_the_game/about_the_game_menu/MarginContainer/VBoxContainer/HBoxContainer5/about5_en.visible=false
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/about_the_game/about_the_game_menu/MarginContainer/VBoxContainer/HBoxContainer6/about6_en.visible=false
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/about_the_game/about_the_game_menu/MarginContainer/VBoxContainer/HBoxContainer7/about7_en.visible=false
+		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/about_the_game/about_the_game_menu/MarginContainer/VBoxContainer/HBoxContainer8/about8_en.visible=false
 		$Control_button_menu/button_menu/PanelContainer/VBoxContainer/TextureButton_start/start_en.visible=false
 		$Control_button_menu/button_menu/PanelContainer/VBoxContainer/TextureButton_load/data_en.visible=false
 		$Control_button_menu/button_menu/PanelContainer/VBoxContainer/TextureButton_options/options_en.visible=false
@@ -568,9 +679,11 @@ func user_data_text_control():
 		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Button_space_station_simple.text="太空站"
 		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Button_snow_basin.text="冰雪盆地"
 		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Button_office.text="办公室"
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Secret_Laboratory.text="神秘实验室"
 		
 		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Mode/PanelContainer_mode/ScrollContainer/VBoxContainer/Team_Death_Match.text="团队竞赛"
 		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Mode/PanelContainer_mode/ScrollContainer/VBoxContainer/Free_For_All.text="个人战斗"
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Mode/PanelContainer_mode/ScrollContainer/VBoxContainer/Zombie.text="僵尸模式"
 		
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/apply_options.text="应用"
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/reset_options.text="重置"
@@ -592,6 +705,7 @@ func user_data_text_control():
 		
 		$user_career/PanelContainer/MarginContainer/HBoxContainer/save_data_control/data_folder.text="存档文件"
 		$user_career/PanelContainer/MarginContainer/HBoxContainer/save_data_control/exit.text="关闭"
+		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/about_the_game.text="关于游戏"
 		
 		$user_career/PanelContainer/MarginContainer/HBoxContainer/player_career_names/HBoxContainer/user_name_en.visible=false
 		$user_career/PanelContainer/MarginContainer/HBoxContainer/player_career_names/HBoxContainer2/kills_en.visible=false
@@ -607,7 +721,9 @@ func user_data_text_control():
 		$change_name/MarginContainer/VBoxContainer/Input_user_name_alert_cn.visible=false
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer/resolution_cn.visible=false
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer10/vsync_cn.visible=false
+		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer20/graphic_quality_cn.visible=false
 		$"user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer8/anti-aliasing_msaa_cn".visible=false
+		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer19/screen_space_aa_cn.visible=false
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer2/ssao_cn.visible=false
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer3/ssil_cn.visible=false
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer4/sdfgi_cn.visible=false
@@ -629,6 +745,7 @@ func user_data_text_control():
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/about_the_game/about_the_game_menu/MarginContainer/VBoxContainer/HBoxContainer5/about5_cn.visible=false
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/about_the_game/about_the_game_menu/MarginContainer/VBoxContainer/HBoxContainer6/about6_cn.visible=false
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/about_the_game/about_the_game_menu/MarginContainer/VBoxContainer/HBoxContainer7/about7_cn.visible=false
+		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/about_the_game/about_the_game_menu/MarginContainer/VBoxContainer/HBoxContainer8/about8_cn.visible=false
 		$Control_button_menu/button_menu/PanelContainer/VBoxContainer/TextureButton_start/start_cn.visible=false
 		$Control_button_menu/button_menu/PanelContainer/VBoxContainer/TextureButton_load/data_cn.visible=false
 		$Control_button_menu/button_menu/PanelContainer/VBoxContainer/TextureButton_options/options_cn.visible=false
@@ -649,6 +766,8 @@ func user_data_text_control():
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer/resolution_en.visible=true
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer10/vsync_en.visible=true
 		$"user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer8/anti-aliasing_msaa_en".visible=true
+		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer20/graphic_quality_en.visible=true
+		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer19/screen_space_aa_en.visible=true
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer2/ssao_en.visible=true
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer3/ssil_en.visible=true
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer4/sdfgi_en.visible=true
@@ -670,6 +789,7 @@ func user_data_text_control():
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/about_the_game/about_the_game_menu/MarginContainer/VBoxContainer/HBoxContainer5/about5_en.visible=true
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/about_the_game/about_the_game_menu/MarginContainer/VBoxContainer/HBoxContainer6/about6_en.visible=true
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/about_the_game/about_the_game_menu/MarginContainer/VBoxContainer/HBoxContainer7/about7_en.visible=true
+		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/about_the_game/about_the_game_menu/MarginContainer/VBoxContainer/HBoxContainer8/about8_en.visible=true
 		$Control_button_menu/button_menu/PanelContainer/VBoxContainer/TextureButton_start/start_en.visible=true
 		$Control_button_menu/button_menu/PanelContainer/VBoxContainer/TextureButton_load/data_en.visible=true
 		$Control_button_menu/button_menu/PanelContainer/VBoxContainer/TextureButton_options/options_en.visible=true
@@ -695,9 +815,11 @@ func user_data_text_control():
 		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Button_space_station_simple.text="space station"
 		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Button_snow_basin.text="snow basin"
 		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Button_office.text="office"
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer/VBoxContainer/Secret_Laboratory.text="secret laboratory"
 		
 		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Mode/PanelContainer_mode/ScrollContainer/VBoxContainer/Team_Death_Match.text="Team death match"
 		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Mode/PanelContainer_mode/ScrollContainer/VBoxContainer/Free_For_All.text="Free for all"
+		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Mode/PanelContainer_mode/ScrollContainer/VBoxContainer/Zombie.text="Zombie"
 		
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/apply_options.text="apply"
 		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/reset_options.text="reset"
@@ -705,6 +827,7 @@ func user_data_text_control():
 		
 		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer/start_button.text="Let's Go!"
 		$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer/cancel_button.text="Cancel"
+		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/about_the_game.text="About the game"
 		
 		$quit_verify/MarginContainer/VBoxContainer/HBoxContainer/yes_button.text="Yes"
 		$quit_verify/MarginContainer/VBoxContainer/HBoxContainer/no_button.text="No"
@@ -749,7 +872,9 @@ func user_data_text_control():
 
 @onready var resolution_button:Node=$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer/Button_resolution
 @onready var vsync_button:Node=$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer10/Button_vsync
+@onready var graphic_quality_button:Node=$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer20/Button_graphic_quality
 @onready var anti_aliasing_msaa_button:Node=$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer8/Button_anti_aliasing_msaa
+@onready var screen_space_button:Node=$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer19/Button_screen_space_aa
 @onready var ssao_button:Node=$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer2/Button_ssao
 @onready var ssil_button:Node=$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer3/Button_ssil
 @onready var sdfgi_button:Node=$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career/player_career_names/HBoxContainer4/Button_sdfgi
@@ -776,7 +901,9 @@ func user_data_text_control():
 
 var reslution_text_default:String#_ready
 var vsync_default:String="open"
+var graphic_quality_default:String="medium"
 var anti_aliasing_msaa_default:String="4x"
+var screen_space_default:String="FXAA"
 var ssao_default:String="open"
 var ssil_default:String="open"
 var sdfgi_default:String="close"
@@ -912,6 +1039,26 @@ func _on_button_vsync_button_down() -> void:
 			UserData.vsync_data=DisplayServer.VSYNC_DISABLED
 			return
 
+func _on_button_graphic_quality_button_down() -> void:
+	$user_manu_button_press_audio.play()
+	if about_the_game_menu.visible==false:
+		if graphic_quality_button.text=="low":
+			graphic_quality_button.text="medium"
+			UserData.graphic_quality_data="medium"
+			return
+		if graphic_quality_button.text=="medium":
+			graphic_quality_button.text="high"
+			UserData.graphic_quality_data="high"
+			return
+		if graphic_quality_button.text=="high":
+			graphic_quality_button.text="ultra"
+			UserData.graphic_quality_data="ultra"
+			return
+		if graphic_quality_button.text=="ultra":
+			graphic_quality_button.text="low"
+			UserData.graphic_quality_data="low"
+			return
+
 func _on_button_antialiasingmsaa_button_down() -> void:
 	$user_manu_button_press_audio.play()
 	if about_the_game_menu.visible==false:
@@ -932,6 +1079,21 @@ func _on_button_antialiasingmsaa_button_down() -> void:
 			UserData.anti_aliasing_msaa_data=Viewport.MSAA_8X
 			return
 
+func _on_button_screen_space_aa_button_down() -> void:
+	$user_manu_button_press_audio.play()
+	if about_the_game_menu.visible==false:
+		if screen_space_button.text=="FXAA":
+			screen_space_button.text="SMAA"
+			UserData.screen_space_aa_data=Viewport.SCREEN_SPACE_AA_SMAA
+			return
+		if screen_space_button.text=="SMAA":
+			screen_space_button.text="disabled"
+			UserData.screen_space_aa_data=Viewport.SCREEN_SPACE_AA_DISABLED
+			return
+		if screen_space_button.text=="disabled":
+			screen_space_button.text="FXAA"
+			UserData.screen_space_aa_data=Viewport.SCREEN_SPACE_AA_FXAA
+			return
 
 func _on_button_ssao_button_down() -> void:
 	$user_manu_button_press_audio.play()
@@ -1072,43 +1234,56 @@ func _on_button_texture_size_button_down() -> void:
 @onready var snow_basin_environment:Resource=preload("res://assets/scenes/snow_basin/snow_basin.tres")
 @onready var office_environment:Resource=preload("res://assets/scenes/office/office_main_scene.tres")
 
+@onready var secret_laboratory_environment:Resource=preload("res://assets/scenes/secret_laboratory/secret_laboratory.tres")
+
 func apply_options():
 	get_viewport().content_scale_size=UserData.reslution_vec_data
 	resolution_button.text=str(int(UserData.reslution_vec_data.x))+"-"+str(int(UserData.reslution_vec_data.y))
 	
 	DisplayServer.window_set_vsync_mode(UserData.vsync_data)
-	
+	set_graphic_quality()
 	get_viewport().msaa_3d=UserData.anti_aliasing_msaa_data
+	get_viewport().screen_space_aa=UserData.screen_space_aa_data
+	if UserData.screen_space_aa_data==Viewport.SCREEN_SPACE_AA_DISABLED:
+		RenderingServer.viewport_set_use_taa(get_viewport().get_viewport_rid(),true)
+	else:
+		RenderingServer.viewport_set_use_taa(get_viewport().get_viewport_rid(),false)
 	
 	blood_strike_environment.set_ssao_enabled(UserData.ssao_data)
 	space_station_simple_environment.set_ssao_enabled(UserData.ssao_data)
 	snow_basin_environment.set_ssao_enabled(UserData.ssao_data)
 	office_environment.set_ssao_enabled(UserData.ssao_data)
+	secret_laboratory_environment.set_ssao_enabled(UserData.ssao_data)
 	
 	blood_strike_environment.set_ssil_enabled(UserData.ssil_data)
 	space_station_simple_environment.set_ssil_enabled(UserData.ssil_data)
 	snow_basin_environment.set_ssil_enabled(UserData.ssil_data)
 	office_environment.set_ssil_enabled(UserData.ssil_data)
+	secret_laboratory_environment.set_ssil_enabled(UserData.ssil_data)
 	
 	blood_strike_environment.set_sdfgi_enabled(UserData.sdfgi_data)
 	space_station_simple_environment.set_sdfgi_enabled(UserData.sdfgi_data)
 	snow_basin_environment.set_sdfgi_enabled(UserData.sdfgi_data)
 	office_environment.set_sdfgi_enabled(UserData.sdfgi_data)
+	secret_laboratory_environment.set_sdfgi_enabled(UserData.sdfgi_data)
 	
 	blood_strike_environment.set_ssr_enabled(UserData.ssr_data)
 	space_station_simple_environment.set_ssr_enabled(UserData.ssr_data)
 	snow_basin_environment.set_ssr_enabled(UserData.ssr_data)
 	office_environment.set_ssr_enabled(UserData.ssr_data)
+	secret_laboratory_environment.set_ssr_enabled(UserData.ssr_data)
 	
 	blood_strike_environment.set_glow_enabled(UserData.glow_data)
 	space_station_simple_environment.set_glow_enabled(UserData.glow_data)
 	snow_basin_environment.set_glow_enabled(UserData.glow_data)
 	office_environment.set_glow_enabled(UserData.glow_data)
+	secret_laboratory_environment.set_glow_enabled(UserData.glow_data)
 	
 	blood_strike_environment.set_volumetric_fog_enabled(UserData.volumetric_fog_data)
 	space_station_simple_environment.set_volumetric_fog_enabled(UserData.volumetric_fog_data)
 	snow_basin_environment.set_volumetric_fog_enabled(UserData.volumetric_fog_data)
 	office_environment.set_volumetric_fog_enabled(UserData.volumetric_fog_data)
+	secret_laboratory_environment.set_volumetric_fog_enabled(UserData.volumetric_fog_data)
 	
 	
 	mouse_range_node.value=UserData.mouse_seveitivity_data
@@ -1120,7 +1295,90 @@ func apply_options():
 	UserData.crosshair_data=crosshair_node.value
 	UserData.lod_data=lod_node.value
 	UserData.render_resolution_data=render_resolution_node.value
-	
+
+func set_graphic_quality():
+	if UserData.graphic_quality_data=="low":
+		RenderingServer.viewport_set_occlusion_culling_build_quality(0)#0/1/2
+		RenderingServer.viewport_set_occlusion_rays_per_thread(128)#128/256/512
+		get_viewport().set_anisotropic_filtering_level(0)#0/1/2/3/4
+		RenderingServer.directional_shadow_atlas_set_size(512,true)#512/1024/2048/4096
+		RenderingServer.directional_soft_shadow_filter_set_quality(0)#0/1/2/3/4/5
+		RenderingServer.positional_soft_shadow_filter_set_quality(0)#0/1/2/3/4/5
+		RenderingServer.viewport_set_positional_shadow_atlas_size(get_viewport().get_viewport_rid(),512,true)#512/1024/2048/4096
+		RenderingServer.gi_set_use_half_resolution(false)#true/false
+		RenderingServer.voxel_gi_set_quality(0)#0/1
+		RenderingServer.environment_set_sdfgi_ray_count(0)#0/1/2/3/4/5/6
+		RenderingServer.environment_set_sdfgi_frames_to_converge(0)#0,1,2,3,4,5
+		RenderingServer.environment_set_sdfgi_frames_to_update_light(0)#0/1/2/3/4
+		RenderingServer.camera_attributes_set_dof_blur_bokeh_shape(0)#0,1,2
+		RenderingServer.environment_set_ssao_quality(0,false,0.1,0,50,300)#0/1/2/3/4,true/false,0.1/0.3/0.5/0.8/1.0,0/1/2)
+		RenderingServer.environment_set_ssil_quality(0,false,0.1,3,50,300)#0/1/2/3/4,true/false,0.1/0.3/0.5/0.8/1.0,3/4/5)
+		RenderingServer.environment_glow_set_use_bicubic_upscale(false)#/true/false
+		RenderingServer.environment_set_ssr_half_size(true)#true/false
+		RenderingServer.sub_surface_scattering_set_quality(0)#0/1/2
+		RenderingServer.environment_set_volumetric_fog_volume_size(32,32)#32,32/64,64/128,128
+	elif UserData.graphic_quality_data=="medium":
+		RenderingServer.viewport_set_occlusion_culling_build_quality(1)#0/1/2
+		RenderingServer.viewport_set_occlusion_rays_per_thread(256)#128/256/512
+		get_viewport().set_anisotropic_filtering_level(2)#0/1/2/3/4
+		RenderingServer.directional_shadow_atlas_set_size(1024,true)#512/1024/2048/4096
+		RenderingServer.directional_soft_shadow_filter_set_quality(2)#0/1/2/3/4/5
+		RenderingServer.positional_soft_shadow_filter_set_quality(2)#0/1/2/3/4/5
+		RenderingServer.viewport_set_positional_shadow_atlas_size(get_viewport().get_viewport_rid(),1024,true)#512/1024/2048/4096
+		RenderingServer.gi_set_use_half_resolution(true)#true/false
+		RenderingServer.voxel_gi_set_quality(0)#0/1
+		RenderingServer.environment_set_sdfgi_ray_count(1)#0/1/2/3/4/5/6
+		RenderingServer.environment_set_sdfgi_frames_to_converge(3)#0,1,2,3,4,5
+		RenderingServer.environment_set_sdfgi_frames_to_update_light(2)#0/1/2/3/4
+		RenderingServer.camera_attributes_set_dof_blur_bokeh_shape(1)#0,1,2
+		RenderingServer.environment_set_ssao_quality(2,true,0.5,1,50,300)#0/1/2/3/4,true/false,0.1/0.3/0.5/0.8/1.0,0/1/2)
+		RenderingServer.environment_set_ssil_quality(2,true,0.5,4,50,300)#0/1/2/3/4,true/false,0.1/0.3/0.5/0.8/1.0,3/4/5)
+		RenderingServer.environment_glow_set_use_bicubic_upscale(false)#/true/false
+		RenderingServer.environment_set_ssr_half_size(true)#true/false
+		RenderingServer.sub_surface_scattering_set_quality(1)#0/1/2/3
+		RenderingServer.environment_set_volumetric_fog_volume_size(64,64)#32,32/64,64/128,128
+	elif UserData.graphic_quality_data=="high":
+		RenderingServer.viewport_set_occlusion_culling_build_quality(2)#0/1/2
+		RenderingServer.viewport_set_occlusion_rays_per_thread(512)#128/256/512
+		get_viewport().set_anisotropic_filtering_level(3)#0/1/2/3/4
+		RenderingServer.directional_shadow_atlas_set_size(2048,true)#512/1024/2048/4096
+		RenderingServer.directional_soft_shadow_filter_set_quality(4)#0/1/2/3/4/5
+		RenderingServer.positional_soft_shadow_filter_set_quality(4)#0/1/2/3/4/5
+		RenderingServer.viewport_set_positional_shadow_atlas_size(get_viewport().get_viewport_rid(),2048,true)#512/1024/2048/4096
+		RenderingServer.gi_set_use_half_resolution(false)#true/false
+		RenderingServer.voxel_gi_set_quality(1)#0/1
+		RenderingServer.environment_set_sdfgi_ray_count(4)#0/1/2/3/4/5/6
+		RenderingServer.environment_set_sdfgi_frames_to_converge(4)#0,1,2,3,4,5
+		RenderingServer.environment_set_sdfgi_frames_to_update_light(3)#0/1/2/3/4
+		RenderingServer.camera_attributes_set_dof_blur_bokeh_shape(2)#0,1,2
+		RenderingServer.environment_set_ssao_quality(2,true,0.8,1,50,300)#0/1/2/3/4,true/false,0.1/0.3/0.5/0.8/1.0,0/1/2)
+		RenderingServer.environment_set_ssil_quality(2,true,0.8,4,50,300)#0/1/2/3/4,true/false,0.1/0.3/0.5/0.8/1.0,3/4/5)
+		RenderingServer.environment_glow_set_use_bicubic_upscale(true)#/true/false
+		RenderingServer.environment_set_ssr_half_size(false)#true/false
+		RenderingServer.sub_surface_scattering_set_quality(2)#0/1/2/3
+		RenderingServer.environment_set_volumetric_fog_volume_size(64,64)#32,32/64,64/128,128
+	elif UserData.graphic_quality_data=="ultra":
+		RenderingServer.viewport_set_occlusion_culling_build_quality(2)#0/1/2
+		RenderingServer.viewport_set_occlusion_rays_per_thread(512)#128/256/512
+		get_viewport().set_anisotropic_filtering_level(4)#0/1/2/3/4
+		RenderingServer.directional_shadow_atlas_set_size(4096,true)#512/1024/2048/4096
+		RenderingServer.directional_soft_shadow_filter_set_quality(5)#0/1/2/3/4/5
+		RenderingServer.positional_soft_shadow_filter_set_quality(5)#0/1/2/3/4/5
+		RenderingServer.viewport_set_positional_shadow_atlas_size(get_viewport().get_viewport_rid(),4096,true)#512/1024/2048/4096
+		RenderingServer.gi_set_use_half_resolution(false)#true/false
+		RenderingServer.voxel_gi_set_quality(1)#0/1
+		RenderingServer.environment_set_sdfgi_ray_count(6)#0/1/2/3/4/5/6
+		RenderingServer.environment_set_sdfgi_frames_to_converge(5)#0,1,2,3,4,5
+		RenderingServer.environment_set_sdfgi_frames_to_update_light(4)#0/1/2/3/4
+		RenderingServer.camera_attributes_set_dof_blur_bokeh_shape(2)#0,1,2
+		RenderingServer.environment_set_ssao_quality(2,true,1.0,2,50,300)#0/1/2/3/4,true/false,0.1/0.3/0.5/0.8/1.0,0/1/2)
+		RenderingServer.environment_set_ssil_quality(2,true,1.0,5,50,300)#0/1/2/3/4,true/false,0.1/0.3/0.5/0.8/1.0,3/4/5)
+		RenderingServer.environment_glow_set_use_bicubic_upscale(true)#/true/false
+		RenderingServer.environment_set_ssr_half_size(true)#true/false
+		RenderingServer.sub_surface_scattering_set_quality(3)#0/1/2/3
+		RenderingServer.environment_set_volumetric_fog_volume_size(128,128)#32,32/64,64/128,128
+		
+
 func _on_apply_options_button_down() -> void:
 	$user_manu_button_press_audio.play()
 	if about_the_game_menu.visible==false:
@@ -1128,6 +1386,7 @@ func _on_apply_options_button_down() -> void:
 		UserData.user_options_save()
 		if $user_options.visible==true:
 			$user_options.visible=false
+			$Control_button_menu.visible=true
 
 func _on_reset_options_button_down() -> void:
 	$user_manu_button_press_audio.play()
@@ -1138,8 +1397,14 @@ func _on_reset_options_button_down() -> void:
 		vsync_button.text=vsync_default
 		UserData.vsync_data=UserData.vsync_data_default
 		
+		graphic_quality_button.text=graphic_quality_default
+		UserData.graphic_quality_data=UserData.graphic_quality_data_default
+		
 		anti_aliasing_msaa_button.text=anti_aliasing_msaa_default
 		UserData.anti_aliasing_msaa_data=UserData.anti_aliasing_msaa_data_default
+		
+		screen_space_button.text=screen_space_default
+		UserData.screen_space_aa_data=UserData.screen_space_aa_data_default
 		
 		ssao_button.text=ssao_default
 		UserData.ssao_data=UserData.ssao_data_default
@@ -1183,13 +1448,14 @@ func _on_reset_options_button_down() -> void:
 		texture_size_button.text=str(texture_size_default)+"-"+str(texture_size_default)
 		UserData.texture_size_data=UserData.texture_size_data_default
 func _on_exit_options_button_down() -> void:
-	if FileAccess.file_exists("user://SaveOptions0.4.data"):
+	if FileAccess.file_exists("user://SaveOptions0.41.data"):
 		UserData.user_options_load()
 		apply_options()
 	$user_manu_button_press_audio.play()
 	if about_the_game_menu.visible==false:
 		if $user_options.visible==true:
 			$user_options.visible=false
+			$Control_button_menu.visible=true
 #options
 var kills_data:String=""
 var kills_data_n:int=0
@@ -1315,10 +1581,14 @@ func _on_button_resolution_mouse_entered() -> void:
 func _on_button_vsync_mouse_entered() -> void:
 	$user_manu_button_audio.play()
 
+func _on_button_graphic_quality_mouse_entered() -> void:
+	$user_manu_button_audio.play()
 
 func _on_button_anti_aliasing_msaa_mouse_entered() -> void:
 	$user_manu_button_audio.play()
 
+func _on_button_screen_space_aa_mouse_entered() -> void:
+	$user_manu_button_audio.play()
 
 func _on_button_ssao_mouse_entered() -> void:
 	$user_manu_button_audio.play()
@@ -1393,4 +1663,260 @@ func _on_button_texture_size_mouse_entered() -> void:
 	$user_manu_button_audio.play()
 
 func _on_button_ssr_mouse_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+
+
+func _on_zombie_button_down() -> void:
+	$user_manu_button_press_audio.play()
+	if $game_load.visible==true:
+		mode_label_text.text="Zombie"
+
+func _on_zombie_mouse_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_secret_laboratory_button_down() -> void:
+	$user_manu_button_press_audio.play()
+	if $game_load.visible==true:
+		map_label_text.text="Secret Laboratory"
+
+
+func _on_secret_laboratory_mouse_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_okmode_alert_button_down() -> void:
+	$mode_alert.visible=false
+
+@onready var joy_cursor=$JoyCursor
+func joy_control_menu():
+	var focused_control=get_viewport().gui_get_focus_owner()
+	if $Control_button_menu.visible==true:
+		if focused_control==null:
+			$Control_button_menu/button_menu/PanelContainer/VBoxContainer/TextureButton_start.grab_focus()
+		
+	else:
+		if $game_load.visible==true:
+			if focused_control==null:
+				$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer/cancel_button.grab_focus()
+			if $game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer.current_tab==0:
+				if Input.get_vector("turn_left_xbox","turn_right_xbox","turn_up_xbox","turn_down_xbox").y>0.5:
+					$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer.scroll_vertical+=3
+				if Input.get_vector("turn_left_xbox","turn_right_xbox","turn_up_xbox","turn_down_xbox").y<-0.5:
+					$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Maps/PanelContainer_maps/ScrollContainer.scroll_vertical-=3
+			if $game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer.current_tab==1:
+				if Input.get_vector("turn_left_xbox","turn_right_xbox","turn_up_xbox","turn_down_xbox").y>0.5:
+					$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Mode/PanelContainer_mode/ScrollContainer.scroll_vertical+=3
+				if Input.get_vector("turn_left_xbox","turn_right_xbox","turn_up_xbox","turn_down_xbox").y<-0.5:
+					$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Mode/PanelContainer_mode/ScrollContainer.scroll_vertical-=3
+			if $game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer.current_tab==2:
+				if Input.get_vector("turn_left_xbox","turn_right_xbox","turn_up_xbox","turn_down_xbox").y>0.5:
+					$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Setting/PanelContainer_mode/ScrollContainer.scroll_vertical+=3
+				if Input.get_vector("turn_left_xbox","turn_right_xbox","turn_up_xbox","turn_down_xbox").y<-0.5:
+					$game_load/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/TabContainer/Setting/PanelContainer_mode/ScrollContainer.scroll_vertical-=3
+		if $user_career.visible==true:
+			if focused_control==null:
+				$user_career/PanelContainer/MarginContainer/HBoxContainer/save_data_control/exit.grab_focus()
+		if $user_options.visible==true:
+			if focused_control==null:
+				$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/about_the_game.grab_focus()
+			if Input.get_vector("turn_left_xbox","turn_right_xbox","turn_up_xbox","turn_down_xbox").y>0.5:
+				$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career.scroll_vertical+=3
+			if Input.get_vector("turn_left_xbox","turn_right_xbox","turn_up_xbox","turn_down_xbox").y<-0.5:
+				$user_options/PanelContainer/MarginContainer/HBoxContainer/ScrollContainer_career.scroll_vertical-=3
+		if $quit_verify.visible==true:
+			if focused_control==null:
+				$quit_verify/MarginContainer/VBoxContainer/HBoxContainer/no_button.grab_focus()
+				
+	if $user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/about_the_game/about_the_game_menu.visible==true:
+		$user_options/PanelContainer/MarginContainer/HBoxContainer/save_data_control/about_the_game/about_the_game_menu/MarginContainer/VBoxContainer/HBoxContainer_ok/Button_ok_atg.grab_focus()
+
+
+func _on_team_death_match_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_difficulty_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_okmode_alert_focus_entered() -> void:
+	pass # Replace with function body.
+
+
+func _on_yes_button_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_ok_focus_entered() -> void:
+	$main_menu_button_audio.play()
+
+
+func _on_data_folder_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_resolution_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_texture_button_start_focus_entered() -> void:
+	#$main_menu_button_audio.play()
+	pass
+
+
+func _on_button_blood_strike_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_free_for_all_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_bot_num_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_ai_sword_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_ai_grenade_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_max_kills_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_game_time_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_zombie_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_secret_laboratory_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_office_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_snow_basin_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_space_station_simple_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_texture_button_quit_focus_entered() -> void:
+	#$main_menu_button_audio.play()
+	pass
+
+
+func _on_no_button_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_exit_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_graphic_quality_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_texture_button_load_focus_entered() -> void:
+	#$main_menu_button_audio.play()
+	pass
+
+
+func _on_button_ssao_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_ok_atg_focus_entered() -> void:
+	$main_menu_button_audio.play()
+
+
+func _on_about_the_game_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_start_button_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_texture_button_options_focus_entered() -> void:
+	#$main_menu_button_audio.play()
+	pass
+
+
+func _on_cancel_button_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_exit_options_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_reset_options_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_apply_options_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_language_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_vsync_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_anti_aliasing_msaa_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_screen_space_aa_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_texture_size_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_grass_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_volumetric_fog_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_glow_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_voxel_gi_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_ssr_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_sdfgi_focus_entered() -> void:
+	$user_manu_button_audio.play()
+
+
+func _on_button_ssil_focus_entered() -> void:
 	$user_manu_button_audio.play()

@@ -171,14 +171,77 @@ var can_use_sword:int=0
 func _ready() -> void:
 	can_use_sword=can_use_sword_list.pick_random()
 	
+	# rifle pistol smg sniper shotgun machine_gun
+	using_weapon=["rifle","pistol","smg","sniper","shotgun","machine_gun"].pick_random()
+	
 	var want_running_random:int=randi_range(0,1)
 	if want_running_random==0:
 		want_running=false
 	else:
 		want_running=true
 	
-	
-	
+	if using_weapon=="rifle":
+		#$Skeleton/Skeleton3D/right_hand/rifle.queue_free()
+		$Skeleton/Skeleton3D/right_hand/smg.queue_free()
+		$Skeleton/Skeleton3D/right_hand/sniper.queue_free()
+		$Skeleton/Skeleton3D/right_hand/shotgun.queue_free()
+		$Skeleton/Skeleton3D/right_hand/machine_gun.queue_free()
+		
+		#$Skeleton/Skeleton3D/left_hand/rifle1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/smg1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/sniper1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/machine_gun_mag_3rd.queue_free()
+		$Skeleton/Skeleton3D/thumb_left/shotgun_ammo_model_3rd.queue_free()
+	if using_weapon=="smg":
+		$Skeleton/Skeleton3D/right_hand/rifle.queue_free()
+		#$Skeleton/Skeleton3D/right_hand/smg.queue_free()
+		$Skeleton/Skeleton3D/right_hand/sniper.queue_free()
+		$Skeleton/Skeleton3D/right_hand/shotgun.queue_free()
+		$Skeleton/Skeleton3D/right_hand/machine_gun.queue_free()
+		
+		$Skeleton/Skeleton3D/left_hand/rifle1_mag.queue_free()
+		#$Skeleton/Skeleton3D/left_hand/smg1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/sniper1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/machine_gun_mag_3rd.queue_free()
+		$Skeleton/Skeleton3D/thumb_left/shotgun_ammo_model_3rd.queue_free()
+	if using_weapon=="shotgun":
+		$Skeleton/Skeleton3D/right_hand/rifle.queue_free()
+		$Skeleton/Skeleton3D/right_hand/smg.queue_free()
+		$Skeleton/Skeleton3D/right_hand/sniper.queue_free()
+		#$Skeleton/Skeleton3D/right_hand/shotgun.queue_free()
+		$Skeleton/Skeleton3D/right_hand/machine_gun.queue_free()
+		
+		$Skeleton/Skeleton3D/left_hand/rifle1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/smg1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/sniper1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/machine_gun_mag_3rd.queue_free()
+		#$Skeleton/Skeleton3D/thumb_left/shotgun_ammo_model_3rd.queue_free()
+
+	if using_weapon=="sniper":
+		$Skeleton/Skeleton3D/right_hand/rifle.queue_free()
+		$Skeleton/Skeleton3D/right_hand/smg.queue_free()
+		#$Skeleton/Skeleton3D/right_hand/sniper.queue_free()
+		$Skeleton/Skeleton3D/right_hand/shotgun.queue_free()
+		$Skeleton/Skeleton3D/right_hand/machine_gun.queue_free()
+		
+		$Skeleton/Skeleton3D/left_hand/rifle1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/smg1_mag.queue_free()
+		#$Skeleton/Skeleton3D/left_hand/sniper1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/machine_gun_mag_3rd.queue_free()
+		$Skeleton/Skeleton3D/thumb_left/shotgun_ammo_model_3rd.queue_free()
+	if using_weapon=="machine_gun":
+		$Skeleton/Skeleton3D/right_hand/rifle.queue_free()
+		$Skeleton/Skeleton3D/right_hand/smg.queue_free()
+		$Skeleton/Skeleton3D/right_hand/sniper.queue_free()
+		$Skeleton/Skeleton3D/right_hand/shotgun.queue_free()
+		#$Skeleton/Skeleton3D/right_hand/machine_gun.queue_free()
+		
+		$Skeleton/Skeleton3D/left_hand/rifle1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/smg1_mag.queue_free()
+		$Skeleton/Skeleton3D/left_hand/sniper1_mag.queue_free()
+		#$Skeleton/Skeleton3D/left_hand/machine_gun_mag_3rd.queue_free()
+		$Skeleton/Skeleton3D/thumb_left/shotgun_ammo_model_3rd.queue_free()
+		
 	set_floor_snap_length(10)
 	shoot_point_ray_cast_node.add_exception(self)
 	ai_search_enemy_node.add_exception(self)
@@ -262,8 +325,7 @@ func _ready() -> void:
 			player_models[pm].set_cast_shadows_setting(1)
 	
 	
-	# rifle pistol smg sniper shotgun machine_gun
-	using_weapon=["rifle","pistol","smg","sniper","shotgun","machine_gun"].pick_random()
+
 	
 	if first_ready==false:
 		hand_state_anim.start(using_weapon+"_first_ready")
@@ -799,37 +861,37 @@ var rifle_current_ammos:int=30
 var rifle_current_max_ammos:int=30
 var rifle_ammos_needed:int=0
 #var rifle_spare_ammos=360*10
-var rifle_spare_ammos:int=3600
+var rifle_spare_ammos:int=120
 
 var pistol_current_ammos:int=12
 var pistol_current_max_ammos:int=12
 var pistol_ammos_needed:int=0
 #var pistol_spare_ammos=120*10
-var pistol_spare_ammos:int=1200
+var pistol_spare_ammos:int=72
 
 var smg_current_ammos:int=60
 var smg_current_max_ammos:int=60
 var smg_ammos_needed:int=0
 #var smg_spare_ammos=1200*10
-var smg_spare_ammos:int=12000
+var smg_spare_ammos:int=300
 
 var sniper_current_ammos:int=4
 var sniper_current_max_ammos:int=4
 var sniper_ammos_needed:int=0
 #var sniper_spare_ammos=32*10
-var sniper_spare_ammos:int=320
+var sniper_spare_ammos:int=32
 
 var shotgun_current_ammos:int=6
 var shotgun_current_max_ammos:int=6
 var shotgun_ammos_needed:int=0
 #var shotgun_spare_ammos=120*10
-var shotgun_spare_ammos:int=1200
+var shotgun_spare_ammos:int=36
 
 var machine_gun_current_ammos:int=100
 var machine_gun_current_max_ammos:int=100
 var machine_gun_ammos_needed:int=0
 #var machine_gun_spare_ammos=1200*10
-var machine_gun_spare_ammos:int=12000
+var machine_gun_spare_ammos:int=300
 
 var using_weapon_current_ammos:int=0
 var using_weapon_current_max_ammos:int=0
@@ -837,12 +899,12 @@ var using_weapon_ammos_needed:int=0
 var using_weapon_spare_ammos:int=0
 
 
-var rifle_bullet_speed:int=200
-var pistol_bullet_speed:int=200
-var smg_bullet_speed:int=200
-var sniper_bullet_speed:int=300
-var shotgun_bullet_speed:int=200
-var machine_gun_bullet_speed:int=200
+var rifle_bullet_speed:float=1000
+var pistol_bullet_speed:float=1000
+var smg_bullet_speed:float=1000
+var sniper_bullet_speed:float=1000
+var shotgun_bullet_speed:float=1000
+var machine_gun_bullet_speed:float=1000
 func player_weapons():
 	#---------ammos-------------
 	if using_weapon=="rifle":
@@ -1826,39 +1888,41 @@ func ai_grenade_throw_1st_anim_event2():
 
 @onready var sword_trigger:Node=$Skeleton/Skeleton3D/sword_attack_trigger
 func ai_sword_attack_anim_event():
-	var audio_id:Array[int]=[0,1,2]
-	var a_id:int=audio_id.pick_random()
-	if a_id==0:
-		var sword_attack_audio:Resource=preload("res://assets/audios/sword_attack_audio.tscn")
-		var saa:Node=sword_attack_audio.instantiate()
-		saa.get_children()[0].autoplay=true
-		sword_trigger.add_child(saa)
-	elif a_id==1:
-		var sword_attack_audio:Resource=preload("res://assets/audios/sword_attack_audio.tscn")
-		var saa:Node=sword_attack_audio.instantiate()
-		saa.get_children()[1].autoplay=true
-		sword_trigger.add_child(saa)
-	elif a_id==2:
-		var sword_attack_audio:Resource=preload("res://assets/audios/sword_attack_audio.tscn")
-		var saa:Node=sword_attack_audio.instantiate()
-		saa.get_children()[2].autoplay=true
-		sword_trigger.add_child(saa)
+	if player_die==false:
+		var audio_id:Array[int]=[0,1,2]
+		var a_id:int=audio_id.pick_random()
+		if a_id==0:
+			var sword_attack_audio:Resource=preload("res://assets/audios/sword_attack_audio.tscn")
+			var saa:Node=sword_attack_audio.instantiate()
+			saa.get_children()[0].autoplay=true
+			sword_trigger.add_child(saa)
+		elif a_id==1:
+			var sword_attack_audio:Resource=preload("res://assets/audios/sword_attack_audio.tscn")
+			var saa:Node=sword_attack_audio.instantiate()
+			saa.get_children()[1].autoplay=true
+			sword_trigger.add_child(saa)
+		elif a_id==2:
+			var sword_attack_audio:Resource=preload("res://assets/audios/sword_attack_audio.tscn")
+			var saa:Node=sword_attack_audio.instantiate()
+			saa.get_children()[2].autoplay=true
+			sword_trigger.add_child(saa)
 func ai_sword_attack1_anim_event():
-	if sword_trigger.has_overlapping_bodies():
-		for st in sword_trigger.get_overlapping_bodies():
-			if st!=self:
-				if scene_root.mode=="team_death_match":
-					if st.TDM_team!=TDM_team:
+	if player_die==false:
+		if sword_trigger.has_overlapping_bodies():
+			for st in sword_trigger.get_overlapping_bodies():
+				if st!=self:
+					if scene_root.mode=="team_death_match":
+						if st.TDM_team!=TDM_team:
+							st.hit_loss_health_event(100)
+							st.murderer=self
+							var sword_kill_audio:Resource=preload("res://assets/audios/sword_kill_enemy_audio.tscn")
+							var ska:Node=sword_kill_audio.instantiate()
+							ska.position=sword_trigger.global_position
+							scene_root.add_child(ska)
+					if scene_root.mode=="free_for_all":
 						st.hit_loss_health_event(100)
 						st.murderer=self
 						var sword_kill_audio:Resource=preload("res://assets/audios/sword_kill_enemy_audio.tscn")
 						var ska:Node=sword_kill_audio.instantiate()
 						ska.position=sword_trigger.global_position
 						scene_root.add_child(ska)
-				if scene_root.mode=="free_for_all":
-					st.hit_loss_health_event(100)
-					st.murderer=self
-					var sword_kill_audio:Resource=preload("res://assets/audios/sword_kill_enemy_audio.tscn")
-					var ska:Node=sword_kill_audio.instantiate()
-					ska.position=sword_trigger.global_position
-					scene_root.add_child(ska)

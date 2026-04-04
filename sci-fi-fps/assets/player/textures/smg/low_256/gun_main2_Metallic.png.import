@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bkku1a7pg3lt2"
 path.s3tc="res://.godot/imported/gun_main2_Metallic.png-db763512f4824638f1f1c7abdf3584cd.s3tc.ctex"
+path.etc2="res://.godot/imported/gun_main2_Metallic.png-db763512f4824638f1f1c7abdf3584cd.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/smg/low_256/gun_main2_Metallic.png"
-dest_files=["res://.godot/imported/gun_main2_Metallic.png-db763512f4824638f1f1c7abdf3584cd.s3tc.ctex"]
+dest_files=["res://.godot/imported/gun_main2_Metallic.png-db763512f4824638f1f1c7abdf3584cd.s3tc.ctex", "res://.godot/imported/gun_main2_Metallic.png-db763512f4824638f1f1c7abdf3584cd.etc2.ctex"]
 
 [params]
 

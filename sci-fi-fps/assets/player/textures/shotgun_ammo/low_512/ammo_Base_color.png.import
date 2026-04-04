@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://7x4k5sydiy4t"
 path.s3tc="res://.godot/imported/ammo_Base_color.png-3ca465e8b32b2ec0d3b30b17804b330b.s3tc.ctex"
+path.etc2="res://.godot/imported/ammo_Base_color.png-3ca465e8b32b2ec0d3b30b17804b330b.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/shotgun_ammo/low_512/ammo_Base_color.png"
-dest_files=["res://.godot/imported/ammo_Base_color.png-3ca465e8b32b2ec0d3b30b17804b330b.s3tc.ctex"]
+dest_files=["res://.godot/imported/ammo_Base_color.png-3ca465e8b32b2ec0d3b30b17804b330b.s3tc.ctex", "res://.godot/imported/ammo_Base_color.png-3ca465e8b32b2ec0d3b30b17804b330b.etc2.ctex"]
 
 [params]
 

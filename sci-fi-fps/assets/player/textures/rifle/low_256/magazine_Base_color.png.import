@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://d1b8pg0qu15n2"
 path.s3tc="res://.godot/imported/magazine_Base_color.png-3cf116ffa7690e09ea37e4b38f8e46ef.s3tc.ctex"
+path.etc2="res://.godot/imported/magazine_Base_color.png-3cf116ffa7690e09ea37e4b38f8e46ef.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/rifle/low_256/magazine_Base_color.png"
-dest_files=["res://.godot/imported/magazine_Base_color.png-3cf116ffa7690e09ea37e4b38f8e46ef.s3tc.ctex"]
+dest_files=["res://.godot/imported/magazine_Base_color.png-3cf116ffa7690e09ea37e4b38f8e46ef.s3tc.ctex", "res://.godot/imported/magazine_Base_color.png-3cf116ffa7690e09ea37e4b38f8e46ef.etc2.ctex"]
 
 [params]
 

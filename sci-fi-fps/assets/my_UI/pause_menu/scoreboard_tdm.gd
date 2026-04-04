@@ -353,10 +353,10 @@ func _physics_process(delta: float) -> void:
 
 func _input(event: InputEvent) -> void:
 	if Input.is_action_just_pressed("mouse_wheel_up"):
-		if scale.x>=0.1:
-			scale.x+=0.05
-			scale.y+=0.05
+		if $Camera2D.zoom.x>=0.1:
+			$Camera2D.zoom.x+=0.05
+			$Camera2D.zoom.y+=0.05
 	if Input.is_action_just_pressed("mouse_wheel_down"):
-		if scale.x<=1:
-			scale.x-=0.05
-			scale.y-=0.05
+		if $Camera2D.zoom.x<=1:
+			$Camera2D.zoom.x-=0.05
+			$Camera2D.zoom.y-=0.05

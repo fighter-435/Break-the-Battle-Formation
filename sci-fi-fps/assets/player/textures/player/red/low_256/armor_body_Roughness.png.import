@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dh4mn20trl7w"
 path.s3tc="res://.godot/imported/armor_body_Roughness.png-31243eb811ea03283ab3fb76af82efa3.s3tc.ctex"
+path.etc2="res://.godot/imported/armor_body_Roughness.png-31243eb811ea03283ab3fb76af82efa3.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/red/low_256/armor_body_Roughness.png"
-dest_files=["res://.godot/imported/armor_body_Roughness.png-31243eb811ea03283ab3fb76af82efa3.s3tc.ctex"]
+dest_files=["res://.godot/imported/armor_body_Roughness.png-31243eb811ea03283ab3fb76af82efa3.s3tc.ctex", "res://.godot/imported/armor_body_Roughness.png-31243eb811ea03283ab3fb76af82efa3.etc2.ctex"]
 
 [params]
 

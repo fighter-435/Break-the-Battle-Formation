@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bvmyma477403s"
 path.s3tc="res://.godot/imported/book1_Base_color.png-d5eba881c2496fd83984dc466056b6cf.s3tc.ctex"
+path.etc2="res://.godot/imported/book1_Base_color.png-d5eba881c2496fd83984dc466056b6cf.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/scenes/office/book1/book1_Base_color.png"
-dest_files=["res://.godot/imported/book1_Base_color.png-d5eba881c2496fd83984dc466056b6cf.s3tc.ctex"]
+dest_files=["res://.godot/imported/book1_Base_color.png-d5eba881c2496fd83984dc466056b6cf.s3tc.ctex", "res://.godot/imported/book1_Base_color.png-d5eba881c2496fd83984dc466056b6cf.etc2.ctex"]
 
 [params]
 

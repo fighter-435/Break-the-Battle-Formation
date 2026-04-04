@@ -1,8 +1,6 @@
-[gd_scene load_steps=33 format=4 uid="uid://ejmrbme8gxe4"]
+[gd_scene format=4 uid="uid://b57ehlxy5cr0i"]
 
 [ext_resource type="Script" uid="uid://wdidxxmliyin" path="res://assets/player/scripts/death_match_test_scene.gd" id="1_tbygp"]
-[ext_resource type="PackedScene" uid="uid://7lvhebuxrav1" path="res://assets/player/prefab/hero_player_3rd.tscn" id="2_tbygp"]
-[ext_resource type="PackedScene" uid="uid://cy1fypj1ufrf6" path="res://assets/player/AI/prefab/hero_AI.tscn" id="3_8scek"]
 
 [sub_resource type="NavigationMesh" id="NavigationMesh_j7ecm"]
 vertices = PackedVector3Array(-9.28142, 16.248, -148.109, -0.781418, 16.248, -148.109, -0.281418, 16.248, -149.359, -16.0314, 16.248, -149.359, -25.7814, 16.248, -131.609, -10.7814, 16.248, -147.359, -31.2814, 16.248, -133.859, 0.968582, 16.248, -148.109, 2.46858, 16.248, -147.359, 7.71858, 16.248, -149.359, 34.7186, 16.248, -113.609, 39.7186, 16.248, -117.109, -12.5314, 0.497959, -110.859, -10.2814, 0.497959, -110.109, -5.03142, 0.497959, -113.109, 7.71858, 0.497959, -133.609, -0.281418, 0.497959, -142.109, -8.03142, 0.497959, -142.109, -27.0314, 0.497959, -122.109, -13.7814, 0.497959, -110.109, -54.7814, 16.248, -110.109, -58.7814, 16.248, -106.109, -53.0314, 16.248, -103.109, -54.7814, 16.248, -110.609, 24.2186, 0.497959, -116.359, -25.7814, 0.497959, -100.859, -25.0314, 0.497959, -100.109, -23.2814, 0.497959, -101.359, -21.0314, 0.747959, -100.609, -14.2814, 0.997959, -106.359, -15.0314, 0.497959, -108.359, -32.5314, 0.497959, -116.359, 44.7186, 16.248, -103.109, 51.4686, 16.248, -105.109, 50.7186, 16.248, -106.359, -43.2814, 0.497959, -105.109, -7.78142, 0.497959, -107.109, 28.7186, 0.497959, -111.609, -6.03142, 0.497959, -104.109, 34.9686, 0.497959, -105.109, -19.5314, 2.99796, -98.1089, -9.03142, 8.74796, -98.3589, -58.7814, 16.248, 106.141, -53.0314, 16.248, 103.141, -53.7814, 16.248, 101.891, -62.5314, 16.248, 102.641, -53.7814, 16.248, -101.859, -62.5314, 16.248, -102.609, -62.7814, 16.248, -59.3589, -25.7814, 0.497959, -97.8589, -19.2814, 0.497959, -81.3589, -18.0314, 0.497959, -81.3589, -18.0314, 0.497959, -88.3589, -19.5314, 0.497959, -88.3589, -33.0314, 0.497959, -66.6089, -31.0314, 0.497959, -67.8589, -22.0314, 0.497959, -78.6089, -20.7814, 0.497959, -80.6089, -22.2814, 0.497959, -90.1089, -47.7814, 0.497959, -100.609, -47.7814, 0.497959, -63.6089, -22.0314, 0.497959, -67.8589, -33.7814, 0.497959, -63.6089, -33.7814, 0.497959, -65.1089, 5.71858, 0.497959, -78.1089, 5.71858, 0.497959, -76.8589, 7.71858, 0.497959, -76.8589, 7.71858, 0.497959, -78.6089, -5.28142, 0.497959, -102.859, 10.4686, 0.497959, -81.3589, 13.2186, 0.497959, -81.3589, 4.96858, 0.497959, -79.6089, 8.96858, 0.497959, -80.6089, -6.28142, 0.497959, -96.3589, -13.0314, 0.497959, -89.8589, -16.0314, 0.497959, -80.8589, 2.96858, 0.497959, -80.8589, -5.28142, 0.497959, -99.3589, -16.5314, 0.497959, -81.3589, -15.2814, 0.497959, -88.6089, 14.7186, 0.497959, -80.6089, 39.4686, 0.497959, -63.8589, 39.4686, 0.497959, -100.609, 27.7186, 0.497959, -65.1089, 27.7186, 0.497959, -63.8589, 26.9686, 0.497959, -66.6089, 15.9686, 0.497959, -78.6089, 15.9686, 0.497959, -67.8589, 24.9686, 0.497959, -67.8589, 45.4686, 16.248, 101.891, 44.7186, 16.248, 103.141, 50.4686, 16.248, 106.141, 45.4686, 16.248, -101.859, 54.2186, 16.248, -102.609, 54.2186, 16.248, 102.641, 54.4686, 16.248, 62.8911, -6.03142, 13.998, -90.3589, -7.03142, 11.498, -94.8589, -16.2814, 9.49796, -90.1089, -8.95999, 13.248, -90.2875, -13.0314, 15.998, -82.3589, -5.03142, 16.248, -83.1089, -8.77129, 15.248, -86.363, -11.7664, 13.498, -87.8399, -11.5314, 17.248, -78.8589, -4.53142, 17.248, -79.3589, -4.53142, 17.248, -78.6089, -12.7814, 17.248, -76.3589, -3.03142, 17.248, -76.3589, -0.281418, 17.248, -54.3589, -0.0314178, 17.248, -75.6089, -1.53142, 17.248, -75.6089, -14.2814, 17.248, -75.6089, -16.2814, 17.248, -54.3589, -16.2814, 17.248, -75.6089, 5.71858, 0.497959, -75.3589, -4.28142, 0.497959, -52.8589, -1.53142, 0.497959, -52.8589, -1.53142, 0.497959, -54.3589, -4.28142, 0.497959, -54.3589, 7.71858, 0.497959, -65.6089, 4.96858, 0.497959, -73.8589, 2.96858, 0.497959, -72.6089, 7.21858, 0.497959, -65.1089, -5.03142, 0.497959, -55.8589, -0.781418, 0.497959, -55.8589, 1.21858, 0.497959, -57.1089, -13.7814, 0.497959, -72.6089, -13.2814, 0.497959, -65.1089, -7.03142, 0.497959, -57.1089, -13.7814, 0.497959, -65.6089, -13.7814, 0.497959, -57.1089, 7.71858, 0.497959, -57.1089, 10.7186, 17.248, -54.3589, 10.7186, 17.248, -75.6089, 27.7186, 0.497959, -62.3589, 24.9686, 0.497959, -59.6089, 15.9686, 0.497959, -59.6089, 16.2186, 0.497959, -51.6089, 26.9686, 0.497959, -60.8589, 14.9686, 0.497959, -49.6089, 3.21858, 0.497959, -48.8589, 3.21858, 0.497959, -28.3589, 5.21858, 0.497959, -28.3589, 6.71858, 0.497959, -27.6089, 13.4686, 0.497959, -48.8589, 7.96858, 0.497959, -25.6089, 7.96858, 0.497959, -23.6089, 39.4686, 0.497959, -23.6089, -22.2814, 0.497959, -51.6089, -22.0314, 0.497959, -59.6089, -31.0314, 0.497959, -59.6089, -33.7814, 0.497959, -62.3589, -21.0314, 0.497959, -49.6089, -33.0314, 0.497959, -60.8589, -13.2814, 0.497959, -27.6089, -19.5314, 0.497959, -48.8589, -14.5314, 0.497959, -25.6089, -11.7814, 0.497959, -28.3589, -9.53142, 0.497959, -28.3589, -9.53142, 0.497959, -48.8589, -14.5314, 0.497959, -24.1089, -47.7814, 0.497959, -24.3589, -1.53142, 0.497959, -51.6089, -4.28142, 0.497959, -51.6089, -7.03142, 0.497959, -48.8589, -0.281418, 0.497959, -49.6089, -5.53142, 0.497959, -49.6089, 1.21858, 0.497959, -48.8589, -47.7814, 0.497959, -9.85889, -14.5314, 0.497959, -10.1089, 7.96858, 0.497959, -10.6089, 39.4686, 0.497959, -10.6089, 1.21858, 17.998, -22.1089, 1.21858, 17.498, -23.1089, -8.03142, 17.498, -23.1089, -3.53142, 25.748, -9.10889, -3.03142, 25.748, -9.35889, -8.53142, 11.748, -22.3589, -8.53142, 11.748, -7.35889, 1.96858, 11.748, -7.35889, 1.96858, 11.748, -22.3589, -8.28142, 0.497959, -22.1089, -8.28142, 0.497959, -12.1089, 1.71858, 0.497959, -12.1089, 1.71858, 0.497959, -22.1089, 5.21858, 0.497959, -5.85889, 3.46858, 0.497959, -5.85889, 3.46858, 0.497959, 5.89111, 5.21858, 0.497959, 5.89111, 7.96858, 0.497959, -8.60889, 7.21858, 0.497959, -7.10889, 7.21858, 0.497959, 7.14111, 7.96858, 0.497959, 8.64111, 7.96858, 0.497959, 10.6411, 39.4686, 0.497959, 10.6411, -11.7814, 0.497959, 5.89111, -10.0314, 0.497959, 5.89111, -10.0314, 0.497959, -5.85889, -11.7814, 0.497959, -5.85889, -14.5314, 0.497959, -8.60889, -13.2814, 0.497959, 6.64111, -13.2814, 0.497959, -6.60889, -47.7814, 0.497959, 9.89111, -14.5314, 0.497959, 10.1411, -14.5314, 0.497959, 8.64111, -8.53142, 11.748, 7.39111, -8.53142, 11.748, 22.3911, 1.96858, 11.748, 22.3911, 1.96858, 11.748, 7.39111, -8.03142, 17.748, 22.8911, 1.21858, 17.498, 23.1411, -3.28142, 25.998, 9.14111, -4.2714, 21.748, 15.6271, -47.7814, 0.497959, 24.3911, -14.5314, 0.497959, 24.1411, 7.96858, 0.497959, 23.6411, 39.4686, 0.497959, 23.6411, -8.28142, 0.497959, 12.1411, -8.28142, 0.497959, 22.1411, 1.71858, 0.497959, 22.1411, 1.71858, 0.497959, 12.1411, 27.7186, 0.497959, 62.3911, 27.7186, 0.497959, 63.8911, 39.4686, 0.497959, 63.8911, 16.2186, 0.497959, 51.6411, 15.9686, 0.497959, 59.6411, 24.9686, 0.497959, 59.6411, 26.9686, 0.497959, 60.8911, 14.9686, 0.497959, 49.6411, 5.21858, 0.497959, 28.3911, 3.21858, 0.497959, 28.3911, 3.21858, 0.497959, 48.8911, 6.71858, 0.497959, 27.6411, 13.4686, 0.497959, 48.8911, 7.96858, 0.497959, 25.6411, -31.0314, 0.497959, 59.6411, -22.0314, 0.497959, 59.6411, -22.2814, 0.497959, 51.6411, -47.7814, 0.497959, 63.6411, -33.7814, 0.497959, 63.6411, -33.7814, 0.497959, 62.3911, -21.0314, 0.497959, 49.6411, -33.0314, 0.497959, 60.8911, -19.5314, 0.497959, 48.8911, -13.2814, 0.497959, 27.6411, -14.5314, 0.497959, 25.6411, -9.53142, 0.497959, 48.8911, -9.53142, 0.497959, 28.3911, -11.7814, 0.497959, 28.3911, -4.28142, 0.497959, 51.6411, -4.28142, 0.497959, 52.8911, -1.53142, 0.497959, 52.8911, -1.53142, 0.497959, 51.6411, -7.03142, 0.497959, 48.8911, -5.53142, 0.497959, 49.6411, -0.281418, 0.497959, 49.6411, 1.21858, 0.497959, 48.8911, 5.71858, 0.497959, 75.1411, 5.71858, 0.497959, 76.6411, 7.71858, 0.497959, 76.6411, -1.53142, 0.497959, 54.3911, -4.28142, 0.497959, 54.3911, -7.03142, 0.497959, 57.1411, -13.2814, 0.497959, 62.3911, -13.2814, 0.497959, 65.1411, -0.781418, 0.497959, 55.8911, -5.03142, 0.497959, 55.8911, 4.96858, 0.497959, 73.6411, 7.71858, 0.497959, 65.6411, 2.96858, 0.497959, 72.3911, 7.21858, 0.497959, 65.1411, 7.21858, 0.497959, 62.3911, 7.71858, 0.497959, 61.8911, 7.71858, 0.497959, 57.1411, 1.21858, 0.497959, 57.1411, -13.7814, 0.497959, 57.1411, -13.7814, 0.497959, 61.8911, -13.7814, 0.497959, 65.6411, -13.7814, 0.497959, 72.3911, -11.5314, 17.248, 78.6411, -4.53142, 17.248, 78.6411, -3.78142, 17.248, 76.8911, -12.7814, 17.248, 76.1411, -16.2814, 17.248, 54.3911, -16.2814, 17.248, 75.3911, -14.2814, 17.248, 75.3911, -1.53142, 17.248, 75.3911, 10.7186, 17.248, 54.3911, 10.7186, 17.248, 75.3911, -17.7814, 0.497959, 88.3911, -17.7814, 0.497959, 81.3911, -19.2814, 0.497959, 81.3911, -19.5314, 0.497959, 88.3911, -42.0314, 0.497959, 106.391, -25.7814, 0.497959, 98.8911, -25.7814, 0.497959, 97.6411, -20.7814, 0.497959, 80.6411, -22.2814, 0.497959, 90.1411, -47.7814, 0.497959, 100.641, -22.0314, 0.497959, 78.6411, -33.0314, 0.497959, 66.6411, -22.0314, 0.497959, 67.8911, -31.0314, 0.497959, 67.8911, -33.7814, 0.497959, 65.1411, -25.0314, 0.497959, 100.141, 5.71858, 0.497959, 77.8911, 7.71858, 0.497959, 78.6411, 10.4686, 0.497959, 81.3911, -5.28142, 0.497959, 102.891, -6.03142, 0.497959, 104.141, 13.2186, 0.497959, 81.3911, 4.96858, 0.497959, 79.3911, 8.96858, 0.497959, 80.6411, -15.5314, 0.497959, 80.6411, -13.5314, 0.497959, 89.3911, -6.28142, 0.497959, 96.3911, 2.96858, 0.497959, 80.6411, -5.28142, 0.497959, 99.3911, -16.5314, 0.497959, 81.3911, -15.0314, 0.497959, 88.6411, 39.4686, 0.497959, 100.641, 14.7186, 0.497959, 80.6411, 33.4686, 0.497959, 106.641, 27.7186, 0.497959, 65.1411, 26.9686, 0.497959, 66.6411, 24.9686, 0.497959, 67.8911, 15.9686, 0.497959, 67.8911, 15.9686, 0.497959, 78.6411, -5.03142, 15.998, 84.3911, -13.7814, 14.498, 84.1411, -9.40642, 15.748, 84.2661, -12.6564, 16.498, 81.3911, -6.03142, 13.998, 90.3911, -16.2814, 9.49796, 90.1411, -8.95999, 13.248, 90.3197, -7.29131, 14.748, 87.665, -8.78142, 8.99796, 98.1411, -6.78142, 11.998, 94.1411, -19.2814, 3.74796, 97.3911, -16.2762, 5.49796, 96.6639, -14.0314, 1.49796, 105.891, -21.0314, 0.747959, 100.641, -14.7713, 2.74796, 102.637, -15.0314, 0.497959, 107.641, -15.0314, 0.497959, 108.641, -23.2814, 0.497959, 101.391, -13.7814, 0.497959, 110.391, -26.2814, 0.497959, 122.891, -30.7814, 16.248, 134.391, -25.0314, 16.248, 132.391, 22.9686, 16.248, 133.891, 17.2186, 16.248, 131.891, 27.7186, 0.497959, 112.641, -8.53142, 0.497959, 108.141, -10.5314, 0.497959, 110.391, -4.78142, 0.497959, 113.891, 24.7186, 0.497959, 115.641, -12.5314, 0.497959, 111.141, -2.53142, 0.497959, 116.641, -8.03142, 0.497959, 142.141, -0.281418, 0.497959, 142.141, 6.96858, 0.497959, 134.391, 21.4686, 0.497959, 119.141, 0.968582, 16.248, 148.141, -0.781418, 16.248, 148.141, -0.281418, 16.248, 149.391, 2.46858, 16.248, 147.391, 7.71858, 16.248, 149.391, -9.28142, 16.248, 148.141, -16.0314, 16.248, 149.391, -10.7814, 16.248, 147.391)
@@ -339,391 +337,318 @@ height = 4.966
 [sub_resource type="BoxShape3D" id="BoxShape3D_xrs1y"]
 size = Vector3(336.477, 1349.03, 1407.61)
 
-[node name="death_match_test" type="Node3D"]
+[node name="death_match_test" type="Node3D" unique_id=1413883132]
 script = ExtResource("1_tbygp")
 
-[node name="map" type="Node3D" parent="."]
+[node name="map" type="Node3D" parent="." unique_id=1337993844]
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="map"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="map" unique_id=1420860985]
 navigation_mesh = SubResource("NavigationMesh_j7ecm")
 
-[node name="deah_match_test_model" type="Node3D" parent="map/NavigationRegion3D"]
+[node name="deah_match_test_model" type="Node3D" parent="map/NavigationRegion3D" unique_id=1121268781]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 0, 0, 0)
 
-[node name="body_ship" type="MeshInstance3D" parent="map/NavigationRegion3D/deah_match_test_model"]
+[node name="body_ship" type="MeshInstance3D" parent="map/NavigationRegion3D/deah_match_test_model" unique_id=213223248]
 transform = Transform3D(25.702, 0, 0, 0, 1.58527, 0, 0, 0, 46.7265, 0, -1.48666, -4.14916)
 layers = 2
 mesh = SubResource("ArrayMesh_u545u")
 skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="map/NavigationRegion3D/deah_match_test_model/body_ship"]
+[node name="StaticBody3D" type="StaticBody3D" parent="map/NavigationRegion3D/deah_match_test_model/body_ship" unique_id=952188277]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="map/NavigationRegion3D/deah_match_test_model/body_ship/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="map/NavigationRegion3D/deah_match_test_model/body_ship/StaticBody3D" unique_id=1942415260]
 shape = SubResource("ConcavePolygonShape3D_jtw5u")
 
-[node name="building_002" type="MeshInstance3D" parent="map/NavigationRegion3D/deah_match_test_model"]
+[node name="building_002" type="MeshInstance3D" parent="map/NavigationRegion3D/deah_match_test_model" unique_id=1687356487]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 8.20838, -63.4525, 6.70428, -3.41687)
 layers = 2
 mesh = SubResource("ArrayMesh_l12c4")
 skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="map/NavigationRegion3D/deah_match_test_model/building_002"]
+[node name="StaticBody3D" type="StaticBody3D" parent="map/NavigationRegion3D/deah_match_test_model/building_002" unique_id=847917534]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="map/NavigationRegion3D/deah_match_test_model/building_002/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="map/NavigationRegion3D/deah_match_test_model/building_002/StaticBody3D" unique_id=1314684659]
 shape = SubResource("ConcavePolygonShape3D_fnqre")
 
-[node name="building_001" type="MeshInstance3D" parent="map/NavigationRegion3D/deah_match_test_model"]
+[node name="building_001" type="MeshInstance3D" parent="map/NavigationRegion3D/deah_match_test_model" unique_id=83683362]
 transform = Transform3D(25.3767, 0, 0, 0, 8.14662, 0, 0, 0, 8.14662, -0.031593, 11.7887, -3.31247)
 layers = 2
 mesh = SubResource("ArrayMesh_4esas")
 skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="map/NavigationRegion3D/deah_match_test_model/building_001"]
+[node name="StaticBody3D" type="StaticBody3D" parent="map/NavigationRegion3D/deah_match_test_model/building_001" unique_id=884308141]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="map/NavigationRegion3D/deah_match_test_model/building_001/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="map/NavigationRegion3D/deah_match_test_model/building_001/StaticBody3D" unique_id=1257757118]
 shape = SubResource("ConcavePolygonShape3D_wfqwe")
 
-[node name="building_003" type="MeshInstance3D" parent="map/NavigationRegion3D/deah_match_test_model"]
+[node name="building_003" type="MeshInstance3D" parent="map/NavigationRegion3D/deah_match_test_model" unique_id=1375726882]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 8.20838, -89.7423, 8.81161, -10.7415)
 layers = 2
 mesh = SubResource("ArrayMesh_xjrvn")
 skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="map/NavigationRegion3D/deah_match_test_model/building_003"]
+[node name="StaticBody3D" type="StaticBody3D" parent="map/NavigationRegion3D/deah_match_test_model/building_003" unique_id=1565702006]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="map/NavigationRegion3D/deah_match_test_model/building_003/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="map/NavigationRegion3D/deah_match_test_model/building_003/StaticBody3D" unique_id=1976421215]
 shape = SubResource("ConvexPolygonShape3D_jtw5u")
 
-[node name="building_004" type="MeshInstance3D" parent="map/NavigationRegion3D/deah_match_test_model"]
+[node name="building_004" type="MeshInstance3D" parent="map/NavigationRegion3D/deah_match_test_model" unique_id=1110775436]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 8.20838, 63.4526, 6.70428, -3.41687)
 layers = 2
 mesh = SubResource("ArrayMesh_3ueoa")
 skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="map/NavigationRegion3D/deah_match_test_model/building_004"]
+[node name="StaticBody3D" type="StaticBody3D" parent="map/NavigationRegion3D/deah_match_test_model/building_004" unique_id=1651703881]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="map/NavigationRegion3D/deah_match_test_model/building_004/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="map/NavigationRegion3D/deah_match_test_model/building_004/StaticBody3D" unique_id=1624152068]
 shape = SubResource("ConcavePolygonShape3D_e58v1")
 
-[node name="building" type="MeshInstance3D" parent="map/NavigationRegion3D/deah_match_test_model"]
+[node name="building" type="MeshInstance3D" parent="map/NavigationRegion3D/deah_match_test_model" unique_id=2107890871]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 8.20838, 89.7423, 8.81161, -10.7415)
 layers = 2
 mesh = SubResource("ArrayMesh_gwo7c")
 skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="map/NavigationRegion3D/deah_match_test_model/building"]
+[node name="StaticBody3D" type="StaticBody3D" parent="map/NavigationRegion3D/deah_match_test_model/building" unique_id=1085721012]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="map/NavigationRegion3D/deah_match_test_model/building/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="map/NavigationRegion3D/deah_match_test_model/building/StaticBody3D" unique_id=2060268436]
 shape = SubResource("ConvexPolygonShape3D_tbygp")
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="map"]
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="map" unique_id=1645207899]
 transform = Transform3D(1, 0, 0, 0, -0.378746, 0.925501, 0, -0.925501, -0.378746, 0, 12.2916, 0)
 
-[node name="player" type="Node3D" parent="."]
-
-[node name="point1" type="Node3D" parent="player"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.76897, -113.732)
-
-[node name="hero_player" parent="player/point1" instance=ExtResource("2_tbygp")]
-user_name = "我是个傻逼"
-charactor_color = "blue"
-player_point_id = 1
-
-[node name="point2" type="Node3D" parent="player"]
-transform = Transform3D(-0.96117, 0, 0.275956, 0, 1, 0, -0.275956, 0, -0.96117, -24.5435, 3.046, -109.407)
-
-[node name="hero_AI" parent="player/point2" instance=ExtResource("3_8scek")]
-charactor_color = "blue"
-user_name = "bot1"
-test = true
-player_point_id = 2
-
-[node name="point3" type="Node3D" parent="player"]
-transform = Transform3D(-0.96117, 0, 0.275956, 0, 1, 0, -0.275956, 0, -0.96117, -34.9684, 3.046, -52.3461)
-
-[node name="hero_AI" parent="player/point3" instance=ExtResource("3_8scek")]
-charactor_color = "red"
-user_name = "bot2"
-test = true
-player_point_id = 2
-
-[node name="point4" type="Node3D" parent="player"]
-transform = Transform3D(-0.96117, 0, 0.275956, 0, 1, 0, -0.275956, 0, -0.96117, 28.0772, 3.046, -50.2363)
-
-[node name="hero_AI" parent="player/point4" instance=ExtResource("3_8scek")]
-charactor_color = "red"
-user_name = "bot3"
-test = true
-player_point_id = 2
-
-[node name="point5" type="Node3D" parent="player"]
-transform = Transform3D(-0.96117, 0, 0.275956, 0, 1, 0, -0.275956, 0, -0.96117, -33.1068, 3.046, 20.7521)
-
-[node name="hero_AI" parent="player/point5" instance=ExtResource("3_8scek")]
-charactor_color = "blue"
-user_name = "bot4"
-test = true
-player_point_id = 2
-
-[node name="point6" type="Node3D" parent="player"]
-transform = Transform3D(-0.96117, 0, 0.275956, 0, 1, 0, -0.275956, 0, -0.96117, 25.7192, 3.046, 22.8619)
-
-[node name="hero_AI" parent="player/point6" instance=ExtResource("3_8scek")]
-charactor_color = "blue"
-user_name = "bot5"
-test = true
-player_point_id = 2
-
-[node name="point7" type="Node3D" parent="player"]
-transform = Transform3D(-0.96117, 0, 0.275956, 0, 1, 0, -0.275956, 0, -0.96117, -20.3239, 3.046, 114.948)
-
-[node name="hero_AI" parent="player/point7" instance=ExtResource("3_8scek")]
-charactor_color = "red"
-user_name = "bot6"
-test = true
-player_point_id = 2
-
-[node name="point8" type="Node3D" parent="player"]
-transform = Transform3D(-0.96117, 0, 0.275956, 0, 1, 0, -0.275956, 0, -0.96117, 18.1488, 3.046, 85.0387)
-
-[node name="hero_AI" parent="player/point8" instance=ExtResource("3_8scek")]
-charactor_color = "blue"
-user_name = "bot7"
-test = true
-player_point_id = 2
-
-[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1376995709]
 environment = SubResource("Environment_nsjvy")
 
-[node name="ai_nav_points" type="Node3D" parent="."]
+[node name="ai_nav_points" type="Node3D" parent="." unique_id=1672196986]
 visible = false
 
-[node name="1" type="Area3D" parent="ai_nav_points"]
+[node name="1" type="Area3D" parent="ai_nav_points" unique_id=2068747299]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.0657, 2.67031, -93.7702)
 collision_layer = 0
 collision_mask = 2
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/1"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/1" unique_id=1636991577]
 shape = SubResource("CapsuleShape3D_n05pl")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/1"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/1" unique_id=1403430465]
 mesh = SubResource("CapsuleMesh_tbygp")
 
-[node name="2" type="Area3D" parent="ai_nav_points"]
+[node name="2" type="Area3D" parent="ai_nav_points" unique_id=176080598]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -36.2067, 2.67031, -93.7702)
 collision_layer = 0
 collision_mask = 2
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/2"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/2" unique_id=316416186]
 shape = SubResource("CapsuleShape3D_n05pl")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/2"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/2" unique_id=1630891169]
 mesh = SubResource("CapsuleMesh_tbygp")
 
-[node name="3" type="Area3D" parent="ai_nav_points"]
+[node name="3" type="Area3D" parent="ai_nav_points" unique_id=630985616]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.28199, 2.67031, -129.865)
 collision_layer = 0
 collision_mask = 2
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/3"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/3" unique_id=1792160469]
 shape = SubResource("CapsuleShape3D_n05pl")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/3"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/3" unique_id=1453822127]
 mesh = SubResource("CapsuleMesh_tbygp")
 
-[node name="4" type="Area3D" parent="ai_nav_points"]
+[node name="4" type="Area3D" parent="ai_nav_points" unique_id=1066240031]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.80689, 2.67031, -58.9003)
 collision_layer = 0
 collision_mask = 2
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/4"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/4" unique_id=651007848]
 shape = SubResource("CapsuleShape3D_n05pl")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/4"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/4" unique_id=972935180]
 mesh = SubResource("CapsuleMesh_tbygp")
 
-[node name="5" type="Area3D" parent="ai_nav_points"]
+[node name="5" type="Area3D" parent="ai_nav_points" unique_id=1323933628]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.52491, 2.67031, -69.5871)
 collision_layer = 0
 collision_mask = 2
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/5"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/5" unique_id=2029374284]
 shape = SubResource("CapsuleShape3D_n05pl")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/5"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/5" unique_id=93329182]
 mesh = SubResource("CapsuleMesh_tbygp")
 
-[node name="6" type="Area3D" parent="ai_nav_points"]
+[node name="6" type="Area3D" parent="ai_nav_points" unique_id=1798119010]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -36.7827, 2.67031, -46.7431)
 collision_layer = 0
 collision_mask = 2
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/6"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/6" unique_id=324847498]
 shape = SubResource("CapsuleShape3D_n05pl")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/6"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/6" unique_id=420052413]
 mesh = SubResource("CapsuleMesh_tbygp")
 
-[node name="7" type="Area3D" parent="ai_nav_points"]
+[node name="7" type="Area3D" parent="ai_nav_points" unique_id=235381048]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.9853, 2.67031, -46.7431)
 collision_layer = 0
 collision_mask = 2
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/7"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/7" unique_id=1036001142]
 shape = SubResource("CapsuleShape3D_n05pl")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/7"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/7" unique_id=1198163023]
 mesh = SubResource("CapsuleMesh_tbygp")
 
-[node name="8" type="Area3D" parent="ai_nav_points"]
+[node name="8" type="Area3D" parent="ai_nav_points" unique_id=1529252706]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.0021, 2.67031, -2.84354)
 collision_layer = 0
 collision_mask = 2
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/8"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/8" unique_id=25116004]
 shape = SubResource("CapsuleShape3D_n05pl")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/8"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/8" unique_id=1535310456]
 mesh = SubResource("CapsuleMesh_tbygp")
 
-[node name="9" type="Area3D" parent="ai_nav_points"]
+[node name="9" type="Area3D" parent="ai_nav_points" unique_id=588707790]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.2372, 2.67031, -3.25002)
 collision_layer = 0
 collision_mask = 2
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/9"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/9" unique_id=546974499]
 shape = SubResource("CapsuleShape3D_n05pl")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/9"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/9" unique_id=455351669]
 mesh = SubResource("CapsuleMesh_tbygp")
 
-[node name="10" type="Area3D" parent="ai_nav_points"]
+[node name="10" type="Area3D" parent="ai_nav_points" unique_id=1556972556]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37.8395, 2.67031, 35.4466)
 collision_layer = 0
 collision_mask = 2
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/10"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/10" unique_id=934725335]
 shape = SubResource("CapsuleShape3D_n05pl")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/10"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/10" unique_id=1177984463]
 mesh = SubResource("CapsuleMesh_tbygp")
 
-[node name="11" type="Area3D" parent="ai_nav_points"]
+[node name="11" type="Area3D" parent="ai_nav_points" unique_id=1297678204]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.9364, 2.67031, 36.3409)
 collision_layer = 0
 collision_mask = 2
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/11"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/11" unique_id=668310010]
 shape = SubResource("CapsuleShape3D_n05pl")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/11"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/11" unique_id=1104095948]
 mesh = SubResource("CapsuleMesh_tbygp")
 
-[node name="12" type="Area3D" parent="ai_nav_points"]
+[node name="12" type="Area3D" parent="ai_nav_points" unique_id=422536257]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.5289, 2.67031, 78.0217)
 collision_layer = 0
 collision_mask = 2
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/12"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/12" unique_id=332878608]
 shape = SubResource("CapsuleShape3D_n05pl")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/12"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/12" unique_id=1275821962]
 mesh = SubResource("CapsuleMesh_tbygp")
 
-[node name="13" type="Area3D" parent="ai_nav_points"]
+[node name="13" type="Area3D" parent="ai_nav_points" unique_id=1025628145]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2208, 2.67031, 120.756)
 collision_layer = 0
 collision_mask = 2
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/13"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/13" unique_id=220302488]
 shape = SubResource("CapsuleShape3D_n05pl")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/13"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/13" unique_id=690737084]
 mesh = SubResource("CapsuleMesh_tbygp")
 
-[node name="14" type="Area3D" parent="ai_nav_points"]
+[node name="14" type="Area3D" parent="ai_nav_points" unique_id=771183445]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37.8294, 2.67031, 77.5703)
 collision_layer = 0
 collision_mask = 2
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/14"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/14" unique_id=193252501]
 shape = SubResource("CapsuleShape3D_n05pl")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/14"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/14" unique_id=860178220]
 mesh = SubResource("CapsuleMesh_tbygp")
 
-[node name="15" type="Area3D" parent="ai_nav_points"]
+[node name="15" type="Area3D" parent="ai_nav_points" unique_id=1058562477]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.9858, 19.4254, 58.416)
 collision_layer = 0
 collision_mask = 2
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/15"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/15" unique_id=437902214]
 shape = SubResource("CapsuleShape3D_n05pl")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/15"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/15" unique_id=156423457]
 mesh = SubResource("CapsuleMesh_tbygp")
 
-[node name="16" type="Area3D" parent="ai_nav_points"]
+[node name="16" type="Area3D" parent="ai_nav_points" unique_id=1530931951]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.97011, 19.4254, 59.2694)
 collision_layer = 0
 collision_mask = 2
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/16"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/16" unique_id=203869073]
 shape = SubResource("CapsuleShape3D_n05pl")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/16"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/16" unique_id=59131367]
 mesh = SubResource("CapsuleMesh_tbygp")
 
-[node name="17" type="Area3D" parent="ai_nav_points"]
+[node name="17" type="Area3D" parent="ai_nav_points" unique_id=1324264228]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.9858, 19.4254, -58.3789)
 collision_layer = 0
 collision_mask = 2
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/17"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/17" unique_id=202663614]
 shape = SubResource("CapsuleShape3D_n05pl")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/17"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/17" unique_id=1051347963]
 mesh = SubResource("CapsuleMesh_tbygp")
 
-[node name="18" type="Area3D" parent="ai_nav_points"]
+[node name="18" type="Area3D" parent="ai_nav_points" unique_id=1012699176]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.97011, 19.4254, -57.5255)
 collision_layer = 0
 collision_mask = 2
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/18"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ai_nav_points/18" unique_id=1852147838]
 shape = SubResource("CapsuleShape3D_n05pl")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/18"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ai_nav_points/18" unique_id=246692930]
 mesh = SubResource("CapsuleMesh_tbygp")
 
-[node name="air_wall" type="StaticBody3D" parent="."]
+[node name="air_wall" type="StaticBody3D" parent="." unique_id=873153856]
 collision_layer = 8
 collision_mask = 6
 
-[node name="CollisionShape3D_L" type="CollisionShape3D" parent="air_wall"]
+[node name="CollisionShape3D_L" type="CollisionShape3D" parent="air_wall" unique_id=930840416]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -490.172, 160.177, -0.732407)
 shape = SubResource("BoxShape3D_xrs1y")
 
-[node name="CollisionShape3D_F" type="CollisionShape3D" parent="air_wall"]
+[node name="CollisionShape3D_F" type="CollisionShape3D" parent="air_wall" unique_id=1828770755]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -490.172, 160.177, -534.324)
 shape = SubResource("BoxShape3D_xrs1y")
 
-[node name="CollisionShape3D_B" type="CollisionShape3D" parent="air_wall"]
+[node name="CollisionShape3D_B" type="CollisionShape3D" parent="air_wall" unique_id=55362176]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -490.172, 160.177, 534.142)
 shape = SubResource("BoxShape3D_xrs1y")
 
-[node name="CollisionShape3D_R" type="CollisionShape3D" parent="air_wall"]
+[node name="CollisionShape3D_R" type="CollisionShape3D" parent="air_wall" unique_id=2010777437]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 526.987, 160.177, -0.732407)
 shape = SubResource("BoxShape3D_xrs1y")
 
-[node name="CollisionShape3D_U" type="CollisionShape3D" parent="air_wall"]
+[node name="CollisionShape3D_U" type="CollisionShape3D" parent="air_wall" unique_id=1824124747]
 transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, 20.3315, 665.55, -0.732407)
 shape = SubResource("BoxShape3D_xrs1y")
 
-[node name="CollisionShape3D_D" type="CollisionShape3D" parent="air_wall"]
+[node name="CollisionShape3D_D" type="CollisionShape3D" parent="air_wall" unique_id=1046996818]
 transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, 20.3315, -341.348, -0.732407)
 shape = SubResource("BoxShape3D_xrs1y")
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1079802943]
 transform = Transform3D(1, 0, 0, 0, 0.739972, 0.672638, 0, -0.672638, 0.739972, 0, 12.8097, 0)
 shadow_enabled = true

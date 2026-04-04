@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://clbrghuoe1mhj"
 path.s3tc="res://.godot/imported/barrel_Normal_OpenGL.png-594e2c5a8048272fa690ce2155df1eb5.s3tc.ctex"
+path.etc2="res://.godot/imported/barrel_Normal_OpenGL.png-594e2c5a8048272fa690ce2155df1eb5.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/rifle/low_1024/barrel_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/barrel_Normal_OpenGL.png-594e2c5a8048272fa690ce2155df1eb5.s3tc.ctex"]
+dest_files=["res://.godot/imported/barrel_Normal_OpenGL.png-594e2c5a8048272fa690ce2155df1eb5.s3tc.ctex", "res://.godot/imported/barrel_Normal_OpenGL.png-594e2c5a8048272fa690ce2155df1eb5.etc2.ctex"]
 
 [params]
 

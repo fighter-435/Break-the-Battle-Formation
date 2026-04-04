@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dbh513111da2u"
 path.s3tc="res://.godot/imported/skin_body_Metallic.png-1dcada73ac10e9d0f5e7c8f41011635b.s3tc.ctex"
+path.etc2="res://.godot/imported/skin_body_Metallic.png-1dcada73ac10e9d0f5e7c8f41011635b.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/red/low_256/skin_body_Metallic.png"
-dest_files=["res://.godot/imported/skin_body_Metallic.png-1dcada73ac10e9d0f5e7c8f41011635b.s3tc.ctex"]
+dest_files=["res://.godot/imported/skin_body_Metallic.png-1dcada73ac10e9d0f5e7c8f41011635b.s3tc.ctex", "res://.godot/imported/skin_body_Metallic.png-1dcada73ac10e9d0f5e7c8f41011635b.etc2.ctex"]
 
 [params]
 

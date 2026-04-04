@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bt4msmxbppodl"]
+
+[ext_resource type="Texture2D" uid="uid://c4wksrokwcama" path="res://assets/scenes/secret_laboratory/computer/256/keyboard_Base_color.png" id="1_ft674"]
+[ext_resource type="Texture2D" uid="uid://dtkc1pb56k6x0" path="res://assets/scenes/secret_laboratory/computer/256/keyboard_Metallic.png" id="2_1hnm1"]
+[ext_resource type="Texture2D" uid="uid://b1iejgfy0bfr2" path="res://assets/scenes/secret_laboratory/computer/256/keyboard_Normal_OpenGL.png" id="3_4jul1"]
+[ext_resource type="Texture2D" uid="uid://eus8abemkr66" path="res://assets/scenes/secret_laboratory/computer/256/keyboard_Roughness.png" id="4_q1rf2"]
+
+[resource]
+albedo_texture = ExtResource("1_ft674")
+metallic = 1.0
+metallic_texture = ExtResource("2_1hnm1")
+roughness_texture = ExtResource("4_q1rf2")
+normal_enabled = true
+normal_texture = ExtResource("3_4jul1")
+clearcoat_enabled = true

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://ktybn0xtdxps"
 path.s3tc="res://.godot/imported/leg_Roughness.png-860b597724f9fc1abc4f6a7284bd6c80.s3tc.ctex"
+path.etc2="res://.godot/imported/leg_Roughness.png-860b597724f9fc1abc4f6a7284bd6c80.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/scenes/office/big_table/leg_Roughness.png"
-dest_files=["res://.godot/imported/leg_Roughness.png-860b597724f9fc1abc4f6a7284bd6c80.s3tc.ctex"]
+dest_files=["res://.godot/imported/leg_Roughness.png-860b597724f9fc1abc4f6a7284bd6c80.s3tc.ctex", "res://.godot/imported/leg_Roughness.png-860b597724f9fc1abc4f6a7284bd6c80.etc2.ctex"]
 
 [params]
 

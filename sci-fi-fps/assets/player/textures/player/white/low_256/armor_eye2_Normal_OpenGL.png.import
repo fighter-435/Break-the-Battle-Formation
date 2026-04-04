@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dbnl6c2n6uctv"
 path.s3tc="res://.godot/imported/armor_eye2_Normal_OpenGL.png-b013553c6f39382531d8f2ef2e97be61.s3tc.ctex"
+path.etc2="res://.godot/imported/armor_eye2_Normal_OpenGL.png-b013553c6f39382531d8f2ef2e97be61.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/white/low_256/armor_eye2_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/armor_eye2_Normal_OpenGL.png-b013553c6f39382531d8f2ef2e97be61.s3tc.ctex"]
+dest_files=["res://.godot/imported/armor_eye2_Normal_OpenGL.png-b013553c6f39382531d8f2ef2e97be61.s3tc.ctex", "res://.godot/imported/armor_eye2_Normal_OpenGL.png-b013553c6f39382531d8f2ef2e97be61.etc2.ctex"]
 
 [params]
 

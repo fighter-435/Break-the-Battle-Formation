@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://lq3yxr84qwb"
 path.s3tc="res://.godot/imported/magazine_Normal_OpenGL.png-2310c27e49bdf562a79037b3bfe8a973.s3tc.ctex"
+path.etc2="res://.godot/imported/magazine_Normal_OpenGL.png-2310c27e49bdf562a79037b3bfe8a973.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/rifle/low_512/magazine_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/magazine_Normal_OpenGL.png-2310c27e49bdf562a79037b3bfe8a973.s3tc.ctex"]
+dest_files=["res://.godot/imported/magazine_Normal_OpenGL.png-2310c27e49bdf562a79037b3bfe8a973.s3tc.ctex", "res://.godot/imported/magazine_Normal_OpenGL.png-2310c27e49bdf562a79037b3bfe8a973.etc2.ctex"]
 
 [params]
 

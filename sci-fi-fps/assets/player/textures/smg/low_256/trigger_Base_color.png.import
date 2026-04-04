@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c0gafs463dspx"
 path.s3tc="res://.godot/imported/trigger_Base_color.png-f7a4f35ffc854557f265967b0fa8a3d9.s3tc.ctex"
+path.etc2="res://.godot/imported/trigger_Base_color.png-f7a4f35ffc854557f265967b0fa8a3d9.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/smg/low_256/trigger_Base_color.png"
-dest_files=["res://.godot/imported/trigger_Base_color.png-f7a4f35ffc854557f265967b0fa8a3d9.s3tc.ctex"]
+dest_files=["res://.godot/imported/trigger_Base_color.png-f7a4f35ffc854557f265967b0fa8a3d9.s3tc.ctex", "res://.godot/imported/trigger_Base_color.png-f7a4f35ffc854557f265967b0fa8a3d9.etc2.ctex"]
 
 [params]
 

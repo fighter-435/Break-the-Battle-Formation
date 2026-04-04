@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bn6ost43lew4r"
 path.s3tc="res://.godot/imported/armor_hand_Normal_OpenGL.png-84112667d18229d6d90af13982950e97.s3tc.ctex"
+path.etc2="res://.godot/imported/armor_hand_Normal_OpenGL.png-84112667d18229d6d90af13982950e97.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/red/low_1024/armor_hand_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/armor_hand_Normal_OpenGL.png-84112667d18229d6d90af13982950e97.s3tc.ctex"]
+dest_files=["res://.godot/imported/armor_hand_Normal_OpenGL.png-84112667d18229d6d90af13982950e97.s3tc.ctex", "res://.godot/imported/armor_hand_Normal_OpenGL.png-84112667d18229d6d90af13982950e97.etc2.ctex"]
 
 [params]
 

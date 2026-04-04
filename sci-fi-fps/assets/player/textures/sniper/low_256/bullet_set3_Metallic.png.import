@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bud1gr13eab82"
 path.s3tc="res://.godot/imported/bullet_set3_Metallic.png-93270d3c2b1936b6b4caed9fb0d4ba1b.s3tc.ctex"
+path.etc2="res://.godot/imported/bullet_set3_Metallic.png-93270d3c2b1936b6b4caed9fb0d4ba1b.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/sniper/low_256/bullet_set3_Metallic.png"
-dest_files=["res://.godot/imported/bullet_set3_Metallic.png-93270d3c2b1936b6b4caed9fb0d4ba1b.s3tc.ctex"]
+dest_files=["res://.godot/imported/bullet_set3_Metallic.png-93270d3c2b1936b6b4caed9fb0d4ba1b.s3tc.ctex", "res://.godot/imported/bullet_set3_Metallic.png-93270d3c2b1936b6b4caed9fb0d4ba1b.etc2.ctex"]
 
 [params]
 

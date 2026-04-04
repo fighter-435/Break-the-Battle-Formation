@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dugk4613162qn"
 path.s3tc="res://.godot/imported/head_main_Metallic.png-46588d8284a53b2724dbf1ba436d0bc6.s3tc.ctex"
+path.etc2="res://.godot/imported/head_main_Metallic.png-46588d8284a53b2724dbf1ba436d0bc6.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/blue/low_1024/head_main_Metallic.png"
-dest_files=["res://.godot/imported/head_main_Metallic.png-46588d8284a53b2724dbf1ba436d0bc6.s3tc.ctex"]
+dest_files=["res://.godot/imported/head_main_Metallic.png-46588d8284a53b2724dbf1ba436d0bc6.s3tc.ctex", "res://.godot/imported/head_main_Metallic.png-46588d8284a53b2724dbf1ba436d0bc6.etc2.ctex"]
 
 [params]
 

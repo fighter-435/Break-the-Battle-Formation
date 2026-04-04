@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://duicps3aggofu"
 path.s3tc="res://.godot/imported/barrel_Normal_OpenGL.png-6365520fe7b83c68a4438f53dca2b93f.s3tc.ctex"
+path.etc2="res://.godot/imported/barrel_Normal_OpenGL.png-6365520fe7b83c68a4438f53dca2b93f.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/machine_gun/low_256/barrel_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/barrel_Normal_OpenGL.png-6365520fe7b83c68a4438f53dca2b93f.s3tc.ctex"]
+dest_files=["res://.godot/imported/barrel_Normal_OpenGL.png-6365520fe7b83c68a4438f53dca2b93f.s3tc.ctex", "res://.godot/imported/barrel_Normal_OpenGL.png-6365520fe7b83c68a4438f53dca2b93f.etc2.ctex"]
 
 [params]
 

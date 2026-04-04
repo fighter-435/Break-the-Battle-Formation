@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dg6aydxfutn2n"
 path.s3tc="res://.godot/imported/ammo_rifle_Normal_OpenGL.png-c90fcf6bfb454caeef9975c618d002c0.s3tc.ctex"
+path.etc2="res://.godot/imported/ammo_rifle_Normal_OpenGL.png-c90fcf6bfb454caeef9975c618d002c0.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/rifle_ammo/low_512/ammo_rifle_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/ammo_rifle_Normal_OpenGL.png-c90fcf6bfb454caeef9975c618d002c0.s3tc.ctex"]
+dest_files=["res://.godot/imported/ammo_rifle_Normal_OpenGL.png-c90fcf6bfb454caeef9975c618d002c0.s3tc.ctex", "res://.godot/imported/ammo_rifle_Normal_OpenGL.png-c90fcf6bfb454caeef9975c618d002c0.etc2.ctex"]
 
 [params]
 

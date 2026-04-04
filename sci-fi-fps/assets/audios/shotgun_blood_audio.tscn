@@ -1,4 +1,4 @@
-[gd_scene load_steps=3 format=4 uid="uid://dihgvgmqj6qvb"]
+[gd_scene format=4 uid="uid://dihgvgmqj6qvb"]
 
 [ext_resource type="Script" uid="uid://cum1k3vmodxw5" path="res://assets/audios/shotgun_blood_audio.gd" id="1_qsbcd"]
 
@@ -8,12 +8,11 @@ format = 3
 mix_rate = 48000
 stereo = true
 
-[node name="shotgun_blood_audio" type="Node3D"]
+[node name="shotgun_blood_audio" type="Node3D" unique_id=649699644]
 script = ExtResource("1_qsbcd")
 
-[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=1334637857]
 stream = SubResource("AudioStreamWAV_gsvon")
-volume_db = 10.0
 autoplay = true
 
 [connection signal="finished" from="AudioStreamPlayer3D" to="." method="_on_audio_stream_player_3d_finished"]

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cc1557vvq47ob"
 path.s3tc="res://.godot/imported/object1_Roughness.png-7eee7ef6bef20ed501daf1508786fb93.s3tc.ctex"
+path.etc2="res://.godot/imported/object1_Roughness.png-7eee7ef6bef20ed501daf1508786fb93.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/smg/low_512/object1_Roughness.png"
-dest_files=["res://.godot/imported/object1_Roughness.png-7eee7ef6bef20ed501daf1508786fb93.s3tc.ctex"]
+dest_files=["res://.godot/imported/object1_Roughness.png-7eee7ef6bef20ed501daf1508786fb93.s3tc.ctex", "res://.godot/imported/object1_Roughness.png-7eee7ef6bef20ed501daf1508786fb93.etc2.ctex"]
 
 [params]
 

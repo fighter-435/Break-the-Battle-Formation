@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://co2apfguwg8w6"
 path.s3tc="res://.godot/imported/chair1_Base_color.png-96dcf722fdf170ac66d0df701b0200d4.s3tc.ctex"
+path.etc2="res://.godot/imported/chair1_Base_color.png-96dcf722fdf170ac66d0df701b0200d4.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/scenes/office/chair/chair1_Base_color.png"
-dest_files=["res://.godot/imported/chair1_Base_color.png-96dcf722fdf170ac66d0df701b0200d4.s3tc.ctex"]
+dest_files=["res://.godot/imported/chair1_Base_color.png-96dcf722fdf170ac66d0df701b0200d4.s3tc.ctex", "res://.godot/imported/chair1_Base_color.png-96dcf722fdf170ac66d0df701b0200d4.etc2.ctex"]
 
 [params]
 

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dfxtbce1aahn4"
 path.s3tc="res://.godot/imported/armor_shoes_Metallic.png-149c4c8d5080d64eaf054eaed4c06441.s3tc.ctex"
+path.etc2="res://.godot/imported/armor_shoes_Metallic.png-149c4c8d5080d64eaf054eaed4c06441.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/blue/low_1024/armor_shoes_Metallic.png"
-dest_files=["res://.godot/imported/armor_shoes_Metallic.png-149c4c8d5080d64eaf054eaed4c06441.s3tc.ctex"]
+dest_files=["res://.godot/imported/armor_shoes_Metallic.png-149c4c8d5080d64eaf054eaed4c06441.s3tc.ctex", "res://.godot/imported/armor_shoes_Metallic.png-149c4c8d5080d64eaf054eaed4c06441.etc2.ctex"]
 
 [params]
 

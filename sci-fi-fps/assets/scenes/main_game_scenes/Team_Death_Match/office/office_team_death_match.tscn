@@ -28,6 +28,7 @@ _data = {
 "octree_size": Vector3(128, 64, 128),
 "to_cell_xform": Transform3D(1.1426156, 0, 0, 0, 1.1426156, 0, 0, 0, 1.1426156, 53.173763, 21.502289, 64)
 }
+use_two_bounces = false
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_4ep7x"]
 size = Vector3(336.477, 1349.03, 1407.61)
@@ -223,6 +224,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6212845, 0)
 light_indirect_energy = 6.0
 light_volumetric_fog_energy = 0.0
 shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 omni_range = 25.0
 
 [node name="light2" parent="light" unique_id=424414182 instance=ExtResource("4_hvfh6")]
@@ -233,6 +237,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6212845, 0)
 light_indirect_energy = 6.0
 light_volumetric_fog_energy = 0.0
 shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 omni_range = 25.0
 
 [node name="light3" parent="light" unique_id=1320964259 instance=ExtResource("5_j8eeb")]
@@ -243,6 +250,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6212845, 0)
 light_indirect_energy = 6.0
 light_volumetric_fog_energy = 0.0
 shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 omni_range = 25.0
 
 [node name="light4" parent="light" unique_id=1453559676 instance=ExtResource("6_dgnpv")]
@@ -253,6 +263,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6212845, 0)
 light_indirect_energy = 6.0
 light_volumetric_fog_energy = 0.0
 shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 omni_range = 25.0
 
 [node name="light16" parent="light" unique_id=1222262723 instance=ExtResource("6_dgnpv")]
@@ -263,6 +276,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6212845, 0)
 light_indirect_energy = 6.0
 light_volumetric_fog_energy = 0.0
 shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 omni_range = 25.0
 
 [node name="light21" parent="light" unique_id=1833133601 instance=ExtResource("6_dgnpv")]
@@ -273,6 +289,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6212845, 0)
 light_indirect_energy = 6.0
 light_volumetric_fog_energy = 0.0
 shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 omni_range = 25.0
 
 [node name="light20" parent="light" unique_id=1509866727 instance=ExtResource("6_dgnpv")]
@@ -283,6 +302,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6212845, 0)
 light_indirect_energy = 6.0
 light_volumetric_fog_energy = 0.0
 shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 omni_range = 25.0
 
 [node name="light5" parent="light" unique_id=62040550 instance=ExtResource("6_dgnpv")]
@@ -293,6 +315,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6212845, 0)
 light_indirect_energy = 6.0
 light_volumetric_fog_energy = 0.0
 shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 omni_range = 25.0
 
 [node name="light6" parent="light" unique_id=1452516901 instance=ExtResource("3_2ebkw")]
@@ -303,6 +328,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6212845, 0)
 light_indirect_energy = 6.0
 light_volumetric_fog_energy = 0.0
 shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 omni_range = 25.0
 
 [node name="light19" parent="light" unique_id=1890785210 instance=ExtResource("3_2ebkw")]
@@ -313,6 +341,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6212845, 0)
 light_indirect_energy = 6.0
 light_volumetric_fog_energy = 0.0
 shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 omni_range = 25.0
 
 [node name="light7" parent="light" unique_id=1007408406 instance=ExtResource("3_2ebkw")]
@@ -323,6 +354,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6212845, 0)
 light_indirect_energy = 6.0
 light_volumetric_fog_energy = 0.0
 shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 omni_range = 25.0
 
 [node name="light8" parent="light" unique_id=1969909955 instance=ExtResource("5_j8eeb")]
@@ -333,6 +367,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6212845, 0)
 light_indirect_energy = 6.0
 light_volumetric_fog_energy = 0.0
 shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 omni_range = 25.0
 
 [node name="light15" parent="light" unique_id=1178560481 instance=ExtResource("5_j8eeb")]
@@ -343,6 +380,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6212845, 0)
 light_indirect_energy = 6.0
 light_volumetric_fog_energy = 0.0
 shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 omni_range = 25.0
 
 [node name="light9" parent="light" unique_id=213823654 instance=ExtResource("5_j8eeb")]
@@ -353,6 +393,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6212845, 0)
 light_indirect_energy = 6.0
 light_volumetric_fog_energy = 0.0
 shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 omni_range = 25.0
 
 [node name="light10" parent="light" unique_id=16215947 instance=ExtResource("6_dgnpv")]
@@ -363,6 +406,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6212845, 0)
 light_indirect_energy = 6.0
 light_volumetric_fog_energy = 0.0
 shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 omni_range = 25.0
 
 [node name="light11" parent="light" unique_id=1979278899 instance=ExtResource("6_dgnpv")]
@@ -373,6 +419,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6212845, 0)
 light_indirect_energy = 6.0
 light_volumetric_fog_energy = 0.0
 shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 omni_range = 25.0
 
 [node name="light17" parent="light" unique_id=735649456 instance=ExtResource("6_dgnpv")]
@@ -383,6 +432,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6212845, 0)
 light_indirect_energy = 6.0
 light_volumetric_fog_energy = 0.0
 shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 omni_range = 25.0
 
 [node name="light12" parent="light" unique_id=245515929 instance=ExtResource("3_2ebkw")]
@@ -393,6 +445,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6212845, 0)
 light_indirect_energy = 6.0
 light_volumetric_fog_energy = 0.0
 shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 omni_range = 25.0
 
 [node name="light13" parent="light" unique_id=914659260 instance=ExtResource("5_j8eeb")]
@@ -403,6 +458,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6212845, 0)
 light_indirect_energy = 6.0
 light_volumetric_fog_energy = 0.0
 shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 omni_range = 25.0
 
 [node name="light18" parent="light" unique_id=670004367 instance=ExtResource("5_j8eeb")]
@@ -413,6 +471,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6212845, 0)
 light_indirect_energy = 6.0
 light_volumetric_fog_energy = 0.0
 shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 omni_range = 25.0
 
 [node name="light14" parent="light" unique_id=548460637 instance=ExtResource("5_j8eeb")]
@@ -423,6 +484,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6212845, 0)
 light_indirect_energy = 6.0
 light_volumetric_fog_energy = 0.0
 shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 omni_range = 25.0
 
 [node name="VoxelGI" type="VoxelGI" parent="." unique_id=226640749]
@@ -988,3 +1052,40 @@ transform = Transform3D(-0.74712765, -0.01858522, 0.6644207, -2.4444393e-09, 0.9
 
 [node name="all_first_load_object" parent="." unique_id=865608490 instance=ExtResource("10_j8eeb")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1000, 0)
+
+[node name="probes" type="Node3D" parent="." unique_id=2042304996]
+
+[node name="ReflectionProbe" type="ReflectionProbe" parent="probes" unique_id=176464314]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.959846, 2.1333313, 20.844019)
+max_distance = 10.0
+size = Vector3(37.516388, 35.922913, 52.007385)
+box_projection = true
+enable_shadows = true
+
+[node name="ReflectionProbe2" type="ReflectionProbe" parent="probes" unique_id=465331695]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.539288, 2.1333313, 36.584213)
+max_distance = 10.0
+size = Vector3(45.204483, 35.922913, 41.884293)
+box_projection = true
+enable_shadows = true
+
+[node name="ReflectionProbe3" type="ReflectionProbe" parent="probes" unique_id=1475465707]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.205688, 2.1333313, 1.3390388)
+max_distance = 10.0
+size = Vector3(45.204483, 35.922913, 36.112556)
+box_projection = true
+enable_shadows = true
+
+[node name="ReflectionProbe4" type="ReflectionProbe" parent="probes" unique_id=297101056]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.581917, 2.1333313, -13.319762)
+max_distance = 10.0
+size = Vector3(24.936436, 35.922913, 49.58411)
+box_projection = true
+enable_shadows = true
+
+[node name="ReflectionProbe5" type="ReflectionProbe" parent="probes" unique_id=833515458]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.603245, 2.1333313, -33.594467)
+max_distance = 10.0
+size = Vector3(40.115456, 35.922913, 46.621063)
+box_projection = true
+enable_shadows = true

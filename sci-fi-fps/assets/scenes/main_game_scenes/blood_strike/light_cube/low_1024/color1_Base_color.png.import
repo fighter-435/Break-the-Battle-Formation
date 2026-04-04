@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dr2d0bst3dliy"
 path.s3tc="res://.godot/imported/color1_Base_color.png-6bd63751c559bc85961c70f5a25c574f.s3tc.ctex"
+path.etc2="res://.godot/imported/color1_Base_color.png-6bd63751c559bc85961c70f5a25c574f.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/scenes/main_game_scenes/blood_strike/light_cube/low_1024/color1_Base_color.png"
-dest_files=["res://.godot/imported/color1_Base_color.png-6bd63751c559bc85961c70f5a25c574f.s3tc.ctex"]
+dest_files=["res://.godot/imported/color1_Base_color.png-6bd63751c559bc85961c70f5a25c574f.s3tc.ctex", "res://.godot/imported/color1_Base_color.png-6bd63751c559bc85961c70f5a25c574f.etc2.ctex"]
 
 [params]
 

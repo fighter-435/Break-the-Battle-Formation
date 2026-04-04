@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b0dr0whwjhsuh"
 path.s3tc="res://.godot/imported/barrel_Normal_OpenGL.png-57691d9c49d59ae9aaea49ee212fe696.s3tc.ctex"
+path.etc2="res://.godot/imported/barrel_Normal_OpenGL.png-57691d9c49d59ae9aaea49ee212fe696.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/sniper/low_1024/barrel_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/barrel_Normal_OpenGL.png-57691d9c49d59ae9aaea49ee212fe696.s3tc.ctex"]
+dest_files=["res://.godot/imported/barrel_Normal_OpenGL.png-57691d9c49d59ae9aaea49ee212fe696.s3tc.ctex", "res://.godot/imported/barrel_Normal_OpenGL.png-57691d9c49d59ae9aaea49ee212fe696.etc2.ctex"]
 
 [params]
 

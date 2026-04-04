@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://d31pq83qk61ob"
 path.s3tc="res://.godot/imported/hanele2_Metallic.png-e8dfac76f41c7fdfe6dfcbdedadca03e.s3tc.ctex"
+path.etc2="res://.godot/imported/hanele2_Metallic.png-e8dfac76f41c7fdfe6dfcbdedadca03e.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/sword/low_256/hanele2_Metallic.png"
-dest_files=["res://.godot/imported/hanele2_Metallic.png-e8dfac76f41c7fdfe6dfcbdedadca03e.s3tc.ctex"]
+dest_files=["res://.godot/imported/hanele2_Metallic.png-e8dfac76f41c7fdfe6dfcbdedadca03e.s3tc.ctex", "res://.godot/imported/hanele2_Metallic.png-e8dfac76f41c7fdfe6dfcbdedadca03e.etc2.ctex"]
 
 [params]
 

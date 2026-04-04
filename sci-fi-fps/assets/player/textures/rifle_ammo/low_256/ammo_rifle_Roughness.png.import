@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b4823q5sm38qv"
 path.s3tc="res://.godot/imported/ammo_rifle_Roughness.png-da8d938b6b08acdc0a129f562bd1618e.s3tc.ctex"
+path.etc2="res://.godot/imported/ammo_rifle_Roughness.png-da8d938b6b08acdc0a129f562bd1618e.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/rifle_ammo/low_256/ammo_rifle_Roughness.png"
-dest_files=["res://.godot/imported/ammo_rifle_Roughness.png-da8d938b6b08acdc0a129f562bd1618e.s3tc.ctex"]
+dest_files=["res://.godot/imported/ammo_rifle_Roughness.png-da8d938b6b08acdc0a129f562bd1618e.s3tc.ctex", "res://.godot/imported/ammo_rifle_Roughness.png-da8d938b6b08acdc0a129f562bd1618e.etc2.ctex"]
 
 [params]
 

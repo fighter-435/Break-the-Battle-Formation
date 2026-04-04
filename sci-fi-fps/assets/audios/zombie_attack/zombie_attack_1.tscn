@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://puuy7p66iaso"]
+
+[ext_resource type="AudioStream" uid="uid://p66mrw05r41u" path="res://assets/audios/zombie_attack/打撃8.mp3" id="1_iricv"]
+[ext_resource type="Script" uid="uid://dc5bcqsh343ox" path="res://assets/audios/zombie_attack/zombie_attack_1.gd" id="2_2vipy"]
+
+[node name="zombie_attack_1" type="AudioStreamPlayer3D" unique_id=670989748]
+stream = ExtResource("1_iricv")
+unit_size = 5.0
+autoplay = true
+script = ExtResource("2_2vipy")
+
+[connection signal="finished" from="." to="." method="_on_finished"]

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://d106jpyrytlpk"
 path.s3tc="res://.godot/imported/table_wood_Base_color.png-6ef21fb652d95fe8856c7b097067a8ff.s3tc.ctex"
+path.etc2="res://.godot/imported/table_wood_Base_color.png-6ef21fb652d95fe8856c7b097067a8ff.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/scenes/office/big_table/low_512/table_wood_Base_color.png"
-dest_files=["res://.godot/imported/table_wood_Base_color.png-6ef21fb652d95fe8856c7b097067a8ff.s3tc.ctex"]
+dest_files=["res://.godot/imported/table_wood_Base_color.png-6ef21fb652d95fe8856c7b097067a8ff.s3tc.ctex", "res://.godot/imported/table_wood_Base_color.png-6ef21fb652d95fe8856c7b097067a8ff.etc2.ctex"]
 
 [params]
 

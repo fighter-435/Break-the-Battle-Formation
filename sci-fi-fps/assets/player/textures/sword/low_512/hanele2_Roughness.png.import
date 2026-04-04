@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c6i13ecufkq7m"
 path.s3tc="res://.godot/imported/hanele2_Roughness.png-2e52003c8d313c5ea9ad8f2971b06627.s3tc.ctex"
+path.etc2="res://.godot/imported/hanele2_Roughness.png-2e52003c8d313c5ea9ad8f2971b06627.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/sword/low_512/hanele2_Roughness.png"
-dest_files=["res://.godot/imported/hanele2_Roughness.png-2e52003c8d313c5ea9ad8f2971b06627.s3tc.ctex"]
+dest_files=["res://.godot/imported/hanele2_Roughness.png-2e52003c8d313c5ea9ad8f2971b06627.s3tc.ctex", "res://.godot/imported/hanele2_Roughness.png-2e52003c8d313c5ea9ad8f2971b06627.etc2.ctex"]
 
 [params]
 

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bejjqaqkkgxuq"
 path.s3tc="res://.godot/imported/sword_Metallic.png-185e303465b906ad8c2d33a412d9ade5.s3tc.ctex"
+path.etc2="res://.godot/imported/sword_Metallic.png-185e303465b906ad8c2d33a412d9ade5.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/sword/low_256/sword_Metallic.png"
-dest_files=["res://.godot/imported/sword_Metallic.png-185e303465b906ad8c2d33a412d9ade5.s3tc.ctex"]
+dest_files=["res://.godot/imported/sword_Metallic.png-185e303465b906ad8c2d33a412d9ade5.s3tc.ctex", "res://.godot/imported/sword_Metallic.png-185e303465b906ad8c2d33a412d9ade5.etc2.ctex"]
 
 [params]
 

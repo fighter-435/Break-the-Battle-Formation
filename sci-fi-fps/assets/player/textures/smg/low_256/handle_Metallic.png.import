@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dw7mnhax53rvo"
 path.s3tc="res://.godot/imported/handle_Metallic.png-44dbb90810f95dd2a18402edc032be47.s3tc.ctex"
+path.etc2="res://.godot/imported/handle_Metallic.png-44dbb90810f95dd2a18402edc032be47.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/smg/low_256/handle_Metallic.png"
-dest_files=["res://.godot/imported/handle_Metallic.png-44dbb90810f95dd2a18402edc032be47.s3tc.ctex"]
+dest_files=["res://.godot/imported/handle_Metallic.png-44dbb90810f95dd2a18402edc032be47.s3tc.ctex", "res://.godot/imported/handle_Metallic.png-44dbb90810f95dd2a18402edc032be47.etc2.ctex"]
 
 [params]
 

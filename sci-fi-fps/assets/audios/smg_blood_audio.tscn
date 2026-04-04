@@ -1,4 +1,4 @@
-[gd_scene load_steps=3 format=4 uid="uid://udv86gjmrk87"]
+[gd_scene format=4 uid="uid://udv86gjmrk87"]
 
 [ext_resource type="Script" uid="uid://pb6j0ihqy1dg" path="res://assets/audios/smg_blood_audio.gd" id="1_a4yqp"]
 
@@ -8,12 +8,11 @@ format = 3
 mix_rate = 48000
 stereo = true
 
-[node name="smg_blood_audio" type="Node3D"]
+[node name="smg_blood_audio" type="Node3D" unique_id=310434165]
 script = ExtResource("1_a4yqp")
 
-[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=1877249429]
 stream = SubResource("AudioStreamWAV_gsvon")
-volume_db = 10.0
 autoplay = true
 
 [connection signal="finished" from="AudioStreamPlayer3D" to="." method="_on_audio_stream_player_3d_finished"]

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b2uyj12j8lreo"
 path.s3tc="res://.godot/imported/sight5_Roughness.png-6e2bbaae9271a9875eadf9488dfa92b3.s3tc.ctex"
+path.etc2="res://.godot/imported/sight5_Roughness.png-6e2bbaae9271a9875eadf9488dfa92b3.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/sniper/low_512/sight5_Roughness.png"
-dest_files=["res://.godot/imported/sight5_Roughness.png-6e2bbaae9271a9875eadf9488dfa92b3.s3tc.ctex"]
+dest_files=["res://.godot/imported/sight5_Roughness.png-6e2bbaae9271a9875eadf9488dfa92b3.s3tc.ctex", "res://.godot/imported/sight5_Roughness.png-6e2bbaae9271a9875eadf9488dfa92b3.etc2.ctex"]
 
 [params]
 

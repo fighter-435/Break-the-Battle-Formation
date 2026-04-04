@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cqcac7wuca3fx"
 path.s3tc="res://.godot/imported/body_Base_color.png-c95efa4e1bb16bd43667f1c7ba66b34e.s3tc.ctex"
+path.etc2="res://.godot/imported/body_Base_color.png-c95efa4e1bb16bd43667f1c7ba66b34e.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/grenade/flash/body_Base_color.png"
-dest_files=["res://.godot/imported/body_Base_color.png-c95efa4e1bb16bd43667f1c7ba66b34e.s3tc.ctex"]
+dest_files=["res://.godot/imported/body_Base_color.png-c95efa4e1bb16bd43667f1c7ba66b34e.s3tc.ctex", "res://.godot/imported/body_Base_color.png-c95efa4e1bb16bd43667f1c7ba66b34e.etc2.ctex"]
 
 [params]
 

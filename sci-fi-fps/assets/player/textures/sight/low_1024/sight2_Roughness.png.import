@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bxao8uqjdxbjj"
 path.s3tc="res://.godot/imported/sight2_Roughness.png-c3e7d4ae249553e17258098d211b82ac.s3tc.ctex"
+path.etc2="res://.godot/imported/sight2_Roughness.png-c3e7d4ae249553e17258098d211b82ac.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/sight/low_1024/sight2_Roughness.png"
-dest_files=["res://.godot/imported/sight2_Roughness.png-c3e7d4ae249553e17258098d211b82ac.s3tc.ctex"]
+dest_files=["res://.godot/imported/sight2_Roughness.png-c3e7d4ae249553e17258098d211b82ac.s3tc.ctex", "res://.godot/imported/sight2_Roughness.png-c3e7d4ae249553e17258098d211b82ac.etc2.ctex"]
 
 [params]
 

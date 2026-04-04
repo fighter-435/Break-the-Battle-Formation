@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bxciavrmlw2vb"
 path.s3tc="res://.godot/imported/leg_Metallic.png-c9c74cebbf84a35c6cf55c5a885dd69f.s3tc.ctex"
+path.etc2="res://.godot/imported/leg_Metallic.png-c9c74cebbf84a35c6cf55c5a885dd69f.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/scenes/office/big_table/low_1024/leg_Metallic.png"
-dest_files=["res://.godot/imported/leg_Metallic.png-c9c74cebbf84a35c6cf55c5a885dd69f.s3tc.ctex"]
+dest_files=["res://.godot/imported/leg_Metallic.png-c9c74cebbf84a35c6cf55c5a885dd69f.s3tc.ctex", "res://.godot/imported/leg_Metallic.png-c9c74cebbf84a35c6cf55c5a885dd69f.etc2.ctex"]
 
 [params]
 

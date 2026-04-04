@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bsqxnorxqxnv4"
 path.s3tc="res://.godot/imported/switch_Metallic.png-34c0e26dbe50708ffcef94bb5c0d75b5.s3tc.ctex"
+path.etc2="res://.godot/imported/switch_Metallic.png-34c0e26dbe50708ffcef94bb5c0d75b5.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/grenade/fire/low_512/switch_Metallic.png"
-dest_files=["res://.godot/imported/switch_Metallic.png-34c0e26dbe50708ffcef94bb5c0d75b5.s3tc.ctex"]
+dest_files=["res://.godot/imported/switch_Metallic.png-34c0e26dbe50708ffcef94bb5c0d75b5.s3tc.ctex", "res://.godot/imported/switch_Metallic.png-34c0e26dbe50708ffcef94bb5c0d75b5.etc2.ctex"]
 
 [params]
 

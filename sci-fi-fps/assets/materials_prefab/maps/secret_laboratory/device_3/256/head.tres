@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dd6k23534aal7"]
+
+[ext_resource type="Texture2D" uid="uid://bqc0lx3qwrynt" path="res://assets/scenes/secret_laboratory/device3/256/dev3_head_Metallic.png" id="1_huy2j"]
+[ext_resource type="Texture2D" uid="uid://cxfvwd36o8u2i" path="res://assets/scenes/secret_laboratory/device3/256/dev3_head_Normal_OpenGL.png" id="2_2fggn"]
+[ext_resource type="Texture2D" uid="uid://be12hq7ogupci" path="res://assets/scenes/secret_laboratory/device3/256/dev3_head_Roughness.png" id="3_hfb7d"]
+
+[resource]
+transparency = 4
+albedo_color = Color(0.51814485, 1.3356755, 1.2448387, 0.47843137)
+metallic = 1.0
+metallic_texture = ExtResource("1_huy2j")
+roughness_texture = ExtResource("3_hfb7d")
+normal_enabled = true
+normal_texture = ExtResource("2_2fggn")
+clearcoat_enabled = true

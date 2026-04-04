@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://blyp44rsktw86"
 path.s3tc="res://.godot/imported/barrel_Metallic.png-d8f7e55763989ca19fb6467faf1f834b.s3tc.ctex"
+path.etc2="res://.godot/imported/barrel_Metallic.png-d8f7e55763989ca19fb6467faf1f834b.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/smg/low_1024/barrel_Metallic.png"
-dest_files=["res://.godot/imported/barrel_Metallic.png-d8f7e55763989ca19fb6467faf1f834b.s3tc.ctex"]
+dest_files=["res://.godot/imported/barrel_Metallic.png-d8f7e55763989ca19fb6467faf1f834b.s3tc.ctex", "res://.godot/imported/barrel_Metallic.png-d8f7e55763989ca19fb6467faf1f834b.etc2.ctex"]
 
 [params]
 

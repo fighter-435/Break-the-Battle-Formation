@@ -903,7 +903,7 @@ albedo_texture = ExtResource("88_gkusw")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_soomu"]
 transparency = 1
 cull_mode = 2
-albedo_color = Color(7.9112988, 1.3967156, 0, 1)
+albedo_color = Color(7.911, 1.397, 0, 1)
 albedo_texture = ExtResource("89_qjig2")
 
 [node name="smg" type="Node3D" unique_id=1317710968]
@@ -976,7 +976,7 @@ mesh = SubResource("QuadMesh_b3c5k")
 surface_material_override/0 = SubResource("StandardMaterial3D_mcjer")
 
 [node name="RP2" type="MeshInstance3D" parent="gun_main/sight" unique_id=1798063842]
-transform = Transform3D(0.217984, 0, 0, 0, -6.35226e-09, 0.196186, 0, -0.145323, -8.57555e-09, 0, 0.51152, -0.312207)
+transform = Transform3D(0.113, 0, 0, 0, -3.2783543e-09, 0.102, 0, -0.075, -4.4585615e-09, 0, 0.51152, -0.312207)
 mesh = SubResource("QuadMesh_b3c5k")
 surface_material_override/0 = SubResource("StandardMaterial3D_soomu")
 

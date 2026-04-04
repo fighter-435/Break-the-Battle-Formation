@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bivbp1y1am1db"
 path.s3tc="res://.godot/imported/handle_Normal_OpenGL.png-6f09bab07e5122269bedd68c906e50d5.s3tc.ctex"
+path.etc2="res://.godot/imported/handle_Normal_OpenGL.png-6f09bab07e5122269bedd68c906e50d5.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/smg/low_1024/handle_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/handle_Normal_OpenGL.png-6f09bab07e5122269bedd68c906e50d5.s3tc.ctex"]
+dest_files=["res://.godot/imported/handle_Normal_OpenGL.png-6f09bab07e5122269bedd68c906e50d5.s3tc.ctex", "res://.godot/imported/handle_Normal_OpenGL.png-6f09bab07e5122269bedd68c906e50d5.etc2.ctex"]
 
 [params]
 

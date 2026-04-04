@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bpd8fabaqco1r"
 path.s3tc="res://.godot/imported/addon_Normal_OpenGL.png-e8c97a8a4fe25510de4e4f81be62bcd8.s3tc.ctex"
+path.etc2="res://.godot/imported/addon_Normal_OpenGL.png-e8c97a8a4fe25510de4e4f81be62bcd8.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/machine_gun/low_1024/addon_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/addon_Normal_OpenGL.png-e8c97a8a4fe25510de4e4f81be62bcd8.s3tc.ctex"]
+dest_files=["res://.godot/imported/addon_Normal_OpenGL.png-e8c97a8a4fe25510de4e4f81be62bcd8.s3tc.ctex", "res://.godot/imported/addon_Normal_OpenGL.png-e8c97a8a4fe25510de4e4f81be62bcd8.etc2.ctex"]
 
 [params]
 

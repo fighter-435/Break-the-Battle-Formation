@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://u41ppydbd7jg"
 path.s3tc="res://.godot/imported/trigger_Metallic.png-a7c2673e8225abfa8d49f74cd3312b6c.s3tc.ctex"
+path.etc2="res://.godot/imported/trigger_Metallic.png-a7c2673e8225abfa8d49f74cd3312b6c.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/rifle/low_512/trigger_Metallic.png"
-dest_files=["res://.godot/imported/trigger_Metallic.png-a7c2673e8225abfa8d49f74cd3312b6c.s3tc.ctex"]
+dest_files=["res://.godot/imported/trigger_Metallic.png-a7c2673e8225abfa8d49f74cd3312b6c.s3tc.ctex", "res://.godot/imported/trigger_Metallic.png-a7c2673e8225abfa8d49f74cd3312b6c.etc2.ctex"]
 
 [params]
 

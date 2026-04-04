@@ -5424,7 +5424,7 @@ filters = ["."]
 [sub_resource type="AnimationNodeTimeScale" id="AnimationNodeTimeScale_jlqno"]
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_jwa37"]
-graph_offset = Vector2(-833, 187)
+graph_offset = Vector2(-473.77664, 148.58415)
 nodes/Animation/node = SubResource("AnimationNodeAnimation_5w8mf")
 nodes/Animation/position = Vector2(-280, 180)
 "nodes/Animation 2/node" = SubResource("AnimationNodeAnimation_3064k")
@@ -5916,7 +5916,7 @@ filters = ["."]
 [sub_resource type="AnimationNodeTimeScale" id="AnimationNodeTimeScale_js8qi"]
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_swi38"]
-graph_offset = Vector2(-709, 25)
+graph_offset = Vector2(-563, 135.66667)
 nodes/Animation/node = SubResource("AnimationNodeAnimation_vb7uy")
 nodes/Animation/position = Vector2(-300, 180)
 "nodes/Animation 2/node" = SubResource("AnimationNodeAnimation_0xyhy")
@@ -6102,7 +6102,7 @@ filters = ["."]
 [sub_resource type="AnimationNodeTimeScale" id="AnimationNodeTimeScale_3tc62"]
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_5w8mf"]
-graph_offset = Vector2(-816, 43)
+graph_offset = Vector2(-696, 183.66667)
 nodes/Animation/node = SubResource("AnimationNodeAnimation_ar3t0")
 nodes/Animation/position = Vector2(-400, 180)
 "nodes/Animation 2/node" = SubResource("AnimationNodeAnimation_ja1i6")
@@ -6853,7 +6853,7 @@ states/sniper_unequip/position = Vector2(1003, 22)
 states/sword_attack/node = SubResource("AnimationNodeBlendTree_cvjda")
 states/sword_attack/position = Vector2(1508, 1503)
 transitions = ["sniper_equip", "sniper_idle", SubResource("AnimationNodeStateMachineTransition_2il03"), "sniper_idle", "sniper_unequip", SubResource("AnimationNodeStateMachineTransition_frj5d"), "sniper_idle", "sniper_idle_to_run", SubResource("AnimationNodeStateMachineTransition_861r5"), "sniper_idle", "sniper_aiming", SubResource("AnimationNodeStateMachineTransition_vcobm"), "sniper_aiming", "sniper_idle", SubResource("AnimationNodeStateMachineTransition_vb7uy"), "sniper_idle", "sniper_reloading_1", SubResource("AnimationNodeStateMachineTransition_js8qi"), "sniper_reloading_1", "sniper_idle", SubResource("AnimationNodeStateMachineTransition_75jgc"), "sniper_idle", "sniper_reloading_2", SubResource("AnimationNodeStateMachineTransition_la1cp"), "sniper_reloading_2", "sniper_idle", SubResource("AnimationNodeStateMachineTransition_20lid"), "pistol_equip", "pistol_idle", SubResource("AnimationNodeStateMachineTransition_ar3t0"), "pistol_idle", "pistol_unequip", SubResource("AnimationNodeStateMachineTransition_3tc62"), "pistol_idle", "pistol_idle_to_run", SubResource("AnimationNodeStateMachineTransition_v2sv6"), "pistol_idle", "pistol_aiming", SubResource("AnimationNodeStateMachineTransition_7pgny"), "pistol_aiming", "pistol_idle", SubResource("AnimationNodeStateMachineTransition_fs3pk"), "pistol_idle", "pistol_reloading_1", SubResource("AnimationNodeStateMachineTransition_jf2jd"), "pistol_reloading_1", "pistol_idle", SubResource("AnimationNodeStateMachineTransition_8eggi"), "smg_equip", "smg_idle", SubResource("AnimationNodeStateMachineTransition_0cxp8"), "smg_idle", "smg_unequip", SubResource("AnimationNodeStateMachineTransition_b25qh"), "smg_idle", "smg_idle_to_run", SubResource("AnimationNodeStateMachineTransition_leg1j"), "smg_idle", "smg_aiming", SubResource("AnimationNodeStateMachineTransition_v8aif"), "smg_aiming", "smg_idle", SubResource("AnimationNodeStateMachineTransition_ywp8n"), "smg_idle", "smg_reloading_1", SubResource("AnimationNodeStateMachineTransition_dwwsx"), "smg_reloading_1", "smg_idle", SubResource("AnimationNodeStateMachineTransition_n4e1e"), "rifle_equip", "rifle_idle", SubResource("AnimationNodeStateMachineTransition_l30vp"), "rifle_idle", "rifle_unequip", SubResource("AnimationNodeStateMachineTransition_mmmfg"), "rifle_idle", "rifle_idle_to_run", SubResource("AnimationNodeStateMachineTransition_7j0tm"), "rifle_idle", "rifle_aiming", SubResource("AnimationNodeStateMachineTransition_r3saq"), "rifle_aiming", "rifle_idle", SubResource("AnimationNodeStateMachineTransition_mwlk5"), "rifle_idle", "rifle_reloading_1", SubResource("AnimationNodeStateMachineTransition_8k433"), "rifle_reloading_1", "rifle_idle", SubResource("AnimationNodeStateMachineTransition_4a1ef"), "shotgun_equip", "shotgun_idle", SubResource("AnimationNodeStateMachineTransition_hkas1"), "shotgun_idle", "shotgun_unequip", SubResource("AnimationNodeStateMachineTransition_dobyn"), "shotgun_idle", "shotgun_idle_to_run", SubResource("AnimationNodeStateMachineTransition_m5aqi"), "shotgun_idle", "shotgun_aiming", SubResource("AnimationNodeStateMachineTransition_0xkdr"), "shotgun_aiming", "shotgun_idle", SubResource("AnimationNodeStateMachineTransition_s4tdc"), "shotgun_idle", "shotgun_reloading_2", SubResource("AnimationNodeStateMachineTransition_wdbh7"), "shotgun_reloading_2", "shotgun_idle", SubResource("AnimationNodeStateMachineTransition_x3plw"), "shotgun_idle", "shotgun_reloading_1", SubResource("AnimationNodeStateMachineTransition_4rmf7"), "shotgun_reloading_1", "shotgun_idle", SubResource("AnimationNodeStateMachineTransition_s8q7f"), "machine_gun_equip", "machine_gun_idle", SubResource("AnimationNodeStateMachineTransition_043vh"), "machine_gun_idle", "machine_gun_unequip", SubResource("AnimationNodeStateMachineTransition_dfoav"), "machine_gun_idle", "machine_gun_idle_to_run", SubResource("AnimationNodeStateMachineTransition_cr04m"), "machine_gun_idle", "machine_gun_aiming", SubResource("AnimationNodeStateMachineTransition_vmfs4"), "machine_gun_aiming", "machine_gun_idle", SubResource("AnimationNodeStateMachineTransition_2ohvv"), "machine_gun_idle", "machine_gun_reloading_1", SubResource("AnimationNodeStateMachineTransition_426dg"), "machine_gun_reloading_1", "machine_gun_idle", SubResource("AnimationNodeStateMachineTransition_3eeaf"), "rifle_unequip", "pistol_equip", SubResource("AnimationNodeStateMachineTransition_et2k7"), "rifle_unequip", "smg_equip", SubResource("AnimationNodeStateMachineTransition_0i0c5"), "rifle_unequip", "sniper_equip", SubResource("AnimationNodeStateMachineTransition_1j8ht"), "rifle_unequip", "shotgun_equip", SubResource("AnimationNodeStateMachineTransition_lovmm"), "rifle_unequip", "machine_gun_equip", SubResource("AnimationNodeStateMachineTransition_kfqoi"), "pistol_unequip", "rifle_equip", SubResource("AnimationNodeStateMachineTransition_2fjk7"), "pistol_unequip", "smg_equip", SubResource("AnimationNodeStateMachineTransition_5p84p"), "pistol_unequip", "sniper_equip", SubResource("AnimationNodeStateMachineTransition_ushis"), "pistol_unequip", "shotgun_equip", SubResource("AnimationNodeStateMachineTransition_q65vn"), "pistol_unequip", "machine_gun_equip", SubResource("AnimationNodeStateMachineTransition_40ctf"), "smg_unequip", "rifle_equip", SubResource("AnimationNodeStateMachineTransition_fgo50"), "smg_unequip", "pistol_equip", SubResource("AnimationNodeStateMachineTransition_p7ax7"), "smg_unequip", "sniper_equip", SubResource("AnimationNodeStateMachineTransition_w0ou5"), "smg_unequip", "shotgun_equip", SubResource("AnimationNodeStateMachineTransition_hc5o7"), "smg_unequip", "machine_gun_equip", SubResource("AnimationNodeStateMachineTransition_78l4l"), "sniper_unequip", "rifle_equip", SubResource("AnimationNodeStateMachineTransition_iv58f"), "sniper_unequip", "pistol_equip", SubResource("AnimationNodeStateMachineTransition_cw4qf"), "sniper_unequip", "smg_equip", SubResource("AnimationNodeStateMachineTransition_m0dum"), "sniper_unequip", "shotgun_equip", SubResource("AnimationNodeStateMachineTransition_sak7v"), "sniper_unequip", "machine_gun_equip", SubResource("AnimationNodeStateMachineTransition_y5yos"), "shotgun_unequip", "rifle_equip", SubResource("AnimationNodeStateMachineTransition_6ssgs"), "shotgun_unequip", "pistol_equip", SubResource("AnimationNodeStateMachineTransition_kniub"), "shotgun_unequip", "smg_equip", SubResource("AnimationNodeStateMachineTransition_rqmjj"), "shotgun_unequip", "sniper_equip", SubResource("AnimationNodeStateMachineTransition_iqh42"), "shotgun_unequip", "machine_gun_equip", SubResource("AnimationNodeStateMachineTransition_ppumh"), "machine_gun_unequip", "shotgun_equip", SubResource("AnimationNodeStateMachineTransition_mdq7b"), "machine_gun_unequip", "sniper_equip", SubResource("AnimationNodeStateMachineTransition_trr5x"), "machine_gun_unequip", "smg_equip", SubResource("AnimationNodeStateMachineTransition_iiq3s"), "machine_gun_unequip", "pistol_equip", SubResource("AnimationNodeStateMachineTransition_ck7xl"), "machine_gun_unequip", "rifle_equip", SubResource("AnimationNodeStateMachineTransition_vayrf"), "rifle_idle_to_run", "rifle_run_to_idle", SubResource("AnimationNodeStateMachineTransition_67gdh"), "rifle_run_to_idle", "rifle_idle", SubResource("AnimationNodeStateMachineTransition_8dfb7"), "pistol_idle_to_run", "pistol_run_to_idle", SubResource("AnimationNodeStateMachineTransition_6jjoh"), "pistol_run_to_idle", "pistol_idle", SubResource("AnimationNodeStateMachineTransition_3cej1"), "smg_idle_to_run", "smg_run_to_idle", SubResource("AnimationNodeStateMachineTransition_cyirl"), "smg_run_to_idle", "smg_idle", SubResource("AnimationNodeStateMachineTransition_elvnf"), "sniper_idle_to_run", "sniper_run_to_idle", SubResource("AnimationNodeStateMachineTransition_rmv2d"), "sniper_run_to_idle", "sniper_idle", SubResource("AnimationNodeStateMachineTransition_r08ah"), "shotgun_idle_to_run", "shotgun_run_to_idle", SubResource("AnimationNodeStateMachineTransition_wbk88"), "shotgun_run_to_idle", "shotgun_idle", SubResource("AnimationNodeStateMachineTransition_6sx2e"), "machine_gun_idle_to_run", "machine_gun_run_to_idle", SubResource("AnimationNodeStateMachineTransition_ksh1y"), "machine_gun_run_to_idle", "machine_gun_idle", SubResource("AnimationNodeStateMachineTransition_xhp6u"), "Start", "rifle_equip", SubResource("AnimationNodeStateMachineTransition_l52ro"), "Start", "pistol_equip", SubResource("AnimationNodeStateMachineTransition_navvg"), "Start", "smg_equip", SubResource("AnimationNodeStateMachineTransition_to5w8"), "Start", "sniper_equip", SubResource("AnimationNodeStateMachineTransition_sr3l4"), "Start", "shotgun_equip", SubResource("AnimationNodeStateMachineTransition_h80hb"), "Start", "machine_gun_equip", SubResource("AnimationNodeStateMachineTransition_e25ib"), "Start", "rifle_first_ready", SubResource("AnimationNodeStateMachineTransition_u12ms"), "Start", "pistol_first_ready", SubResource("AnimationNodeStateMachineTransition_cvjda"), "Start", "smg_first_ready", SubResource("AnimationNodeStateMachineTransition_v2fv7"), "Start", "sniper_first_ready", SubResource("AnimationNodeStateMachineTransition_c6lg3"), "Start", "shotgun_first_ready", SubResource("AnimationNodeStateMachineTransition_o44se"), "Start", "machine_gun_first_ready", SubResource("AnimationNodeStateMachineTransition_k26na"), "rifle_first_ready", "rifle_idle", SubResource("AnimationNodeStateMachineTransition_dedwv"), "pistol_first_ready", "pistol_idle", SubResource("AnimationNodeStateMachineTransition_6a0oy"), "smg_first_ready", "smg_idle", SubResource("AnimationNodeStateMachineTransition_b4g3e"), "sniper_first_ready", "sniper_idle", SubResource("AnimationNodeStateMachineTransition_lusm0"), "shotgun_first_ready", "shotgun_idle", SubResource("AnimationNodeStateMachineTransition_d20gd"), "machine_gun_first_ready", "machine_gun_idle", SubResource("AnimationNodeStateMachineTransition_ktst1"), "rifle_unequip", "grenade_throw", SubResource("AnimationNodeStateMachineTransition_nymcl"), "pistol_unequip", "grenade_throw", SubResource("AnimationNodeStateMachineTransition_plwy8"), "smg_unequip", "grenade_throw", SubResource("AnimationNodeStateMachineTransition_nkiew"), "sniper_unequip", "grenade_throw", SubResource("AnimationNodeStateMachineTransition_74lsb"), "shotgun_unequip", "grenade_throw", SubResource("AnimationNodeStateMachineTransition_j8vlm"), "machine_gun_unequip", "grenade_throw", SubResource("AnimationNodeStateMachineTransition_t0k5s"), "grenade_throw", "rifle_equip", SubResource("AnimationNodeStateMachineTransition_mhk2e"), "grenade_throw", "pistol_equip", SubResource("AnimationNodeStateMachineTransition_gfdu4"), "grenade_throw", "smg_equip", SubResource("AnimationNodeStateMachineTransition_7g7ri"), "grenade_throw", "sniper_equip", SubResource("AnimationNodeStateMachineTransition_ggx3n"), "grenade_throw", "shotgun_equip", SubResource("AnimationNodeStateMachineTransition_5xipl"), "grenade_throw", "machine_gun_equip", SubResource("AnimationNodeStateMachineTransition_cn6h5"), "rifle_idle", "sword_attack", SubResource("AnimationNodeStateMachineTransition_uf46x"), "pistol_idle", "sword_attack", SubResource("AnimationNodeStateMachineTransition_hiay5"), "smg_idle", "sword_attack", SubResource("AnimationNodeStateMachineTransition_e37tp"), "sniper_idle", "sword_attack", SubResource("AnimationNodeStateMachineTransition_1c6pv"), "shotgun_idle", "sword_attack", SubResource("AnimationNodeStateMachineTransition_73s2i"), "machine_gun_idle", "sword_attack", SubResource("AnimationNodeStateMachineTransition_vv584"), "sword_attack", "rifle_equip", SubResource("AnimationNodeStateMachineTransition_nko0s"), "sword_attack", "pistol_equip", SubResource("AnimationNodeStateMachineTransition_wauv1"), "sword_attack", "smg_equip", SubResource("AnimationNodeStateMachineTransition_dduwa"), "sword_attack", "sniper_equip", SubResource("AnimationNodeStateMachineTransition_r4tp3"), "sword_attack", "shotgun_equip", SubResource("AnimationNodeStateMachineTransition_ep2h4"), "sword_attack", "machine_gun_equip", SubResource("AnimationNodeStateMachineTransition_xkr8f")]
-graph_offset = Vector2(100, -813)
+graph_offset = Vector2(2661, 685)
 
 [sub_resource type="AnimationNodeTimeScale" id="AnimationNodeTimeScale_jmf1w"]
 
@@ -7175,7 +7175,6 @@ input_5/break_loop_at_end = false
 input_5/reset = true
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_b4g3e"]
-graph_offset = Vector2(-2275.4011, -352.35803)
 nodes/output/position = Vector2(1920, 120)
 nodes/AS/node = SubResource("AnimationNodeOneShot_jmf1w")
 nodes/AS/position = Vector2(340, -320)
@@ -8090,11 +8089,11 @@ transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
 shape = SubResource("CapsuleShape3D_n4e1e")
 
 [node name="Physical Bone spine" type="PhysicalBone3D" parent="Skeleton/Skeleton3D/PhysicalBoneSimulator3D" unique_id=7327814]
-transform = Transform3D(-0.0013900603, 0.030790618, -0.9995249, -0.9999991, -0.00017682921, 0.0013852724, -0.00013409182, 0.99952585, 0.030790834, -9.632697e-05, 0.83758223, 0.013516917)
+transform = Transform3D(-0.0013900603, 0.030790618, -0.9995249, -0.9999991, -0.00017682921, 0.0013852724, -0.00013409182, 0.99952585, 0.030790834, -9.72715e-05, 0.83758223, 0.013516917)
 collision_layer = 16
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.40797687, 0.013528908, -0.00024699332)
-body_offset = Transform3D(-0.0013900524, 0.03079038, -0.9995249, -0.99944484, -0.033317123, 0.0003636065, -0.0332901, 0.99897045, 0.030819599, -9.6326985e-05, 0.4082012, 7.4222684e-05)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.40797684, 0.013528937, -0.0002479374)
+body_offset = Transform3D(-0.0013900524, 0.03079038, -0.9995249, -0.99944484, -0.033317123, 0.0003636065, -0.0332901, 0.99897045, 0.030819599, -9.727151e-05, 0.4082012, 7.4222684e-05)
 bone_name = "spine"
 joint_constraints/angular_limit_enabled = true
 joint_constraints/angular_limit_upper = 30.0
@@ -8108,12 +8107,12 @@ transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
 shape = SubResource("CapsuleShape3D_hkas1")
 
 [node name="Physical Bone shouder_L" type="PhysicalBone3D" parent="Skeleton/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1200514555]
-transform = Transform3D(0.00036141806, 4.256655e-05, -1, -0.9990428, 0.043742876, -0.00035921016, 0.043742858, 0.99904287, 5.8335267e-05, 0.7708594, 1.3550303, -0.070978336)
+transform = Transform3D(0.00036519617, 4.3038814e-05, -1, -0.9990428, 0.043742876, -0.00036296397, 0.043742858, 0.99904287, 5.8972346e-05, 0.7708594, 1.3550303, -0.070978336)
 collision_layer = 16
 joint_type = 3
-joint_offset = Transform3D(-3.619972e-06, 0, 0.999992, 0, 0.999996, 0, -0.999995, 0, -3.6199613e-06, -0.04017067, 0.0013882552, 0.24241097)
+joint_offset = Transform3D(-3.619972e-06, 0, 0.999992, 0, 0.999996, 0, -0.999995, 0, -3.6199613e-06, -0.040171582, 0.0013881406, 0.24241082)
 joint_rotation = Vector3(0, 1.5708, 0)
-body_offset = Transform3D(0.9999997, -0.00055712834, 0.00036162586, 0.00036164618, 4.3125212e-05, -1, 0.0005571209, 0.9999999, 4.33172e-05, 0.040083766, 0.24242544, -0.0013763756)
+body_offset = Transform3D(0.9999997, -0.00055712834, 0.00036540368, 0.0003654243, 4.3597476e-05, -1, 0.0005571209, 0.9999999, 4.3791566e-05, 0.040083766, 0.24242544, -0.0013763756)
 bone_name = "shouder.L"
 joint_constraints/angular_limit_enabled = true
 joint_constraints/angular_limit_upper = 30.0
@@ -8127,11 +8126,11 @@ transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
 shape = SubResource("CapsuleShape3D_l30vp")
 
 [node name="Physical Bone arm_L" type="PhysicalBone3D" parent="Skeleton/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1786007357]
-transform = Transform3D(0.0002161464, 0.00030456734, -1, -0.9990871, 0.042719133, -0.00020293826, 0.042719062, 0.9990871, 0.00031352288, 1.5009174, 1.1939317, -0.06541109)
+transform = Transform3D(0.00021803546, 0.00030834545, -1, -0.9990871, 0.042719133, -0.00020466419, 0.042719062, 0.9990871, 0.00031737826, 1.5009174, 1.1939317, -0.06541109)
 collision_layer = 16
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2013793, 0.0025287333, 0.4887036)
-body_offset = Transform3D(0.9999997, 0.00046756864, 0.00021652367, 0.00021637722, 0.00030512607, -1, -0.00046763197, 0.9999998, 0.00030501533, 0.20127225, 0.4887464, -0.0027719662)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.20138022, 0.002526887, 0.48870325)
+body_offset = Transform3D(0.9999997, 0.00046756864, 0.00021841447, 0.00021826627, 0.0003089042, -1, -0.00046763197, 0.9999998, 0.0003087926, 0.20127225, 0.4887464, -0.0027719662)
 bone_name = "arm.L"
 joint_constraints/angular_limit_enabled = true
 joint_constraints/angular_limit_upper = 30.0
@@ -8145,11 +8144,11 @@ transform = Transform3D(1, 1.04077e-11, 0, 0, 0, 1, 1.04166e-11, -1, 5.68434e-14
 shape = SubResource("CapsuleShape3D_navvg")
 
 [node name="Physical Bone hand_L" type="PhysicalBone3D" parent="Skeleton/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1022148514]
-transform = Transform3D(0.99907386, -7.031568e-05, -0.04302904, 5.0031536e-05, 0.9999999, -0.00047248276, 0.043029066, 0.00046989234, 0.99907374, 1.6842139, 1.3953214, -0.07174343)
+transform = Transform3D(0.99907386, -7.078792e-05, -0.04302904, 5.05038e-05, 0.9999999, -0.00047249263, 0.043029066, 0.00046988184, 0.99907374, 1.6842139, 1.3953214, -0.07174343)
 collision_layer = 16
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0002411168, -0.00018539812, 0.00042047098)
-body_offset = Transform3D(1, -5.0041384e-05, 0.0001577586, 5.010639e-05, 0.99999976, -0.00047254976, -0.00015772507, 0.00047256512, 0.9999999, 0.00024104118, 0.00018560886, -0.00042042136)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00024111688, -0.000185398, 0.00042047098)
+body_offset = Transform3D(1, -5.051365e-05, 0.0001577586, 5.0578656e-05, 0.99999976, -0.00047255962, -0.00015772507, 0.00047257505, 0.9999999, 0.00024104118, 0.00018560886, -0.00042042136)
 bone_name = "hand.L"
 joint_constraints/angular_limit_enabled = true
 joint_constraints/angular_limit_upper = 30.0
@@ -8163,12 +8162,12 @@ transform = Transform3D(-0.000792712, -0.981665, 0.190614, -0.00824002, 0.190614
 shape = SubResource("CapsuleShape3D_7j0tm")
 
 [node name="Physical Bone shouder_R" type="PhysicalBone3D" parent="Skeleton/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1137295747]
-transform = Transform3D(0.00039830635, 0.0007306973, 0.9999997, -0.04380226, -0.99904, 0.0007474427, 0.9990402, -0.043802544, -0.00036591777, -0.7714572, 1.3950158, -0.07119486)
+transform = Transform3D(0.00039452824, 0.00072691916, 0.9999997, -0.04380226, -0.99903995, 0.00074350275, 0.9990402, -0.04380254, -0.00036230878, -0.7714572, 1.3950158, -0.07119486)
 collision_layer = 16
 joint_type = 3
-joint_offset = Transform3D(0.999999, 0, 0, 0, -4.37113e-08, -0.999996, 0, 0.999998, -4.3711214e-08, -4.8053924e-05, 6.418586e-05, 0.24302305)
+joint_offset = Transform3D(0.999999, 0, 0, 0, -4.37113e-08, -0.999996, 0, 0.999998, -4.3711214e-08, -4.8972077e-05, 6.326766e-05, 0.24302307)
 joint_rotation = Vector3(1.5707964, 0, 0)
-body_offset = Transform3D(0.9999996, -0.0006173216, -0.00039858348, -0.00039904309, -0.00072935567, -0.9999996, 0.0006170273, 0.9999994, -0.00072950195, 0.0001449585, 0.24302298, 0.000113129616)
+body_offset = Transform3D(0.9999996, -0.00061731413, -0.00039480772, -0.00039526497, -0.0007255776, -0.9999996, 0.0006170273, 0.99999946, -0.0007257214, 0.0001449585, 0.24302298, 0.000113129616)
 bone_name = "shouder.R"
 joint_constraints/angular_limit_enabled = true
 joint_constraints/angular_limit_upper = 30.0
@@ -8182,11 +8181,11 @@ transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
 shape = SubResource("CapsuleShape3D_6jjoh")
 
 [node name="Physical Bone arm_R" type="PhysicalBone3D" parent="Skeleton/Skeleton3D/PhysicalBoneSimulator3D" unique_id=643366011]
-transform = Transform3D(-0.0002726721, 4.965601e-05, 1, -0.043255433, -0.999064, 3.781499e-05, 0.999064, -0.04325542, 0.00027456478, -1.3487906, 1.3953502, -0.0712795)
+transform = Transform3D(-0.0002726721, 5.0128274e-05, 1, -0.043255433, -0.999064, 3.828681e-05, 0.999064, -0.04325542, 0.00027458524, -1.3487906, 1.3953502, -0.0712795)
 collision_layer = 16
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00013789402, 0.00023450286, 0.33661938)
-body_offset = Transform3D(0.99999976, -6.9238245e-05, 0.0002719327, 0.00027192, -4.8306756e-05, -0.9999999, 6.925315e-05, 0.9999997, -4.8188074e-05, 4.6372414e-05, 0.33661938, -0.00021827221)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00013789402, 0.00023466184, 0.33661938)
+body_offset = Transform3D(0.99999976, -6.9238245e-05, 0.00027193275, 0.00027192, -4.877902e-05, -0.9999999, 6.925315e-05, 0.9999997, -4.866034e-05, 4.6372414e-05, 0.33661938, -0.00021827221)
 bone_name = "arm.R"
 joint_constraints/angular_limit_enabled = true
 joint_constraints/angular_limit_upper = 30.0
@@ -8200,11 +8199,11 @@ transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 8.88178e-16, 3.71925e-15, 0.
 shape = SubResource("CapsuleShape3D_r3saq")
 
 [node name="Physical Bone hand_R" type="PhysicalBone3D" parent="Skeleton/Skeleton3D/PhysicalBoneSimulator3D" unique_id=710260942]
-transform = Transform3D(0.99906075, -0.00039244303, -0.043329883, 0.00039360824, 1, 1.8360452e-05, 0.043329872, -3.5398207e-05, 0.9990608, -1.6850413, 1.3953317, -0.07142571)
+transform = Transform3D(0.99906075, -0.0003962247, -0.043329883, 0.00039738635, 1, 1.81966e-05, 0.043329872, -3.5398214e-05, 0.9990608, -1.6850413, 1.3953317, -0.07142571)
 collision_layer = 16
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0010898592, -0.00019843507, 4.3008997e-05)
-body_offset = Transform3D(0.99999976, -0.00039241297, -0.00014314055, 0.00039232758, 0.99999976, 1.8479843e-05, 0.00014314055, -1.8528004e-05, 0.99999976, -0.0010899305, 0.00019800663, -4.3168664e-05)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0010898584, -0.00019843919, 4.300903e-05)
+body_offset = Transform3D(0.99999976, -0.0003961911, -0.00014314055, 0.0003961057, 0.99999976, 1.8315988e-05, 0.00014314055, -1.836469e-05, 0.99999976, -0.0010899305, 0.00019800663, -4.3168664e-05)
 bone_name = "hand.R"
 joint_constraints/angular_limit_enabled = true
 joint_constraints/angular_limit_upper = 30.0
@@ -8272,11 +8271,11 @@ transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
 shape = SubResource("CapsuleShape3D_dobyn")
 
 [node name="Physical Bone leg1_R" type="PhysicalBone3D" parent="Skeleton/Skeleton3D/PhysicalBoneSimulator3D" unique_id=2037499514]
-transform = Transform3D(0.04125408, -0.9991325, 0.0056928634, 0.10184487, 0.009873066, 0.99475133, -0.9939446, -0.040457767, 0.10216382, -0.23081356, -0.63300633, -0.046399772)
+transform = Transform3D(0.04125408, -0.99913245, 0.005692864, 0.10184487, 0.009873065, 0.99475133, -0.9939446, -0.04045776, 0.10216382, -0.23081356, -0.63300633, -0.046399772)
 collision_layer = 16
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00016650595, 2.9208377e-05, 0.4810106)
-body_offset = Transform3D(1, 1.9300729e-05, -0.00033511966, -0.0003350973, -6.232457e-05, -0.99999994, -1.9352883e-05, 1, -6.229617e-05, -5.3104013e-06, 0.4810106, 7.599592e-07)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00016650595, 2.920815e-05, 0.4810106)
+body_offset = Transform3D(1, 1.930818e-05, -0.00033511966, -0.0003350973, -6.232457e-05, -0.99999994, -1.9352883e-05, 1.0000001, -6.22957e-05, -5.3104013e-06, 0.4810106, 7.599592e-07)
 bone_name = "leg1.R"
 joint_constraints/angular_limit_enabled = true
 joint_constraints/angular_limit_upper = 30.0
@@ -8308,11 +8307,11 @@ transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 1.74623e-10, -6.54836e-11, 0
 shape = SubResource("CapsuleShape3D_3cej1")
 
 [node name="Physical Bone ankle_R" type="PhysicalBone3D" parent="Skeleton/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1602264406]
-transform = Transform3D(0.025599234, -0.9963786, 0.08108274, -0.5880194, 0.050585475, 0.8072635, -0.80844164, -0.06834354, -0.584595, -0.27141315, -2.1327853, 0.106773615)
+transform = Transform3D(0.025599234, -0.9963786, 0.08108274, -0.5880194, 0.05058547, 0.8072635, -0.80844164, -0.06834354, -0.584595, -0.27141315, -2.1327853, 0.106773615)
 collision_layer = 16
 joint_type = 3
 joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06260129, 0.005285344, 0.22204433)
-body_offset = Transform3D(1, -6.3553452e-06, -7.1823597e-06, -7.212162e-06, 3.0897558e-05, -0.9999999, 6.3180923e-06, 1, 3.087148e-05, -0.06259966, 0.22204459, -0.0052925944)
+body_offset = Transform3D(1, -6.3553452e-06, -7.1823597e-06, -7.212162e-06, 3.0893832e-05, -0.9999999, 6.3180923e-06, 1, 3.087148e-05, -0.06259966, 0.22204459, -0.0052925944)
 bone_name = "ankle.R"
 joint_constraints/angular_limit_enabled = true
 joint_constraints/angular_limit_upper = 30.0
@@ -8651,7 +8650,7 @@ parameters/StateMachine/rifle_idle/y/blend_amount = 0.0
 parameters/StateMachine/rifle_idle/y+x/blend_amount = 1.0
 parameters/StateMachine/rifle_idle_to_run/TimeScale/scale = 8.0
 parameters/StateMachine/rifle_reloading_1/Blend2/blend_amount = 1.0
-parameters/StateMachine/rifle_reloading_1/TimeScale/scale = 1.5
+parameters/StateMachine/rifle_reloading_1/TimeScale/scale = 2.0
 parameters/StateMachine/rifle_run_to_idle/TimeScale/scale = 8.0
 parameters/StateMachine/rifle_unequip/TimeScale/scale = 2.0
 parameters/StateMachine/shotgun_aiming/x/blend_amount = 0.0
@@ -8686,7 +8685,7 @@ parameters/StateMachine/smg_idle/y/blend_amount = 0.0
 parameters/StateMachine/smg_idle/y+x/blend_amount = 1.0
 parameters/StateMachine/smg_idle_to_run/TimeScale/scale = 8.0
 parameters/StateMachine/smg_reloading_1/Blend2/blend_amount = 1.0
-parameters/StateMachine/smg_reloading_1/TimeScale/scale = 1.5
+parameters/StateMachine/smg_reloading_1/TimeScale/scale = 2.0
 parameters/StateMachine/smg_run_to_idle/TimeScale/scale = 8.0
 parameters/StateMachine/smg_unequip/TimeScale/scale = 2.0
 parameters/StateMachine/sniper_aiming/x/blend_amount = 0.0
@@ -8699,7 +8698,7 @@ parameters/StateMachine/sniper_idle/y/blend_amount = 0.0
 parameters/StateMachine/sniper_idle/y+x/blend_amount = 1.0
 parameters/StateMachine/sniper_idle_to_run/TimeScale/scale = 8.0
 parameters/StateMachine/sniper_reloading_1/Blend2/blend_amount = 1.0
-parameters/StateMachine/sniper_reloading_1/TimeScale/scale = 1.5
+parameters/StateMachine/sniper_reloading_1/TimeScale/scale = 2.0
 parameters/StateMachine/sniper_reloading_2/TimeScale/scale = 1.0
 parameters/StateMachine/sniper_run_to_idle/TimeScale/scale = 8.0
 parameters/StateMachine/sniper_unequip/TimeScale/scale = 2.0

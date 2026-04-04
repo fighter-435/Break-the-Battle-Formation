@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://d3yhw24vrme7k"
 path.s3tc="res://.godot/imported/magazine_Roughness.png-140e560b8bacf87d1c89c7db8c350f82.s3tc.ctex"
+path.etc2="res://.godot/imported/magazine_Roughness.png-140e560b8bacf87d1c89c7db8c350f82.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/smg/low_1024/magazine_Roughness.png"
-dest_files=["res://.godot/imported/magazine_Roughness.png-140e560b8bacf87d1c89c7db8c350f82.s3tc.ctex"]
+dest_files=["res://.godot/imported/magazine_Roughness.png-140e560b8bacf87d1c89c7db8c350f82.s3tc.ctex", "res://.godot/imported/magazine_Roughness.png-140e560b8bacf87d1c89c7db8c350f82.etc2.ctex"]
 
 [params]
 

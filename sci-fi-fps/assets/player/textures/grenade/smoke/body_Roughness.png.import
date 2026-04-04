@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dtpvghbi4j0dn"
 path.s3tc="res://.godot/imported/body_Roughness.png-c4ae726455fd12e5d9e0537f8ea65c2b.s3tc.ctex"
+path.etc2="res://.godot/imported/body_Roughness.png-c4ae726455fd12e5d9e0537f8ea65c2b.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/grenade/smoke/body_Roughness.png"
-dest_files=["res://.godot/imported/body_Roughness.png-c4ae726455fd12e5d9e0537f8ea65c2b.s3tc.ctex"]
+dest_files=["res://.godot/imported/body_Roughness.png-c4ae726455fd12e5d9e0537f8ea65c2b.s3tc.ctex", "res://.godot/imported/body_Roughness.png-c4ae726455fd12e5d9e0537f8ea65c2b.etc2.ctex"]
 
 [params]
 

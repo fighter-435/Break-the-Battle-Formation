@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ce6ovwa7jnbu7"]
+
+[ext_resource type="Texture2D" uid="uid://dctoyju5v3uve" path="res://assets/scenes/secret_laboratory/Device_1/512/glass_Metallic.png" id="1_50a45"]
+[ext_resource type="Texture2D" uid="uid://bbb3fse20o3nu" path="res://assets/scenes/secret_laboratory/Device_1/512/glass_Normal_OpenGL.png" id="2_dnxb7"]
+[ext_resource type="Texture2D" uid="uid://elk2ymfklsn" path="res://assets/scenes/secret_laboratory/Device_1/512/glass_Roughness.png" id="3_l68ey"]
+
+[resource]
+transparency = 4
+albedo_color = Color(0, 1.3480214, 1.353256, 0.47058824)
+metallic = 1.0
+metallic_texture = ExtResource("1_50a45")
+roughness_texture = ExtResource("3_l68ey")
+normal_enabled = true
+normal_texture = ExtResource("2_dnxb7")
+clearcoat_enabled = true

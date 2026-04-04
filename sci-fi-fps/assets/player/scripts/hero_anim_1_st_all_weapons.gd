@@ -41,12 +41,21 @@ var player_models:Array[Node]=[]
 @onready var FFA_ui:Node=$CanvasLayer/screen/FAA_UI
 @onready var player_score_node_ui:Node=$CanvasLayer/screen/FAA_UI/player_score/Label_player
 
+@onready var ZOM_ui:Node=$CanvasLayer/screen/ZOM_UI
+@onready var ZOM_game_over:Node=$CanvasLayer/screen/ZOM_UI/game_result
+@onready var zom_next_waves_time_en_ui:Node=$CanvasLayer/screen/ZOM_UI/next_waves_time_en
+@onready var zom_next_waves_time_cn_ui:Node=$CanvasLayer/screen/ZOM_UI/next_waves_time_cn
+@onready var zom_waves_en_ui:Node=$CanvasLayer/screen/ZOM_UI/waves_en
+@onready var zom_waves_cn_ui:Node=$CanvasLayer/screen/ZOM_UI/waves_cn
+@onready var zom_zombies_num_ui:Node=$CanvasLayer/screen/ZOM_UI/zombies_num
+
 @onready var game_time_ui:Node=$CanvasLayer/screen/game_time/time_label
 
 @onready var victory_icon:Node=$CanvasLayer/screen/TDM_UI/game_result/victory
 @onready var draw_icon:Node=$CanvasLayer/screen/TDM_UI/game_result/draw
 @onready var defeat_icon:Node=$CanvasLayer/screen/TDM_UI/game_result/defeat
 @onready var game_over_icon:Node=$CanvasLayer/screen/FAA_UI/game_result/game_over
+@onready var game_over_zom_icon:Node=$CanvasLayer/screen/ZOM_UI/game_result/game_over
 
 
 var weapon_change_alert_timer:int=0
@@ -113,6 +122,18 @@ func _ready() -> void:
 
 
 func _process(delta: float) -> void:
+	
+	if player_master.m_right>0:
+		if is_instance_valid(rifle_model):
+			rifle_model.FP_sight_open()
+		if is_instance_valid(smg_model):
+			smg_model.FP_sight_open()
+	else:
+		if is_instance_valid(rifle_model):
+			rifle_model.FP_sight_close()
+		if is_instance_valid(smg_model):
+			smg_model.FP_sight_close()
+			
 	if pkt_bool:
 		pkt_timer=0
 		pkt_timer+=get_process_delta_time()
@@ -198,6 +219,10 @@ func _process(delta: float) -> void:
 		$CanvasLayer/screen/pause_menu/button_panel/VBoxContainer/Label_change.text="修改武器"
 		$CanvasLayer/screen/pause_menu/button_panel/VBoxContainer/Label_quit.text="退到主菜单"
 		$CanvasLayer/screen/pause_menu/button_panel/VBoxContainer/Label_shutdown.text="关闭游戏"
+		$CanvasLayer/screen/ZOM_UI/next_waves_time_en.modulate=Color(0.0, 0.0, 0.0, 0.0)
+		$CanvasLayer/screen/ZOM_UI/next_waves_time_cn.modulate=Color(1.0, 1.0, 1.0, 1.0)
+		$CanvasLayer/screen/ZOM_UI/waves_en.modulate=Color(0.0, 0.0, 0.0, 0.0)
+		$CanvasLayer/screen/ZOM_UI/waves_cn.modulate=Color(1.0, 1.0, 1.0, 1.0)
 		
 		$CanvasLayer/screen/alert_change_weapon.text="\n\n你将在下次重生后更换武器"
 	if UserData.language_data=="english":
@@ -206,6 +231,11 @@ func _process(delta: float) -> void:
 		$CanvasLayer/screen/pause_menu/button_panel/VBoxContainer/Label_change.text="change weapons"
 		$CanvasLayer/screen/pause_menu/button_panel/VBoxContainer/Label_quit.text="quit"
 		$CanvasLayer/screen/pause_menu/button_panel/VBoxContainer/Label_shutdown.text="shutdown"
+		$CanvasLayer/screen/ZOM_UI/next_waves_time_en.modulate=Color(1.0, 1.0, 1.0, 1.0)
+		$CanvasLayer/screen/ZOM_UI/next_waves_time_cn.modulate=Color(1.0, 1.0, 1.0, 0.0)
+		$CanvasLayer/screen/ZOM_UI/waves_en.modulate=Color(1.0, 1.0, 1.0, 1.0)
+		$CanvasLayer/screen/ZOM_UI/waves_cn.modulate=Color(1.0, 1.0, 1.0, 0.0)
+		
 		$CanvasLayer/screen/alert_change_weapon.text="\n\nYour Weapon will be modified after next respawn"
 	
 func gun_shoot_anim_event():
@@ -388,6 +418,12 @@ func _on_class_1_mouse_entered() -> void:
 func _on_class_1_mouse_exited() -> void:
 	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class1.modulate=Color(1,1,1,1)
 
+func joy_select_class_1():
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class1.modulate=Color(0,0.7,0.9)
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class2.modulate=Color(1,1,1,1)
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class3.modulate=Color(1,1,1,1)
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class4.modulate=Color(1,1,1,1)
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class5.modulate=Color(1,1,1,1)
 
 func _on_class_1_gui_input(event: InputEvent) -> void:
 	if weapon_change_ui.visible==true:
@@ -405,7 +441,12 @@ func _on_class_2_mouse_entered() -> void:
 func _on_class_2_mouse_exited() -> void:
 	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class2.modulate=Color(1,1,1,1)
 
-
+func joy_select_class_2():
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class1.modulate=Color(1,1,1,1)
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class2.modulate=Color(0,0.7,0.9)
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class3.modulate=Color(1,1,1,1)
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class4.modulate=Color(1,1,1,1)
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class5.modulate=Color(1,1,1,1)
 func _on_class_2_gui_input(event: InputEvent) -> void:
 	if weapon_change_ui.visible==true:
 		if event is InputEventMouseButton and event.pressed:
@@ -422,6 +463,12 @@ func _on_class_3_mouse_entered() -> void:
 func _on_class_3_mouse_exited() -> void:
 	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class3.modulate=Color(1,1,1,1)
 
+func joy_select_class_3():
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class1.modulate=Color(1,1,1,1)
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class2.modulate=Color(1,1,1,1)
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class3.modulate=Color(0,0.7,0.9)
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class4.modulate=Color(1,1,1,1)
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class5.modulate=Color(1,1,1,1)
 
 func _on_class_3_gui_input(event: InputEvent) -> void:
 	if weapon_change_ui.visible==true:
@@ -439,6 +486,13 @@ func _on_class_4_mouse_entered() -> void:
 func _on_class_4_mouse_exited() -> void:
 	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class4.modulate=Color(1,1,1,1)
 
+func joy_select_class_4():
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class1.modulate=Color(1,1,1,1)
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class2.modulate=Color(1,1,1,1)
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class3.modulate=Color(1,1,1,1)
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class4.modulate=Color(0,0.7,0.9)
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class5.modulate=Color(1,1,1,1)
+	
 
 func _on_class_4_gui_input(event: InputEvent) -> void:
 	if weapon_change_ui.visible==true:
@@ -456,6 +510,12 @@ func _on_class_5_mouse_entered() -> void:
 func _on_class_5_mouse_exited() -> void:
 	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class5.modulate=Color(1,1,1,1)
 
+func joy_select_class_5():
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class1.modulate=Color(1,1,1,1)
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class2.modulate=Color(1,1,1,1)
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class3.modulate=Color(1,1,1,1)
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class4.modulate=Color(1,1,1,1)
+	$CanvasLayer/screen/weapons_change_class_1/MarginContainer/VBoxContainer/class5.modulate=Color(0,0.7,0.9)
 
 func _on_class_5_gui_input(event: InputEvent) -> void:
 	if weapon_change_ui.visible==true:
@@ -464,7 +524,6 @@ func _on_class_5_gui_input(event: InputEvent) -> void:
 					MOUSE_BUTTON_LEFT:
 						player_master.set_weapon_type("machine_gun_man")
 						$CanvasLayer/screen/alert_change_weapon.visible=true
-
 
 func rifle_reload1_audio_event():
 	if player_master.player_die==false:

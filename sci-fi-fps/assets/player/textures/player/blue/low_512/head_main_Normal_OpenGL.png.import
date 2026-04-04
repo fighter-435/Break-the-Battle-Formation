@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dtd7apnfgdtmr"
 path.s3tc="res://.godot/imported/head_main_Normal_OpenGL.png-10d63290e6e9a80c762c3c053169ac63.s3tc.ctex"
+path.etc2="res://.godot/imported/head_main_Normal_OpenGL.png-10d63290e6e9a80c762c3c053169ac63.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/blue/low_512/head_main_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/head_main_Normal_OpenGL.png-10d63290e6e9a80c762c3c053169ac63.s3tc.ctex"]
+dest_files=["res://.godot/imported/head_main_Normal_OpenGL.png-10d63290e6e9a80c762c3c053169ac63.s3tc.ctex", "res://.godot/imported/head_main_Normal_OpenGL.png-10d63290e6e9a80c762c3c053169ac63.etc2.ctex"]
 
 [params]
 

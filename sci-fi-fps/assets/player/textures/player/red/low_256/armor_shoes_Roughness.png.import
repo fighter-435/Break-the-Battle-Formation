@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dw73i72a0d28a"
 path.s3tc="res://.godot/imported/armor_shoes_Roughness.png-1b5b9234113684af31d6dcf61f54b573.s3tc.ctex"
+path.etc2="res://.godot/imported/armor_shoes_Roughness.png-1b5b9234113684af31d6dcf61f54b573.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/red/low_256/armor_shoes_Roughness.png"
-dest_files=["res://.godot/imported/armor_shoes_Roughness.png-1b5b9234113684af31d6dcf61f54b573.s3tc.ctex"]
+dest_files=["res://.godot/imported/armor_shoes_Roughness.png-1b5b9234113684af31d6dcf61f54b573.s3tc.ctex", "res://.godot/imported/armor_shoes_Roughness.png-1b5b9234113684af31d6dcf61f54b573.etc2.ctex"]
 
 [params]
 

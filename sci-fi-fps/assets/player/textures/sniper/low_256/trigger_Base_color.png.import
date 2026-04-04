@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dfbhm3d55uui3"
 path.s3tc="res://.godot/imported/trigger_Base_color.png-1174269283338792cacb83ac4ed90ec1.s3tc.ctex"
+path.etc2="res://.godot/imported/trigger_Base_color.png-1174269283338792cacb83ac4ed90ec1.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/sniper/low_256/trigger_Base_color.png"
-dest_files=["res://.godot/imported/trigger_Base_color.png-1174269283338792cacb83ac4ed90ec1.s3tc.ctex"]
+dest_files=["res://.godot/imported/trigger_Base_color.png-1174269283338792cacb83ac4ed90ec1.s3tc.ctex", "res://.godot/imported/trigger_Base_color.png-1174269283338792cacb83ac4ed90ec1.etc2.ctex"]
 
 [params]
 

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b2tyjxst2qe0e"
 path.s3tc="res://.godot/imported/leg_Base_color.png-4ad93b3568ca94731ae35c842dff380c.s3tc.ctex"
+path.etc2="res://.godot/imported/leg_Base_color.png-4ad93b3568ca94731ae35c842dff380c.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/scenes/office/big_table/leg_Base_color.png"
-dest_files=["res://.godot/imported/leg_Base_color.png-4ad93b3568ca94731ae35c842dff380c.s3tc.ctex"]
+dest_files=["res://.godot/imported/leg_Base_color.png-4ad93b3568ca94731ae35c842dff380c.s3tc.ctex", "res://.godot/imported/leg_Base_color.png-4ad93b3568ca94731ae35c842dff380c.etc2.ctex"]
 
 [params]
 

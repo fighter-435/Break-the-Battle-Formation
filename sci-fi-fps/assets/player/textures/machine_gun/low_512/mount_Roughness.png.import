@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dqvfwwilige45"
 path.s3tc="res://.godot/imported/mount_Roughness.png-e5b5317a9990dba1a0e8f6b3ec9c18ed.s3tc.ctex"
+path.etc2="res://.godot/imported/mount_Roughness.png-e5b5317a9990dba1a0e8f6b3ec9c18ed.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/machine_gun/low_512/mount_Roughness.png"
-dest_files=["res://.godot/imported/mount_Roughness.png-e5b5317a9990dba1a0e8f6b3ec9c18ed.s3tc.ctex"]
+dest_files=["res://.godot/imported/mount_Roughness.png-e5b5317a9990dba1a0e8f6b3ec9c18ed.s3tc.ctex", "res://.godot/imported/mount_Roughness.png-e5b5317a9990dba1a0e8f6b3ec9c18ed.etc2.ctex"]
 
 [params]
 

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://divdr4c3qbaf0"
 path.s3tc="res://.godot/imported/leg_Height.png-d3b7211e9946a9d71dcd7cb90f362675.s3tc.ctex"
+path.etc2="res://.godot/imported/leg_Height.png-d3b7211e9946a9d71dcd7cb90f362675.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/scenes/office/big_table/leg_Height.png"
-dest_files=["res://.godot/imported/leg_Height.png-d3b7211e9946a9d71dcd7cb90f362675.s3tc.ctex"]
+dest_files=["res://.godot/imported/leg_Height.png-d3b7211e9946a9d71dcd7cb90f362675.s3tc.ctex", "res://.godot/imported/leg_Height.png-d3b7211e9946a9d71dcd7cb90f362675.etc2.ctex"]
 
 [params]
 

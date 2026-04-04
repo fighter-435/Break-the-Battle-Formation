@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bhhiwagduy1em"
 path.s3tc="res://.godot/imported/slash_02.png-58aa93f63bb40fdf72423f714a513ee6.s3tc.ctex"
+path.etc2="res://.godot/imported/slash_02.png-58aa93f63bb40fdf72423f714a513ee6.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/Kenney's_assets/kenney_particle-pack/PNG (Transparent)/slash_02.png"
-dest_files=["res://.godot/imported/slash_02.png-58aa93f63bb40fdf72423f714a513ee6.s3tc.ctex"]
+dest_files=["res://.godot/imported/slash_02.png-58aa93f63bb40fdf72423f714a513ee6.s3tc.ctex", "res://.godot/imported/slash_02.png-58aa93f63bb40fdf72423f714a513ee6.etc2.ctex"]
 
 [params]
 

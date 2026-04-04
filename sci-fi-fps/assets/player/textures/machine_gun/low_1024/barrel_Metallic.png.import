@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://d2wuqv8wfpn6y"
 path.s3tc="res://.godot/imported/barrel_Metallic.png-40b4806c70fbeffe69d381e49f505469.s3tc.ctex"
+path.etc2="res://.godot/imported/barrel_Metallic.png-40b4806c70fbeffe69d381e49f505469.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/machine_gun/low_1024/barrel_Metallic.png"
-dest_files=["res://.godot/imported/barrel_Metallic.png-40b4806c70fbeffe69d381e49f505469.s3tc.ctex"]
+dest_files=["res://.godot/imported/barrel_Metallic.png-40b4806c70fbeffe69d381e49f505469.s3tc.ctex", "res://.godot/imported/barrel_Metallic.png-40b4806c70fbeffe69d381e49f505469.etc2.ctex"]
 
 [params]
 

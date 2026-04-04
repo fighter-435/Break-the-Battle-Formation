@@ -8,6 +8,7 @@ energy_multiplier = 0.5
 
 [sub_resource type="Sky" id="Sky_8aef2"]
 sky_material = SubResource("PanoramaSkyMaterial_kbf7n")
+process_mode = 3
 
 [resource]
 background_mode = 2

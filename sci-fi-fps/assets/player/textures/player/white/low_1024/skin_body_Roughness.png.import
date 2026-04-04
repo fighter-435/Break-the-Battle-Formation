@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cl8kcg0d8h730"
 path.s3tc="res://.godot/imported/skin_body_Roughness.png-1040d38b815dbea81bb8538a7fd883c4.s3tc.ctex"
+path.etc2="res://.godot/imported/skin_body_Roughness.png-1040d38b815dbea81bb8538a7fd883c4.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/white/low_1024/skin_body_Roughness.png"
-dest_files=["res://.godot/imported/skin_body_Roughness.png-1040d38b815dbea81bb8538a7fd883c4.s3tc.ctex"]
+dest_files=["res://.godot/imported/skin_body_Roughness.png-1040d38b815dbea81bb8538a7fd883c4.s3tc.ctex", "res://.godot/imported/skin_body_Roughness.png-1040d38b815dbea81bb8538a7fd883c4.etc2.ctex"]
 
 [params]
 

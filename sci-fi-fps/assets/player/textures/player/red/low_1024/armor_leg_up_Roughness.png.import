@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bw021lvo8c2rl"
 path.s3tc="res://.godot/imported/armor_leg_up_Roughness.png-d3f7a743d94caa281b4d530b60e5c258.s3tc.ctex"
+path.etc2="res://.godot/imported/armor_leg_up_Roughness.png-d3f7a743d94caa281b4d530b60e5c258.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/red/low_1024/armor_leg_up_Roughness.png"
-dest_files=["res://.godot/imported/armor_leg_up_Roughness.png-d3f7a743d94caa281b4d530b60e5c258.s3tc.ctex"]
+dest_files=["res://.godot/imported/armor_leg_up_Roughness.png-d3f7a743d94caa281b4d530b60e5c258.s3tc.ctex", "res://.godot/imported/armor_leg_up_Roughness.png-d3f7a743d94caa281b4d530b60e5c258.etc2.ctex"]
 
 [params]
 

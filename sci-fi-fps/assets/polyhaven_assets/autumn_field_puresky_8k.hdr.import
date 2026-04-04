@@ -4,21 +4,24 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://ddj61jaro2u28"
 path.bptc="res://.godot/imported/autumn_field_puresky_8k.hdr-3f47c18253f94fc0f8fa8ef6fff2d55d.bptc.ctex"
+path.astc="res://.godot/imported/autumn_field_puresky_8k.hdr-3f47c18253f94fc0f8fa8ef6fff2d55d.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/polyhaven_assets/autumn_field_puresky_8k.hdr"
-dest_files=["res://.godot/imported/autumn_field_puresky_8k.hdr-3f47c18253f94fc0f8fa8ef6fff2d55d.bptc.ctex"]
+dest_files=["res://.godot/imported/autumn_field_puresky_8k.hdr-3f47c18253f94fc0f8fa8ef6fff2d55d.bptc.ctex", "res://.godot/imported/autumn_field_puresky_8k.hdr-3f47c18253f94fc0f8fa8ef6fff2d55d.astc.ctex"]
 
 [params]
 
 compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
@@ -26,6 +29,10 @@ mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
 process/fix_alpha_border=true
 process/premult_alpha=false
 process/normal_map_invert_y=false

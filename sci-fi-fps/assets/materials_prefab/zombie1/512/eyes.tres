@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dci6dw4pdmioe"]
+
+[ext_resource type="Texture2D" uid="uid://che5ckoe4l6g2" path="res://assets/zombies/zombie1/512/Eye_brown_Base_color.png" id="1_mif33"]
+
+[resource]
+shading_mode = 0
+albedo_color = Color(4.415934, 4.415934, 4.415934, 1)
+albedo_texture = ExtResource("1_mif33")

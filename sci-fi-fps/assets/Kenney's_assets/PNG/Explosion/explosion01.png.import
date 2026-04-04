@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c5vgpo7kskcaq"
 path.s3tc="res://.godot/imported/explosion01.png-8ce15fc71d25f9f4ccc6bcb28d2e8f2e.s3tc.ctex"
+path.etc2="res://.godot/imported/explosion01.png-8ce15fc71d25f9f4ccc6bcb28d2e8f2e.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/Kenney's_assets/PNG/Explosion/explosion01.png"
-dest_files=["res://.godot/imported/explosion01.png-8ce15fc71d25f9f4ccc6bcb28d2e8f2e.s3tc.ctex"]
+dest_files=["res://.godot/imported/explosion01.png-8ce15fc71d25f9f4ccc6bcb28d2e8f2e.s3tc.ctex", "res://.godot/imported/explosion01.png-8ce15fc71d25f9f4ccc6bcb28d2e8f2e.etc2.ctex"]
 
 [params]
 

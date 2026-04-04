@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bm1i27ga0gpp2"]
+
+[ext_resource type="Texture2D" uid="uid://n2331rvv745x" path="res://assets/scenes/secret_laboratory/computer/512/keyboard_keys_Base_color.png" id="1_32prj"]
+[ext_resource type="Texture2D" uid="uid://b647dio2o18cn" path="res://assets/scenes/secret_laboratory/computer/512/keyboard_keys_Ambient_occlusion.png" id="2_erpbu"]
+[ext_resource type="Texture2D" uid="uid://dgjqvfiekp0fw" path="res://assets/scenes/secret_laboratory/computer/512/keyboard_keys_Metallic.png" id="3_u534m"]
+[ext_resource type="Texture2D" uid="uid://d1vnp7qr67mqp" path="res://assets/scenes/secret_laboratory/computer/512/keyboard_keys_Normal_OpenGL.png" id="4_7ouhb"]
+[ext_resource type="Texture2D" uid="uid://b0w86dwqnqgim" path="res://assets/scenes/secret_laboratory/computer/512/keyboard_keys_Roughness.png" id="5_5p1le"]
+
+[resource]
+albedo_texture = ExtResource("1_32prj")
+metallic = 1.0
+metallic_texture = ExtResource("3_u534m")
+roughness_texture = ExtResource("5_5p1le")
+normal_enabled = true
+normal_texture = ExtResource("4_7ouhb")
+clearcoat_enabled = true
+ao_enabled = true
+ao_texture = ExtResource("2_erpbu")

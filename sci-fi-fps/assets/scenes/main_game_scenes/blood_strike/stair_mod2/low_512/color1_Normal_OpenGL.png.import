@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dhdarrykj2c5i"
 path.s3tc="res://.godot/imported/color1_Normal_OpenGL.png-7767c4b3d3bf7f7d3715388d28e79e76.s3tc.ctex"
+path.etc2="res://.godot/imported/color1_Normal_OpenGL.png-7767c4b3d3bf7f7d3715388d28e79e76.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/scenes/main_game_scenes/blood_strike/stair_mod2/low_512/color1_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/color1_Normal_OpenGL.png-7767c4b3d3bf7f7d3715388d28e79e76.s3tc.ctex"]
+dest_files=["res://.godot/imported/color1_Normal_OpenGL.png-7767c4b3d3bf7f7d3715388d28e79e76.s3tc.ctex", "res://.godot/imported/color1_Normal_OpenGL.png-7767c4b3d3bf7f7d3715388d28e79e76.etc2.ctex"]
 
 [params]
 

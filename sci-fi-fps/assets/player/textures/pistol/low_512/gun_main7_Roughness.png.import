@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bt8bc8rysio26"
 path.s3tc="res://.godot/imported/gun_main7_Roughness.png-3056d6d5c38be29c5b7a9ccd7efbfd26.s3tc.ctex"
+path.etc2="res://.godot/imported/gun_main7_Roughness.png-3056d6d5c38be29c5b7a9ccd7efbfd26.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/pistol/low_512/gun_main7_Roughness.png"
-dest_files=["res://.godot/imported/gun_main7_Roughness.png-3056d6d5c38be29c5b7a9ccd7efbfd26.s3tc.ctex"]
+dest_files=["res://.godot/imported/gun_main7_Roughness.png-3056d6d5c38be29c5b7a9ccd7efbfd26.s3tc.ctex", "res://.godot/imported/gun_main7_Roughness.png-3056d6d5c38be29c5b7a9ccd7efbfd26.etc2.ctex"]
 
 [params]
 

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dxyg2fx5srgir"
 path.s3tc="res://.godot/imported/gun_body2-2_Base_color.png-5bbda0b757d2512b0294c28041d4f15e.s3tc.ctex"
+path.etc2="res://.godot/imported/gun_body2-2_Base_color.png-5bbda0b757d2512b0294c28041d4f15e.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/rifle/low_256/gun_body2-2_Base_color.png"
-dest_files=["res://.godot/imported/gun_body2-2_Base_color.png-5bbda0b757d2512b0294c28041d4f15e.s3tc.ctex"]
+dest_files=["res://.godot/imported/gun_body2-2_Base_color.png-5bbda0b757d2512b0294c28041d4f15e.s3tc.ctex", "res://.godot/imported/gun_body2-2_Base_color.png-5bbda0b757d2512b0294c28041d4f15e.etc2.ctex"]
 
 [params]
 

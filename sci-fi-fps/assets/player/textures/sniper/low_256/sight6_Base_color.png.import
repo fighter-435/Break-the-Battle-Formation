@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://buol6f4jeuoji"
 path.s3tc="res://.godot/imported/sight6_Base_color.png-ae157d9bd3e9531dfb5677b84f484f99.s3tc.ctex"
+path.etc2="res://.godot/imported/sight6_Base_color.png-ae157d9bd3e9531dfb5677b84f484f99.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/sniper/low_256/sight6_Base_color.png"
-dest_files=["res://.godot/imported/sight6_Base_color.png-ae157d9bd3e9531dfb5677b84f484f99.s3tc.ctex"]
+dest_files=["res://.godot/imported/sight6_Base_color.png-ae157d9bd3e9531dfb5677b84f484f99.s3tc.ctex", "res://.godot/imported/sight6_Base_color.png-ae157d9bd3e9531dfb5677b84f484f99.etc2.ctex"]
 
 [params]
 

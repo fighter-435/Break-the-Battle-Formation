@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://kcgtyki0lar3"
 path.s3tc="res://.godot/imported/body_Metallic.png-cf9c14dce52c48ebdaba887465c79c81.s3tc.ctex"
+path.etc2="res://.godot/imported/body_Metallic.png-cf9c14dce52c48ebdaba887465c79c81.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/grenade/flash/low_512/body_Metallic.png"
-dest_files=["res://.godot/imported/body_Metallic.png-cf9c14dce52c48ebdaba887465c79c81.s3tc.ctex"]
+dest_files=["res://.godot/imported/body_Metallic.png-cf9c14dce52c48ebdaba887465c79c81.s3tc.ctex", "res://.godot/imported/body_Metallic.png-cf9c14dce52c48ebdaba887465c79c81.etc2.ctex"]
 
 [params]
 

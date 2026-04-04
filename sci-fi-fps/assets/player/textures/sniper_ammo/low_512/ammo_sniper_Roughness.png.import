@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c1w4c5phcy345"
 path.s3tc="res://.godot/imported/ammo_sniper_Roughness.png-f4df8bc06bb4572f082a60a66330030a.s3tc.ctex"
+path.etc2="res://.godot/imported/ammo_sniper_Roughness.png-f4df8bc06bb4572f082a60a66330030a.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/sniper_ammo/low_512/ammo_sniper_Roughness.png"
-dest_files=["res://.godot/imported/ammo_sniper_Roughness.png-f4df8bc06bb4572f082a60a66330030a.s3tc.ctex"]
+dest_files=["res://.godot/imported/ammo_sniper_Roughness.png-f4df8bc06bb4572f082a60a66330030a.s3tc.ctex", "res://.godot/imported/ammo_sniper_Roughness.png-f4df8bc06bb4572f082a60a66330030a.etc2.ctex"]
 
 [params]
 

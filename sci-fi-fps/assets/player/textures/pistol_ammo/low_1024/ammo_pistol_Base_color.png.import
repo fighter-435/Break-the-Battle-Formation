@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://ds164c2hqady7"
 path.s3tc="res://.godot/imported/ammo_pistol_Base_color.png-2e269ce23c2360edde9ccf317b84db8d.s3tc.ctex"
+path.etc2="res://.godot/imported/ammo_pistol_Base_color.png-2e269ce23c2360edde9ccf317b84db8d.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/pistol_ammo/low_1024/ammo_pistol_Base_color.png"
-dest_files=["res://.godot/imported/ammo_pistol_Base_color.png-2e269ce23c2360edde9ccf317b84db8d.s3tc.ctex"]
+dest_files=["res://.godot/imported/ammo_pistol_Base_color.png-2e269ce23c2360edde9ccf317b84db8d.s3tc.ctex", "res://.godot/imported/ammo_pistol_Base_color.png-2e269ce23c2360edde9ccf317b84db8d.etc2.ctex"]
 
 [params]
 

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dq7a88bepke3w"
 path.s3tc="res://.godot/imported/armor_hip_Base_color.png-7dd8c2e88456837e499fd60a485de8ed.s3tc.ctex"
+path.etc2="res://.godot/imported/armor_hip_Base_color.png-7dd8c2e88456837e499fd60a485de8ed.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/red/low_256/armor_hip_Base_color.png"
-dest_files=["res://.godot/imported/armor_hip_Base_color.png-7dd8c2e88456837e499fd60a485de8ed.s3tc.ctex"]
+dest_files=["res://.godot/imported/armor_hip_Base_color.png-7dd8c2e88456837e499fd60a485de8ed.s3tc.ctex", "res://.godot/imported/armor_hip_Base_color.png-7dd8c2e88456837e499fd60a485de8ed.etc2.ctex"]
 
 [params]
 

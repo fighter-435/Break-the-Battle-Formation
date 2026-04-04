@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://knxpeen5td0a"
 path.s3tc="res://.godot/imported/body_Normal_OpenGL.png-ec56a1b83943e5d14a7a35e293546cad.s3tc.ctex"
+path.etc2="res://.godot/imported/body_Normal_OpenGL.png-ec56a1b83943e5d14a7a35e293546cad.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/grenade/fire/body_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/body_Normal_OpenGL.png-ec56a1b83943e5d14a7a35e293546cad.s3tc.ctex"]
+dest_files=["res://.godot/imported/body_Normal_OpenGL.png-ec56a1b83943e5d14a7a35e293546cad.s3tc.ctex", "res://.godot/imported/body_Normal_OpenGL.png-ec56a1b83943e5d14a7a35e293546cad.etc2.ctex"]
 
 [params]
 

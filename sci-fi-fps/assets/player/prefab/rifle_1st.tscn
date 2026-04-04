@@ -997,7 +997,7 @@ backlight_texture = ExtResource("74_hmu1g")
 transparency = 1
 cull_mode = 2
 shading_mode = 0
-albedo_color = Color(16.00457, 3.2569232, 0, 1)
+albedo_color = Color(16.005, 3.257, 0, 1)
 albedo_texture = ExtResource("98_ydcq2")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c1xqy"]

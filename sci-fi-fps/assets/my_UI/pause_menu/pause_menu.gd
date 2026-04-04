@@ -50,6 +50,65 @@ func _on_label_shutdown_mouse_entered() -> void:
 func _on_label_shutdown_mouse_exited() -> void:
 	label_shutdown_label.font_color=Color(1,1,1,1)
 
+func joy_resume():
+	label_resume_label.font_color=Color(0,0.6,0.8)
+	label_restart_label.font_color=Color(1,1,1,1)
+	label_change_class_label.font_color=Color(1,1,1,1)
+	label_quit_label.font_color=Color(1,1,1,1)
+	label_shutdown_label.font_color=Color(1,1,1,1)
+func joy_restart():
+	label_resume_label.font_color=Color(1,1,1,1)
+	label_restart_label.font_color=Color(0,0.6,0.8)
+	label_change_class_label.font_color=Color(1,1,1,1)
+	label_quit_label.font_color=Color(1,1,1,1)
+	label_shutdown_label.font_color=Color(1,1,1,1)
+func joy_change():
+	label_resume_label.font_color=Color(1,1,1,1)
+	label_restart_label.font_color=Color(1,1,1,1)
+	label_change_class_label.font_color=Color(0,0.6,0.8)
+	label_quit_label.font_color=Color(1,1,1,1)
+	label_shutdown_label.font_color=Color(1,1,1,1)
+func joy_quit():
+	label_resume_label.font_color=Color(1,1,1,1)
+	label_restart_label.font_color=Color(1,1,1,1)
+	label_change_class_label.font_color=Color(1,1,1,1)
+	label_quit_label.font_color=Color(0,0.6,0.8)
+	label_shutdown_label.font_color=Color(1,1,1,1)
+func joy_shutdown():
+	label_resume_label.font_color=Color(1,1,1,1)
+	label_restart_label.font_color=Color(1,1,1,1)
+	label_change_class_label.font_color=Color(1,1,1,1)
+	label_quit_label.font_color=Color(1,1,1,1)
+	label_shutdown_label.font_color=Color(0,0.6,0.8)
+
+var option_id=1
+func joy_option():
+	if Input.is_action_just_pressed("mouse_wheel_up"):
+		if option_id==1:
+			option_id=4
+		else:
+			option_id-=1
+	if Input.is_action_just_pressed("mouse_wheel_down"):
+		if option_id==4:
+			option_id=1
+		else:
+			option_id+=1
+	if option_id==1:
+		joy_resume()
+		if Input.is_action_just_pressed("jump"):
+			resume_joy_input()
+	if option_id==2:
+		joy_restart()
+		if Input.is_action_just_pressed("jump"):
+			restart_joy_input()
+	if option_id==3:
+		joy_quit()
+		if Input.is_action_just_pressed("jump"):
+			quit_joy_input()
+	if option_id==4:
+		joy_shutdown()
+		if Input.is_action_just_pressed("jump"):
+			shutdown_joy_input()
 #weapon_class
 func _on_class_1_mouse_entered() -> void:
 	$weapons_change_class2/MarginContainer/VBoxContainer/class1.modulate=Color(0,0.7,0.9)
@@ -102,6 +161,12 @@ func _on_label_resume_gui_input(event: InputEvent) -> void:
 						get_tree().paused=false
 						self.visible=false
 
+func resume_joy_input():
+	player_master_1st.ui_animation_tree["parameters/pause_state/transition_request"]="continue"
+	await get_tree().create_timer(0.5).timeout
+	get_tree().paused=false
+	self.visible=false
+
 func _on_label_restart_gui_input(event: InputEvent) -> void:
 	if $button_panel.visible==true:
 		if event is InputEventMouseButton and event.pressed:
@@ -110,14 +175,19 @@ func _on_label_restart_gui_input(event: InputEvent) -> void:
 						get_tree().paused=false
 						get_tree().reload_current_scene()
 
+func restart_joy_input():
+	get_tree().paused=false
+	get_tree().reload_current_scene()
+
 func _on_label_change_gui_input(event: InputEvent) -> void:
 	if $button_panel.visible==true:
 		if event is InputEventMouseButton and event.pressed:
 				match event.button_index:
 					MOUSE_BUTTON_LEFT:
-						if $weapons_change_class2.visible==false:
-							$weapons_change_class2.visible=true
-							$button_panel.visible=false
+						pass
+						#if $weapons_change_class2.visible==false:
+							#$weapons_change_class2.visible=true
+							#$button_panel.visible=false
 @onready var main_menu:String="res://assets/main_menu/main_menu.tscn"
 var BMM:bool=false
 func back_main_menu():
@@ -129,6 +199,8 @@ func back_main_menu():
 		get_tree().change_scene_to_packed(packed_scene)
 
 func _process(delta: float) -> void:
+	if Main_Menu_Global.xbox_input_mode:
+		joy_option()
 	if BMM:
 		back_main_menu()
 
@@ -140,6 +212,10 @@ func _on_label_quit_gui_input(event: InputEvent) -> void:
 						$button_panel.visible=false
 						BMM=true
 
+func quit_joy_input():
+	$button_panel.visible=false
+	BMM=true
+
 func _on_label_shutdown_gui_input(event: InputEvent) -> void:
 	if $button_panel.visible==true:
 		if event is InputEventMouseButton and event.pressed:
@@ -147,6 +223,8 @@ func _on_label_shutdown_gui_input(event: InputEvent) -> void:
 					MOUSE_BUTTON_LEFT:
 						get_tree().quit()
 
+func shutdown_joy_input():
+	get_tree().quit()
 #input_mouse-------weapon_class_change
 
 func _on_class_1_gui_input(event: InputEvent) -> void:

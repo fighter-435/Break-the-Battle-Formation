@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b5vvtyjlpmtyw"]
+
+[ext_resource type="Texture2D" uid="uid://j88w8yc84xim" path="res://assets/scenes/secret_laboratory/cabinet/512/hydrovalve_Base_color.png" id="1_1gij1"]
+[ext_resource type="Texture2D" uid="uid://djwef3kwcu0c6" path="res://assets/scenes/secret_laboratory/cabinet/512/hydrovalve_Metallic.png" id="2_lch1d"]
+[ext_resource type="Texture2D" uid="uid://bc6sgkeminas7" path="res://assets/scenes/secret_laboratory/cabinet/512/hydrovalve_Normal_OpenGL.png" id="3_fitf2"]
+[ext_resource type="Texture2D" uid="uid://dfpy1gwjcomw6" path="res://assets/scenes/secret_laboratory/cabinet/512/hydrovalve_Roughness.png" id="4_6hbcq"]
+
+[resource]
+albedo_texture = ExtResource("1_1gij1")
+metallic = 1.0
+metallic_texture = ExtResource("2_lch1d")
+roughness_texture = ExtResource("4_6hbcq")
+normal_enabled = true
+normal_texture = ExtResource("3_fitf2")
+clearcoat_enabled = true

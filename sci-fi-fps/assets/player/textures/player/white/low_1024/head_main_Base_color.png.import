@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://qb14k4w3e2v"
 path.s3tc="res://.godot/imported/head_main_Base_color.png-039c0f480662012baf5c4e237983ec5d.s3tc.ctex"
+path.etc2="res://.godot/imported/head_main_Base_color.png-039c0f480662012baf5c4e237983ec5d.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/white/low_1024/head_main_Base_color.png"
-dest_files=["res://.godot/imported/head_main_Base_color.png-039c0f480662012baf5c4e237983ec5d.s3tc.ctex"]
+dest_files=["res://.godot/imported/head_main_Base_color.png-039c0f480662012baf5c4e237983ec5d.s3tc.ctex", "res://.godot/imported/head_main_Base_color.png-039c0f480662012baf5c4e237983ec5d.etc2.ctex"]
 
 [params]
 

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://domh3wthf5i46"
 path.s3tc="res://.godot/imported/whitePuff22.png-a75438477161874b0c43a7940f2dade3.s3tc.ctex"
+path.etc2="res://.godot/imported/whitePuff22.png-a75438477161874b0c43a7940f2dade3.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/Kenney's_assets/PNG/White puff/whitePuff22.png"
-dest_files=["res://.godot/imported/whitePuff22.png-a75438477161874b0c43a7940f2dade3.s3tc.ctex"]
+dest_files=["res://.godot/imported/whitePuff22.png-a75438477161874b0c43a7940f2dade3.s3tc.ctex", "res://.godot/imported/whitePuff22.png-a75438477161874b0c43a7940f2dade3.etc2.ctex"]
 
 [params]
 

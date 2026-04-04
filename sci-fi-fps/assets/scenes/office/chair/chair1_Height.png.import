@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://vodybiqo6voy"
 path.s3tc="res://.godot/imported/chair1_Height.png-7162b0b928bc69b321df31945480fa13.s3tc.ctex"
+path.etc2="res://.godot/imported/chair1_Height.png-7162b0b928bc69b321df31945480fa13.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/scenes/office/chair/chair1_Height.png"
-dest_files=["res://.godot/imported/chair1_Height.png-7162b0b928bc69b321df31945480fa13.s3tc.ctex"]
+dest_files=["res://.godot/imported/chair1_Height.png-7162b0b928bc69b321df31945480fa13.s3tc.ctex", "res://.godot/imported/chair1_Height.png-7162b0b928bc69b321df31945480fa13.etc2.ctex"]
 
 [params]
 

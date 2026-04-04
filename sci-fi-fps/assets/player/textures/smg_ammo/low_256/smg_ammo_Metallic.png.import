@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bnsg25yl76yy6"
 path.s3tc="res://.godot/imported/smg_ammo_Metallic.png-fd4de7dea34ef8b786c5d0f9a44d8cad.s3tc.ctex"
+path.etc2="res://.godot/imported/smg_ammo_Metallic.png-fd4de7dea34ef8b786c5d0f9a44d8cad.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/smg_ammo/low_256/smg_ammo_Metallic.png"
-dest_files=["res://.godot/imported/smg_ammo_Metallic.png-fd4de7dea34ef8b786c5d0f9a44d8cad.s3tc.ctex"]
+dest_files=["res://.godot/imported/smg_ammo_Metallic.png-fd4de7dea34ef8b786c5d0f9a44d8cad.s3tc.ctex", "res://.godot/imported/smg_ammo_Metallic.png-fd4de7dea34ef8b786c5d0f9a44d8cad.etc2.ctex"]
 
 [params]
 

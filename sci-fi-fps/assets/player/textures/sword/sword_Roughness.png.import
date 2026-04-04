@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dbwm46thmi8uu"
 path.s3tc="res://.godot/imported/sword_Roughness.png-6d8e262282c1c649d6fc9dd7c180a248.s3tc.ctex"
+path.etc2="res://.godot/imported/sword_Roughness.png-6d8e262282c1c649d6fc9dd7c180a248.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/sword/sword_Roughness.png"
-dest_files=["res://.godot/imported/sword_Roughness.png-6d8e262282c1c649d6fc9dd7c180a248.s3tc.ctex"]
+dest_files=["res://.godot/imported/sword_Roughness.png-6d8e262282c1c649d6fc9dd7c180a248.s3tc.ctex", "res://.godot/imported/sword_Roughness.png-6d8e262282c1c649d6fc9dd7c180a248.etc2.ctex"]
 
 [params]
 

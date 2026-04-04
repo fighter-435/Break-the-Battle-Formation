@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bap5047lw567u"
 path.s3tc="res://.godot/imported/wall_color2_Roughness.png-3f2064c9609cfdcd4a581207a382927f.s3tc.ctex"
+path.etc2="res://.godot/imported/wall_color2_Roughness.png-3f2064c9609cfdcd4a581207a382927f.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/scenes/main_game_scenes/blood_strike/wall_scifi/low_512/wall_color2_Roughness.png"
-dest_files=["res://.godot/imported/wall_color2_Roughness.png-3f2064c9609cfdcd4a581207a382927f.s3tc.ctex"]
+dest_files=["res://.godot/imported/wall_color2_Roughness.png-3f2064c9609cfdcd4a581207a382927f.s3tc.ctex", "res://.godot/imported/wall_color2_Roughness.png-3f2064c9609cfdcd4a581207a382927f.etc2.ctex"]
 
 [params]
 

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dnm2mga2oag22"
 path.s3tc="res://.godot/imported/barrel_Base_color.png-422a98a45e5e6f359006f839cda056d7.s3tc.ctex"
+path.etc2="res://.godot/imported/barrel_Base_color.png-422a98a45e5e6f359006f839cda056d7.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/rifle/low_512/barrel_Base_color.png"
-dest_files=["res://.godot/imported/barrel_Base_color.png-422a98a45e5e6f359006f839cda056d7.s3tc.ctex"]
+dest_files=["res://.godot/imported/barrel_Base_color.png-422a98a45e5e6f359006f839cda056d7.s3tc.ctex", "res://.godot/imported/barrel_Base_color.png-422a98a45e5e6f359006f839cda056d7.etc2.ctex"]
 
 [params]
 

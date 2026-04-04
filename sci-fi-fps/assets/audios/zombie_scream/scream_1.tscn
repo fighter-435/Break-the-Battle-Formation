@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://gjj07lgl1alh"]
+
+[ext_resource type="AudioStream" uid="uid://choiw7a6hkqyu" path="res://assets/audios/zombie_scream/ゴブリンの鳴き声1.mp3" id="1_he1kw"]
+[ext_resource type="Script" uid="uid://bi2jgqff6cpmj" path="res://assets/audios/zombie_scream/scream_1.gd" id="2_fvy04"]
+
+[node name="scream1" type="AudioStreamPlayer3D" unique_id=956622087]
+stream = ExtResource("1_he1kw")
+max_db = -5.0
+autoplay = true
+script = ExtResource("2_fvy04")
+
+[connection signal="finished" from="." to="." method="_on_finished"]

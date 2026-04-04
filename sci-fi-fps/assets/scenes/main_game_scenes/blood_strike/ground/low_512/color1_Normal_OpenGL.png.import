@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dyh8bhoj3eb1v"
 path.s3tc="res://.godot/imported/color1_Normal_OpenGL.png-76c76fc075359187ea16bbd189ee6276.s3tc.ctex"
+path.etc2="res://.godot/imported/color1_Normal_OpenGL.png-76c76fc075359187ea16bbd189ee6276.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/scenes/main_game_scenes/blood_strike/ground/low_512/color1_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/color1_Normal_OpenGL.png-76c76fc075359187ea16bbd189ee6276.s3tc.ctex"]
+dest_files=["res://.godot/imported/color1_Normal_OpenGL.png-76c76fc075359187ea16bbd189ee6276.s3tc.ctex", "res://.godot/imported/color1_Normal_OpenGL.png-76c76fc075359187ea16bbd189ee6276.etc2.ctex"]
 
 [params]
 

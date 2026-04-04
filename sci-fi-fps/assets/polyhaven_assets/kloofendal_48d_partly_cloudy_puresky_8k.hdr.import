@@ -4,21 +4,24 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://csrpq64jro7vw"
 path.bptc="res://.godot/imported/kloofendal_48d_partly_cloudy_puresky_8k.hdr-4e9596a12b73d44dea673b2f26a42a50.bptc.ctex"
+path.astc="res://.godot/imported/kloofendal_48d_partly_cloudy_puresky_8k.hdr-4e9596a12b73d44dea673b2f26a42a50.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/polyhaven_assets/kloofendal_48d_partly_cloudy_puresky_8k.hdr"
-dest_files=["res://.godot/imported/kloofendal_48d_partly_cloudy_puresky_8k.hdr-4e9596a12b73d44dea673b2f26a42a50.bptc.ctex"]
+dest_files=["res://.godot/imported/kloofendal_48d_partly_cloudy_puresky_8k.hdr-4e9596a12b73d44dea673b2f26a42a50.bptc.ctex", "res://.godot/imported/kloofendal_48d_partly_cloudy_puresky_8k.hdr-4e9596a12b73d44dea673b2f26a42a50.astc.ctex"]
 
 [params]
 
 compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
@@ -26,6 +29,10 @@ mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
 process/fix_alpha_border=true
 process/premult_alpha=false
 process/normal_map_invert_y=false

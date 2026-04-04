@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dol0jg0563vbg"
 path.s3tc="res://.godot/imported/magazine_Metallic.png-65f0799003e1e874a886abb61d779c65.s3tc.ctex"
+path.etc2="res://.godot/imported/magazine_Metallic.png-65f0799003e1e874a886abb61d779c65.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/smg/low_256/magazine_Metallic.png"
-dest_files=["res://.godot/imported/magazine_Metallic.png-65f0799003e1e874a886abb61d779c65.s3tc.ctex"]
+dest_files=["res://.godot/imported/magazine_Metallic.png-65f0799003e1e874a886abb61d779c65.s3tc.ctex", "res://.godot/imported/magazine_Metallic.png-65f0799003e1e874a886abb61d779c65.etc2.ctex"]
 
 [params]
 

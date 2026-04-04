@@ -1,4 +1,4 @@
-[gd_scene load_steps=3 format=4 uid="uid://conitpckvnahf"]
+[gd_scene format=4 uid="uid://conitpckvnahf"]
 
 [ext_resource type="Script" uid="uid://ihbxrndosdww" path="res://assets/audios/machine_gun_blood_audio.gd" id="1_8amtg"]
 
@@ -8,12 +8,11 @@ format = 3
 mix_rate = 48000
 stereo = true
 
-[node name="machine_gun_blood_audio" type="Node3D"]
+[node name="machine_gun_blood_audio" type="Node3D" unique_id=933585878]
 script = ExtResource("1_8amtg")
 
-[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=2073559415]
 stream = SubResource("AudioStreamWAV_gsvon")
-volume_db = 10.0
 autoplay = true
 
 [connection signal="finished" from="AudioStreamPlayer3D" to="." method="_on_audio_stream_player_3d_finished"]

@@ -713,3 +713,8 @@ autoplay = true
 
 [node name="all_first_load_object" parent="." unique_id=865608490 instance=ExtResource("15_kt35w")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1000, 0)
+
+[node name="ReflectionProbe" type="ReflectionProbe" parent="." unique_id=13220261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5067596, 12.395874, -0.23275757)
+size = Vector3(92.02176, 59.18335, 54.42035)
+enable_shadows = true

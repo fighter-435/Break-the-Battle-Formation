@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dkbcxumvw2ewh"
 path.s3tc="res://.godot/imported/chair3_Roughness.png-44abf80357d2d5932f6a5d5fa3bf804a.s3tc.ctex"
+path.etc2="res://.godot/imported/chair3_Roughness.png-44abf80357d2d5932f6a5d5fa3bf804a.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/scenes/office/chair/chair3_Roughness.png"
-dest_files=["res://.godot/imported/chair3_Roughness.png-44abf80357d2d5932f6a5d5fa3bf804a.s3tc.ctex"]
+dest_files=["res://.godot/imported/chair3_Roughness.png-44abf80357d2d5932f6a5d5fa3bf804a.s3tc.ctex", "res://.godot/imported/chair3_Roughness.png-44abf80357d2d5932f6a5d5fa3bf804a.etc2.ctex"]
 
 [params]
 

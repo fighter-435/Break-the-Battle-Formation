@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ck1jdh7mewqy0"]
+
+[ext_resource type="Texture2D" uid="uid://d2s3qvm2esiwa" path="res://assets/scenes/secret_laboratory/map_main/512/wall_0_Base_color.png" id="1_8aeqj"]
+[ext_resource type="Texture2D" uid="uid://dmhm12l6t1c0w" path="res://assets/scenes/secret_laboratory/map_main/512/wall_0_Ambient_occlusion.png" id="2_532ry"]
+[ext_resource type="Texture2D" uid="uid://detxgjjstdpna" path="res://assets/scenes/secret_laboratory/map_main/512/wall_0_Metallic.png" id="3_a2og6"]
+[ext_resource type="Texture2D" uid="uid://d154jk5dqlra0" path="res://assets/scenes/secret_laboratory/map_main/512/wall_0_Normal_OpenGL.png" id="4_01dgl"]
+[ext_resource type="Texture2D" uid="uid://cllouad2hhy8h" path="res://assets/scenes/secret_laboratory/map_main/512/wall_0_Roughness.png" id="5_rnwyf"]
+
+[resource]
+albedo_texture = ExtResource("1_8aeqj")
+metallic = 1.0
+metallic_texture = ExtResource("3_a2og6")
+roughness_texture = ExtResource("5_rnwyf")
+normal_enabled = true
+normal_texture = ExtResource("4_01dgl")
+clearcoat_enabled = true
+ao_enabled = true
+ao_texture = ExtResource("2_532ry")

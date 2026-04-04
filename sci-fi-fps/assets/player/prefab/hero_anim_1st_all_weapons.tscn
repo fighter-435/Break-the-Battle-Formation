@@ -420,6 +420,8 @@
 [ext_resource type="Texture2D" uid="uid://dlcpejp6mv8fm" path="res://assets/my_UI/game_result/victory.png" id="429_0kw70"]
 [ext_resource type="Texture2D" uid="uid://ctn7jd5gcuaom" path="res://assets/my_UI/game_result/draw.png" id="430_issbb"]
 [ext_resource type="Texture2D" uid="uid://cyepdeevn4fea" path="res://assets/my_UI/game_result/defeat.png" id="431_88f8a"]
+[ext_resource type="LabelSettings" uid="uid://c1154ufwxyhlf" path="res://assets/my_UI/zombies_waves_timer.tres" id="449_c2cc8"]
+[ext_resource type="LabelSettings" uid="uid://bvxkk827qcyt2" path="res://assets/my_UI/zombies_waves.tres" id="449_o3fd8"]
 [ext_resource type="Texture2D" uid="uid://3wn06641grio" path="res://assets/my_UI/white_screen.png" id="457_ajb5i"]
 [ext_resource type="Texture2D" uid="uid://ct82phbjiej3y" path="res://assets/my_UI/new_small_ui_pack/health/cube.png" id="495_e00bh"]
 [ext_resource type="Texture2D" uid="uid://c13r22p5t7f8r" path="res://assets/my_UI/new_small_ui_pack/ammos/ammo4.png" id="496_ekda8"]
@@ -5766,7 +5768,7 @@ animation = &"1st_pistol_reload"
 [sub_resource type="AnimationNodeTimeScale" id="AnimationNodeTimeScale_kudcu"]
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_8d28x"]
-graph_offset = Vector2(-874, 25)
+graph_offset = Vector2(-523.3333, 91)
 nodes/Animation/node = SubResource("AnimationNodeAnimation_b07ty")
 nodes/Animation/position = Vector2(-140, 140)
 nodes/TimeScale/node = SubResource("AnimationNodeTimeScale_kudcu")
@@ -5896,7 +5898,7 @@ animation = &"rifle_1st_reload"
 [sub_resource type="AnimationNodeTimeScale" id="AnimationNodeTimeScale_p2u38"]
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_7pq42"]
-graph_offset = Vector2(-615, -100)
+graph_offset = Vector2(-354.33334, 158)
 nodes/Animation/node = SubResource("AnimationNodeAnimation_hjdlc")
 nodes/Animation/position = Vector2(-100, 200)
 nodes/TimeScale/node = SubResource("AnimationNodeTimeScale_p2u38")
@@ -6209,7 +6211,7 @@ animation = &"reload_smg"
 [sub_resource type="AnimationNodeTimeScale" id="AnimationNodeTimeScale_bhuet"]
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_usn8m"]
-graph_offset = Vector2(-606, -62)
+graph_offset = Vector2(-413.33334, 78.666664)
 nodes/Animation/node = SubResource("AnimationNodeAnimation_rf4fq")
 nodes/Animation/position = Vector2(-80, 220)
 nodes/TimeScale/node = SubResource("AnimationNodeTimeScale_bhuet")
@@ -6339,7 +6341,7 @@ animation = &"sniper_1st_reload2"
 [sub_resource type="AnimationNodeTimeScale" id="AnimationNodeTimeScale_185s8"]
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_p7e3i"]
-graph_offset = Vector2(-607, -32)
+graph_offset = Vector2(-503, 58)
 nodes/Animation/node = SubResource("AnimationNodeAnimation_cj2hh")
 nodes/Animation/position = Vector2(-100, 140)
 nodes/TimeScale/node = SubResource("AnimationNodeTimeScale_185s8")
@@ -7038,7 +7040,7 @@ states/sniper_unequip/position = Vector2(1061, 736)
 states/sword_attack/node = SubResource("AnimationNodeBlendTree_c2cc8")
 states/sword_attack/position = Vector2(1371, 2654)
 transitions = ["rifle_equip", "rifle_idle", SubResource("AnimationNodeStateMachineTransition_xv005"), "rifle_idle", "rifle_unequip", SubResource("AnimationNodeStateMachineTransition_sjs6v"), "rifle_idle", "rifle_aiming", SubResource("AnimationNodeStateMachineTransition_qhegt"), "rifle_aiming", "rifle_idle", SubResource("AnimationNodeStateMachineTransition_c17kh"), "rifle_aiming", "rifle_aiming_shoot", SubResource("AnimationNodeStateMachineTransition_hv7hj"), "rifle_aiming_shoot", "rifle_aiming", SubResource("AnimationNodeStateMachineTransition_cuall"), "rifle_idle", "rifle_idle_shoot", SubResource("AnimationNodeStateMachineTransition_7pq42"), "rifle_idle_shoot", "rifle_idle", SubResource("AnimationNodeStateMachineTransition_e4t0l"), "rifle_idle", "rifle_idle_to_run", SubResource("AnimationNodeStateMachineTransition_x0xxv"), "rifle_idle", "rifle_reloading_1", SubResource("AnimationNodeStateMachineTransition_wxmvg"), "rifle_reloading_1", "rifle_idle", SubResource("AnimationNodeStateMachineTransition_8d28x"), "sniper_equip", "sniper_idle", SubResource("AnimationNodeStateMachineTransition_gfpmn"), "sniper_idle", "sniper_unequip", SubResource("AnimationNodeStateMachineTransition_rmxlm"), "sniper_idle", "sniper_idle_to_run", SubResource("AnimationNodeStateMachineTransition_sgukt"), "sniper_idle", "sniper_idle_shoot", SubResource("AnimationNodeStateMachineTransition_p73bh"), "sniper_idle_shoot", "sniper_idle", SubResource("AnimationNodeStateMachineTransition_4pbad"), "sniper_idle", "sniper_reloading_1", SubResource("AnimationNodeStateMachineTransition_kr8p1"), "sniper_reloading_1", "sniper_idle", SubResource("AnimationNodeStateMachineTransition_usn8m"), "sniper_idle", "sniper_aiming", SubResource("AnimationNodeStateMachineTransition_0wq4o"), "sniper_aiming", "sniper_idle", SubResource("AnimationNodeStateMachineTransition_ur5wf"), "sniper_idle", "sniper_reloading_2", SubResource("AnimationNodeStateMachineTransition_s1i3j"), "sniper_reloading_2", "sniper_idle", SubResource("AnimationNodeStateMachineTransition_sm65t"), "sniper_aiming", "sniper_aiming_shoot", SubResource("AnimationNodeStateMachineTransition_p7e3i"), "sniper_aiming_shoot", "sniper_aiming", SubResource("AnimationNodeStateMachineTransition_hjdlc"), "pistol_equip", "pistol_idle", SubResource("AnimationNodeStateMachineTransition_p2u38"), "pistol_idle", "pistol_unequip", SubResource("AnimationNodeStateMachineTransition_4xnac"), "pistol_idle", "pistol_aiming", SubResource("AnimationNodeStateMachineTransition_vmr01"), "pistol_aiming", "pistol_idle", SubResource("AnimationNodeStateMachineTransition_703jl"), "pistol_aiming", "pistol_aiming_shoot", SubResource("AnimationNodeStateMachineTransition_in1vt"), "pistol_aiming_shoot", "pistol_aiming", SubResource("AnimationNodeStateMachineTransition_mgrdj"), "pistol_reloading_1", "pistol_idle", SubResource("AnimationNodeStateMachineTransition_b07ty"), "pistol_idle", "pistol_reloading_1", SubResource("AnimationNodeStateMachineTransition_kudcu"), "pistol_idle_shoot", "pistol_idle", SubResource("AnimationNodeStateMachineTransition_cbf0c"), "pistol_idle", "pistol_idle_shoot", SubResource("AnimationNodeStateMachineTransition_euod5"), "pistol_idle", "pistol_idle_to_run", SubResource("AnimationNodeStateMachineTransition_283q2"), "smg_equip", "smg_idle", SubResource("AnimationNodeStateMachineTransition_7ovsi"), "smg_idle", "smg_unequip", SubResource("AnimationNodeStateMachineTransition_rjhbb"), "smg_idle", "smg_aiming", SubResource("AnimationNodeStateMachineTransition_8axmh"), "smg_aiming", "smg_idle", SubResource("AnimationNodeStateMachineTransition_4t6wb"), "smg_idle", "smg_idle_shoot", SubResource("AnimationNodeStateMachineTransition_w7mr8"), "smg_idle_shoot", "smg_idle", SubResource("AnimationNodeStateMachineTransition_rf4fq"), "smg_idle", "smg_idle_to_run", SubResource("AnimationNodeStateMachineTransition_bhuet"), "smg_idle", "smg_reloading_1", SubResource("AnimationNodeStateMachineTransition_x8vlm"), "smg_reloading_1", "smg_idle", SubResource("AnimationNodeStateMachineTransition_ic18m"), "smg_aiming", "smg_aiming_shoot", SubResource("AnimationNodeStateMachineTransition_e5cy1"), "smg_aiming_shoot", "smg_aiming", SubResource("AnimationNodeStateMachineTransition_cj2hh"), "rifle_unequip", "smg_equip", SubResource("AnimationNodeStateMachineTransition_pnj6v"), "rifle_unequip", "pistol_equip", SubResource("AnimationNodeStateMachineTransition_x8vmq"), "rifle_unequip", "sniper_equip", SubResource("AnimationNodeStateMachineTransition_bgk4t"), "smg_unequip", "rifle_equip", SubResource("AnimationNodeStateMachineTransition_cs1c6"), "smg_unequip", "sniper_equip", SubResource("AnimationNodeStateMachineTransition_qpnks"), "smg_unequip", "pistol_equip", SubResource("AnimationNodeStateMachineTransition_c2tts"), "pistol_unequip", "sniper_equip", SubResource("AnimationNodeStateMachineTransition_2l823"), "pistol_unequip", "smg_equip", SubResource("AnimationNodeStateMachineTransition_iasil"), "pistol_unequip", "rifle_equip", SubResource("AnimationNodeStateMachineTransition_nmcjv"), "sniper_unequip", "pistol_equip", SubResource("AnimationNodeStateMachineTransition_vn58m"), "sniper_unequip", "rifle_equip", SubResource("AnimationNodeStateMachineTransition_s11ne"), "sniper_unequip", "smg_equip", SubResource("AnimationNodeStateMachineTransition_5mx4p"), "Start", "rifle_equip", SubResource("AnimationNodeStateMachineTransition_eol6v"), "rifle_idle_to_run", "rifle_run_to_idle", SubResource("AnimationNodeStateMachineTransition_ejn8g"), "rifle_run_to_idle", "rifle_idle", SubResource("AnimationNodeStateMachineTransition_v3h72"), "smg_idle_to_run", "smg_run_to_idle", SubResource("AnimationNodeStateMachineTransition_cbb5t"), "smg_run_to_idle", "smg_idle", SubResource("AnimationNodeStateMachineTransition_fseb4"), "sniper_idle_to_run", "sniper_run_to_idle", SubResource("AnimationNodeStateMachineTransition_gwnox"), "sniper_run_to_idle", "sniper_idle", SubResource("AnimationNodeStateMachineTransition_du5n3"), "pistol_idle_to_run", "pistol_run_to_idle", SubResource("AnimationNodeStateMachineTransition_y3bn6"), "pistol_run_to_idle", "pistol_idle", SubResource("AnimationNodeStateMachineTransition_1way8"), "shotgun_equip", "shotgun_idle", SubResource("AnimationNodeStateMachineTransition_aa4c8"), "shotgun_idle", "shotgun_unequip", SubResource("AnimationNodeStateMachineTransition_2secn"), "shotgun_idle", "shotgun_aiming", SubResource("AnimationNodeStateMachineTransition_wc373"), "shotgun_aiming", "shotgun_idle", SubResource("AnimationNodeStateMachineTransition_wikuf"), "shotgun_idle", "shotgun_reloading_1", SubResource("AnimationNodeStateMachineTransition_fwvvb"), "shotgun_reloading_1", "shotgun_idle", SubResource("AnimationNodeStateMachineTransition_ut356"), "shotgun_aiming", "shotgun_aiming_shoot", SubResource("AnimationNodeStateMachineTransition_x33rq"), "shotgun_aiming_shoot", "shotgun_aiming", SubResource("AnimationNodeStateMachineTransition_hu6cx"), "shotgun_idle", "shotgun_idle_to_run", SubResource("AnimationNodeStateMachineTransition_jor7a"), "shotgun_idle_to_run", "shotgun_run_to_idle", SubResource("AnimationNodeStateMachineTransition_28a5f"), "shotgun_run_to_idle", "shotgun_idle", SubResource("AnimationNodeStateMachineTransition_vevdv"), "shotgun_idle", "shotgun_idle_shoot", SubResource("AnimationNodeStateMachineTransition_ug261"), "shotgun_idle_shoot", "shotgun_idle", SubResource("AnimationNodeStateMachineTransition_dynpg"), "machine_gun_equip", "machine_gun_idle", SubResource("AnimationNodeStateMachineTransition_d7xib"), "machine_gun_idle", "machine_gun_unequip", SubResource("AnimationNodeStateMachineTransition_fie3q"), "machine_gun_idle", "machine_gun_aiming", SubResource("AnimationNodeStateMachineTransition_lousn"), "machine_gun_aiming", "machine_gun_idle", SubResource("AnimationNodeStateMachineTransition_fl6co"), "machine_gun_idle", "machine_gun_reloading_1", SubResource("AnimationNodeStateMachineTransition_6e3yx"), "machine_gun_reloading_1", "machine_gun_idle", SubResource("AnimationNodeStateMachineTransition_wovmc"), "machine_gun_aiming", "machine_gun_aiming_shoot", SubResource("AnimationNodeStateMachineTransition_x752f"), "machine_gun_aiming_shoot", "machine_gun_aiming", SubResource("AnimationNodeStateMachineTransition_eanl6"), "machine_gun_idle", "machine_gun_idle_to_run", SubResource("AnimationNodeStateMachineTransition_81bfn"), "machine_gun_idle_to_run", "machine_gun_run_to_idle", SubResource("AnimationNodeStateMachineTransition_fyq2l"), "machine_gun_run_to_idle", "machine_gun_idle", SubResource("AnimationNodeStateMachineTransition_kfddh"), "machine_gun_idle", "machine_gun_idle_shoot", SubResource("AnimationNodeStateMachineTransition_60ee7"), "machine_gun_idle_shoot", "machine_gun_idle", SubResource("AnimationNodeStateMachineTransition_wj4lc"), "shotgun_unequip", "rifle_equip", SubResource("AnimationNodeStateMachineTransition_j5ntw"), "machine_gun_unequip", "rifle_equip", SubResource("AnimationNodeStateMachineTransition_dsu21"), "shotgun_unequip", "pistol_equip", SubResource("AnimationNodeStateMachineTransition_nlubq"), "machine_gun_unequip", "pistol_equip", SubResource("AnimationNodeStateMachineTransition_5xduf"), "shotgun_unequip", "smg_equip", SubResource("AnimationNodeStateMachineTransition_gl10g"), "machine_gun_unequip", "smg_equip", SubResource("AnimationNodeStateMachineTransition_quore"), "shotgun_unequip", "sniper_equip", SubResource("AnimationNodeStateMachineTransition_am17x"), "machine_gun_unequip", "sniper_equip", SubResource("AnimationNodeStateMachineTransition_3rsye"), "machine_gun_unequip", "shotgun_equip", SubResource("AnimationNodeStateMachineTransition_h1fin"), "sniper_unequip", "shotgun_equip", SubResource("AnimationNodeStateMachineTransition_hwdra"), "smg_unequip", "shotgun_equip", SubResource("AnimationNodeStateMachineTransition_fhngt"), "pistol_unequip", "shotgun_equip", SubResource("AnimationNodeStateMachineTransition_dwypn"), "rifle_unequip", "shotgun_equip", SubResource("AnimationNodeStateMachineTransition_dn4eu"), "shotgun_unequip", "machine_gun_equip", SubResource("AnimationNodeStateMachineTransition_35trw"), "sniper_unequip", "machine_gun_equip", SubResource("AnimationNodeStateMachineTransition_6alfh"), "smg_unequip", "machine_gun_equip", SubResource("AnimationNodeStateMachineTransition_w3ij6"), "pistol_unequip", "machine_gun_equip", SubResource("AnimationNodeStateMachineTransition_x62kk"), "rifle_unequip", "machine_gun_equip", SubResource("AnimationNodeStateMachineTransition_mat5q"), "Start", "pistol_equip", SubResource("AnimationNodeStateMachineTransition_p7vpn"), "Start", "smg_equip", SubResource("AnimationNodeStateMachineTransition_30uc7"), "Start", "sniper_equip", SubResource("AnimationNodeStateMachineTransition_lwb4v"), "Start", "shotgun_equip", SubResource("AnimationNodeStateMachineTransition_sc3p6"), "Start", "machine_gun_equip", SubResource("AnimationNodeStateMachineTransition_y18be"), "rifle_run_to_idle", "rifle_aiming", SubResource("AnimationNodeStateMachineTransition_vpi6d"), "pistol_run_to_idle", "pistol_aiming", SubResource("AnimationNodeStateMachineTransition_mx420"), "smg_run_to_idle", "smg_aiming", SubResource("AnimationNodeStateMachineTransition_80bsv"), "sniper_run_to_idle", "sniper_aiming", SubResource("AnimationNodeStateMachineTransition_t8li2"), "shotgun_run_to_idle", "shotgun_aiming", SubResource("AnimationNodeStateMachineTransition_y2oko"), "Start", "rifle_first_ready", SubResource("AnimationNodeStateMachineTransition_v6bxe"), "Start", "pistol_first_ready", SubResource("AnimationNodeStateMachineTransition_oppng"), "Start", "smg_first_ready", SubResource("AnimationNodeStateMachineTransition_m16qa"), "Start", "sniper_first_ready", SubResource("AnimationNodeStateMachineTransition_c2cc8"), "Start", "shotgun_first_ready", SubResource("AnimationNodeStateMachineTransition_cdjca"), "Start", "machine_gun_first_ready", SubResource("AnimationNodeStateMachineTransition_ax2ey"), "rifle_first_ready", "rifle_idle", SubResource("AnimationNodeStateMachineTransition_ajb5i"), "pistol_first_ready", "pistol_idle", SubResource("AnimationNodeStateMachineTransition_odndb"), "smg_first_ready", "smg_idle", SubResource("AnimationNodeStateMachineTransition_o3fd8"), "sniper_first_ready", "sniper_idle", SubResource("AnimationNodeStateMachineTransition_cl6l4"), "shotgun_first_ready", "shotgun_idle", SubResource("AnimationNodeStateMachineTransition_xh31j"), "machine_gun_first_ready", "machine_gun_idle", SubResource("AnimationNodeStateMachineTransition_av4eg"), "rifle_idle", "sword_attack", SubResource("AnimationNodeStateMachineTransition_ijuv0"), "pistol_idle", "sword_attack", SubResource("AnimationNodeStateMachineTransition_1stul"), "sniper_idle", "sword_attack", SubResource("AnimationNodeStateMachineTransition_bvyo1"), "shotgun_idle", "sword_attack", SubResource("AnimationNodeStateMachineTransition_pst85"), "machine_gun_idle", "sword_attack", SubResource("AnimationNodeStateMachineTransition_qo7cb"), "sword_attack", "rifle_equip", SubResource("AnimationNodeStateMachineTransition_34ywv"), "sword_attack", "pistol_equip", SubResource("AnimationNodeStateMachineTransition_o324x"), "sword_attack", "smg_equip", SubResource("AnimationNodeStateMachineTransition_5xlal"), "sword_attack", "sniper_equip", SubResource("AnimationNodeStateMachineTransition_c4fmt"), "sword_attack", "shotgun_equip", SubResource("AnimationNodeStateMachineTransition_cr4wn"), "sword_attack", "machine_gun_equip", SubResource("AnimationNodeStateMachineTransition_purjs"), "smg_idle", "sword_attack", SubResource("AnimationNodeStateMachineTransition_oms20"), "grenade_throw", "smg_equip", SubResource("AnimationNodeStateMachineTransition_fqnri"), "grenade_throw", "sniper_equip", SubResource("AnimationNodeStateMachineTransition_jj0ig"), "grenade_throw", "pistol_equip", SubResource("AnimationNodeStateMachineTransition_7slex"), "grenade_throw", "rifle_equip", SubResource("AnimationNodeStateMachineTransition_h0xm5"), "grenade_throw", "shotgun_equip", SubResource("AnimationNodeStateMachineTransition_a2xx3"), "grenade_throw", "machine_gun_equip", SubResource("AnimationNodeStateMachineTransition_hwc8d"), "smg_unequip", "grenade_throw", SubResource("AnimationNodeStateMachineTransition_c8vdo"), "pistol_unequip", "grenade_throw", SubResource("AnimationNodeStateMachineTransition_r0sj6"), "rifle_unequip", "grenade_throw", SubResource("AnimationNodeStateMachineTransition_r67u2"), "sniper_unequip", "grenade_throw", SubResource("AnimationNodeStateMachineTransition_pd67i"), "shotgun_unequip", "grenade_throw", SubResource("AnimationNodeStateMachineTransition_wadit"), "machine_gun_unequip", "grenade_throw", SubResource("AnimationNodeStateMachineTransition_rxek0")]
-graph_offset = Vector2(411, 2343)
+graph_offset = Vector2(1188, 1317)
 
 [sub_resource type="AnimationNodeTransition" id="AnimationNodeTransition_cuall"]
 input_0/name = "rifle"
@@ -7329,7 +7331,7 @@ animation = &"sniper_1st_jump"
 animation = &"sniper_1st_run"
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_xv005"]
-graph_offset = Vector2(-1678, -318)
+graph_offset = Vector2(-1176.5175, -179.33333)
 nodes/output/position = Vector2(520, 240)
 nodes/StateMachine/node = SubResource("AnimationNodeStateMachine_sjs6v")
 nodes/StateMachine/position = Vector2(-1100, -260)
@@ -9739,6 +9741,18 @@ tracks/12/keys = {
 "update": 0,
 "values": [Color(1, 1, 1, 1)]
 }
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("screen/ZOM_UI/game_result/game_over:modulate")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
 
 [sub_resource type="Animation" id="Animation_5o3u2"]
 resource_name = "aiming_shoot_hit"
@@ -10102,6 +10116,18 @@ tracks/3/path = NodePath("screen/FAA_UI/game_result/game_over:modulate")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("screen/ZOM_UI/game_result/game_over:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
 "times": PackedFloat32Array(0, 1),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
@@ -13335,7 +13361,7 @@ animation = &"kill_stars_first_kill"
 
 [sub_resource type="AnimationNodeOneShot" id="AnimationNodeOneShot_0kw70"]
 filter_enabled = true
-filters = ["screen/FAA_UI/game_result/game_over:modulate", "screen/TDM_UI/game_result/defeat:modulate", "screen/TDM_UI/game_result/draw:modulate", "screen/TDM_UI/game_result/victory:modulate"]
+filters = ["screen/FAA_UI/game_result/game_over:modulate", "screen/TDM_UI/game_result/defeat:modulate", "screen/TDM_UI/game_result/draw:modulate", "screen/TDM_UI/game_result/victory:modulate", "screen/ZOM_UI/game_result/game_over:modulate"]
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_p81mk"]
 animation = &"health_act"
@@ -13648,7 +13674,7 @@ animation = &"kill_stars_triple_kill"
 animation = &"kill_stars_ultra_kill"
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_6y5c8"]
-graph_offset = Vector2(-767, 68)
+graph_offset = Vector2(1959.4525, 377.98056)
 nodes/output/position = Vector2(5860, 540)
 nodes/Blend2/node = SubResource("AnimationNodeBlend2_4w7fn")
 nodes/Blend2/position = Vector2(-160, 260)
@@ -13683,7 +13709,7 @@ nodes/fb/position = Vector2(2560, 700)
 nodes/fk/node = SubResource("AnimationNodeAnimation_x4wqs")
 nodes/fk/position = Vector2(2560, 860)
 nodes/game_over/node = SubResource("AnimationNodeOneShot_0kw70")
-nodes/game_over/position = Vector2(4272, 592)
+nodes/game_over/position = Vector2(4266.6665, 586.6667)
 nodes/health_act/node = SubResource("AnimationNodeAnimation_p81mk")
 nodes/health_act/position = Vector2(-360, 220)
 nodes/health_ammo/node = SubResource("AnimationNodeTransition_na5tk")
@@ -14479,7 +14505,7 @@ parameters/StateMachine/rifle_first_ready/TimeScale/scale = 3.0
 parameters/StateMachine/rifle_idle/TimeScale/scale = 1.0
 parameters/StateMachine/rifle_idle_shoot/TimeScale/scale = 50.0
 parameters/StateMachine/rifle_idle_to_run/TimeScale/scale = 8.0
-parameters/StateMachine/rifle_reloading_1/TimeScale/scale = 1.5
+parameters/StateMachine/rifle_reloading_1/TimeScale/scale = 2.0
 parameters/StateMachine/rifle_run_to_idle/TimeScale/scale = 8.0
 parameters/StateMachine/rifle_unequip/TimeScale/scale = 2.0
 parameters/StateMachine/shotgun_aiming/TimeScale/scale = 1.0
@@ -14502,7 +14528,7 @@ parameters/StateMachine/smg_first_ready/TimeScale/scale = 3.0
 parameters/StateMachine/smg_idle/TimeScale/scale = 1.0
 parameters/StateMachine/smg_idle_shoot/TimeScale/scale = 60.0
 parameters/StateMachine/smg_idle_to_run/TimeScale/scale = 8.0
-parameters/StateMachine/smg_reloading_1/TimeScale/scale = 1.5
+parameters/StateMachine/smg_reloading_1/TimeScale/scale = 2.0
 parameters/StateMachine/smg_run_to_idle/TimeScale/scale = 8.0
 parameters/StateMachine/smg_unequip/TimeScale/scale = 2.0
 parameters/StateMachine/sniper_aiming/TimeScale/scale = 1.0
@@ -14512,7 +14538,7 @@ parameters/StateMachine/sniper_first_ready/TimeScale/scale = 3.0
 parameters/StateMachine/sniper_idle/TimeScale/scale = 1.0
 parameters/StateMachine/sniper_idle_shoot/TimeScale/scale = 10.0
 parameters/StateMachine/sniper_idle_to_run/TimeScale/scale = 8.0
-parameters/StateMachine/sniper_reloading_1/TimeScale/scale = 1.5
+parameters/StateMachine/sniper_reloading_1/TimeScale/scale = 2.0
 parameters/StateMachine/sniper_reloading_2/TimeScale/scale = 1.0
 parameters/StateMachine/sniper_run_to_idle/TimeScale/scale = 8.0
 parameters/StateMachine/sniper_unequip/TimeScale/scale = 2.0
@@ -14563,7 +14589,7 @@ script = ExtResource("137_pnj6v")
 [node name="sword_attack_trigger" type="Area3D" parent="." unique_id=424993299]
 transform = Transform3D(-1, 0, 8.74228e-08, 0, 1, 0, -8.74228e-08, 0, -1, 0, 1.558, 0.493)
 collision_layer = 0
-collision_mask = 2
+collision_mask = 66
 monitorable = false
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="sword_attack_trigger" unique_id=1566194688]
@@ -15878,6 +15904,87 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("420_issbb")
 
+[node name="ZOM_UI" type="Control" parent="CanvasLayer/screen" unique_id=575542100]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="game_result" type="Control" parent="CanvasLayer/screen/ZOM_UI" unique_id=1342278860]
+process_mode = 3
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="game_over" type="TextureRect" parent="CanvasLayer/screen/ZOM_UI/game_result" unique_id=1126652930]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -250.0
+offset_right = 250.0
+offset_bottom = 250.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("420_issbb")
+
+[node name="next_waves_time_en" type="Label" parent="CanvasLayer/screen/ZOM_UI" unique_id=1837608284]
+layout_mode = 1
+offset_right = 170.0
+offset_bottom = 70.0
+text = "next wave arrival time:20"
+label_settings = ExtResource("449_c2cc8")
+horizontal_alignment = 1
+
+[node name="next_waves_time_cn" type="Label" parent="CanvasLayer/screen/ZOM_UI" unique_id=32583733]
+layout_mode = 1
+offset_right = 170.0
+offset_bottom = 70.0
+text = "下一波的抵达时间:20"
+label_settings = ExtResource("449_c2cc8")
+horizontal_alignment = 1
+
+[node name="waves_en" type="Label" parent="CanvasLayer/screen/ZOM_UI" unique_id=929539375]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 22.333334
+grow_horizontal = 2
+text = "wave 1"
+label_settings = ExtResource("449_o3fd8")
+horizontal_alignment = 1
+
+[node name="waves_cn" type="Label" parent="CanvasLayer/screen/ZOM_UI" unique_id=1158005606]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 22.333334
+grow_horizontal = 2
+text = "第1波"
+label_settings = ExtResource("449_o3fd8")
+horizontal_alignment = 1
+
+[node name="zombies_num" type="Label" parent="CanvasLayer/screen/ZOM_UI" unique_id=440035536]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -170.0
+offset_bottom = 70.0
+grow_horizontal = 0
+text = "30"
+label_settings = ExtResource("449_o3fd8")
+horizontal_alignment = 1
+
 [node name="game_time" type="Control" parent="CanvasLayer/screen" unique_id=1209060049]
 layout_mode = 1
 anchors_preset = 15
@@ -16288,11 +16395,13 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="VSeparator4" type="VSeparator" parent="CanvasLayer/screen/pause_menu/button_panel/VBoxContainer" unique_id=1228321386]
+visible = false
 custom_minimum_size = Vector2(0, 20)
 layout_mode = 2
 theme_override_styles/separator = SubResource("StyleBoxEmpty_5hbt6")
 
 [node name="Label_change" type="Label" parent="CanvasLayer/screen/pause_menu/button_panel/VBoxContainer" unique_id=2039371086]
+visible = false
 layout_mode = 2
 mouse_filter = 1
 text = "修改武器"

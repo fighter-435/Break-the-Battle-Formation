@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c3klj0moi5b6s"
 path.s3tc="res://.godot/imported/ammo_Normal_OpenGL.png-7b9ed7d448bc44f45a26fd923f788ed3.s3tc.ctex"
+path.etc2="res://.godot/imported/ammo_Normal_OpenGL.png-7b9ed7d448bc44f45a26fd923f788ed3.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/machine_gun_ammo/low_256/ammo_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/ammo_Normal_OpenGL.png-7b9ed7d448bc44f45a26fd923f788ed3.s3tc.ctex"]
+dest_files=["res://.godot/imported/ammo_Normal_OpenGL.png-7b9ed7d448bc44f45a26fd923f788ed3.s3tc.ctex", "res://.godot/imported/ammo_Normal_OpenGL.png-7b9ed7d448bc44f45a26fd923f788ed3.etc2.ctex"]
 
 [params]
 

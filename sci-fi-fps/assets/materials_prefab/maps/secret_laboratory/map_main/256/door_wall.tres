@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://shn8sb3h3gwk"]
+
+[ext_resource type="Texture2D" uid="uid://ddh2lbv1qn5hu" path="res://assets/scenes/secret_laboratory/map_main/256/door_wall_Base_color.png" id="1_hjpty"]
+[ext_resource type="Texture2D" uid="uid://cuf2v2v004tkp" path="res://assets/scenes/secret_laboratory/map_main/256/door_wall_Metallic.png" id="2_2l2cl"]
+[ext_resource type="Texture2D" uid="uid://cprqb68ei0bqf" path="res://assets/scenes/secret_laboratory/map_main/256/door_wall_Normal_OpenGL.png" id="3_yepba"]
+[ext_resource type="Texture2D" uid="uid://ci105eyc0qgoa" path="res://assets/scenes/secret_laboratory/map_main/256/door_wall_Roughness.png" id="4_5ur4v"]
+
+[resource]
+albedo_texture = ExtResource("1_hjpty")
+metallic = 1.0
+metallic_texture = ExtResource("2_2l2cl")
+roughness_texture = ExtResource("4_5ur4v")
+normal_enabled = true
+normal_texture = ExtResource("3_yepba")
+clearcoat_enabled = true

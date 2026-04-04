@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b3uq2od7m3ak3"
 path.s3tc="res://.godot/imported/ammo_sniper_Normal_OpenGL.png-eab4de75a23176e73b9178947965a270.s3tc.ctex"
+path.etc2="res://.godot/imported/ammo_sniper_Normal_OpenGL.png-eab4de75a23176e73b9178947965a270.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/sniper_ammo/low_256/ammo_sniper_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/ammo_sniper_Normal_OpenGL.png-eab4de75a23176e73b9178947965a270.s3tc.ctex"]
+dest_files=["res://.godot/imported/ammo_sniper_Normal_OpenGL.png-eab4de75a23176e73b9178947965a270.s3tc.ctex", "res://.godot/imported/ammo_sniper_Normal_OpenGL.png-eab4de75a23176e73b9178947965a270.etc2.ctex"]
 
 [params]
 

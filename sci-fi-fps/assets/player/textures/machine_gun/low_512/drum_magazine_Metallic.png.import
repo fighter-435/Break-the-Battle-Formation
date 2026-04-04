@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cgd2ktvil2m83"
 path.s3tc="res://.godot/imported/drum_magazine_Metallic.png-629e0d0aa75fafcad2ab1fd1d2da0817.s3tc.ctex"
+path.etc2="res://.godot/imported/drum_magazine_Metallic.png-629e0d0aa75fafcad2ab1fd1d2da0817.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/machine_gun/low_512/drum_magazine_Metallic.png"
-dest_files=["res://.godot/imported/drum_magazine_Metallic.png-629e0d0aa75fafcad2ab1fd1d2da0817.s3tc.ctex"]
+dest_files=["res://.godot/imported/drum_magazine_Metallic.png-629e0d0aa75fafcad2ab1fd1d2da0817.s3tc.ctex", "res://.godot/imported/drum_magazine_Metallic.png-629e0d0aa75fafcad2ab1fd1d2da0817.etc2.ctex"]
 
 [params]
 

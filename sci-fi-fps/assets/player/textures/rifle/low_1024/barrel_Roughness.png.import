@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dnwj4nl61qdhd"
 path.s3tc="res://.godot/imported/barrel_Roughness.png-88908160aae55e057ff0a5cd199bbe52.s3tc.ctex"
+path.etc2="res://.godot/imported/barrel_Roughness.png-88908160aae55e057ff0a5cd199bbe52.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/rifle/low_1024/barrel_Roughness.png"
-dest_files=["res://.godot/imported/barrel_Roughness.png-88908160aae55e057ff0a5cd199bbe52.s3tc.ctex"]
+dest_files=["res://.godot/imported/barrel_Roughness.png-88908160aae55e057ff0a5cd199bbe52.s3tc.ctex", "res://.godot/imported/barrel_Roughness.png-88908160aae55e057ff0a5cd199bbe52.etc2.ctex"]
 
 [params]
 

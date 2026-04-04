@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://hd0e4sbcfn5g"
 path.s3tc="res://.godot/imported/armor_body_Metallic.png-191989aaf609cc0a4e2fc997d6c33d9a.s3tc.ctex"
+path.etc2="res://.godot/imported/armor_body_Metallic.png-191989aaf609cc0a4e2fc997d6c33d9a.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/white/low_1024/armor_body_Metallic.png"
-dest_files=["res://.godot/imported/armor_body_Metallic.png-191989aaf609cc0a4e2fc997d6c33d9a.s3tc.ctex"]
+dest_files=["res://.godot/imported/armor_body_Metallic.png-191989aaf609cc0a4e2fc997d6c33d9a.s3tc.ctex", "res://.godot/imported/armor_body_Metallic.png-191989aaf609cc0a4e2fc997d6c33d9a.etc2.ctex"]
 
 [params]
 

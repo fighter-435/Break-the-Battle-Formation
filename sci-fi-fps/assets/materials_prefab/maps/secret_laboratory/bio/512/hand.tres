@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dx1csdafpsbnn"]
+
+[ext_resource type="Texture2D" uid="uid://cbpwnsbexlhfh" path="res://assets/scenes/secret_laboratory/bio/512/hand_Base_color.png" id="1_w8q7q"]
+[ext_resource type="Texture2D" uid="uid://ctia47t4fambg" path="res://assets/scenes/secret_laboratory/bio/512/hand_Metallic.png" id="2_d3mdm"]
+[ext_resource type="Texture2D" uid="uid://bdj1ld65dj1yg" path="res://assets/scenes/secret_laboratory/bio/512/hand_Normal_OpenGL.png" id="3_lx7r7"]
+[ext_resource type="Texture2D" uid="uid://cfsl6g64jmroa" path="res://assets/scenes/secret_laboratory/bio/512/hand_Roughness.png" id="4_uffy2"]
+
+[resource]
+albedo_texture = ExtResource("1_w8q7q")
+metallic = 1.0
+metallic_texture = ExtResource("2_d3mdm")
+roughness_texture = ExtResource("4_uffy2")
+normal_enabled = true
+normal_texture = ExtResource("3_lx7r7")
+rim_enabled = true

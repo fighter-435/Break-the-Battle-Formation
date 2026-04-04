@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cn04lspuis8gy"
 path.s3tc="res://.godot/imported/armor_hip_Roughness.png-52c43eca311fd0eaa29a9366f0073dce.s3tc.ctex"
+path.etc2="res://.godot/imported/armor_hip_Roughness.png-52c43eca311fd0eaa29a9366f0073dce.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/red/low_256/armor_hip_Roughness.png"
-dest_files=["res://.godot/imported/armor_hip_Roughness.png-52c43eca311fd0eaa29a9366f0073dce.s3tc.ctex"]
+dest_files=["res://.godot/imported/armor_hip_Roughness.png-52c43eca311fd0eaa29a9366f0073dce.s3tc.ctex", "res://.godot/imported/armor_hip_Roughness.png-52c43eca311fd0eaa29a9366f0073dce.etc2.ctex"]
 
 [params]
 

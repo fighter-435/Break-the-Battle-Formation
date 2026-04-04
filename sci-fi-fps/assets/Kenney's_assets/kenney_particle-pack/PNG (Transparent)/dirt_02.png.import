@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cfcfsyrkpke61"
 path.s3tc="res://.godot/imported/dirt_02.png-e02f5a9451f3854dde4b49eabc0269d5.s3tc.ctex"
+path.etc2="res://.godot/imported/dirt_02.png-e02f5a9451f3854dde4b49eabc0269d5.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/Kenney's_assets/kenney_particle-pack/PNG (Transparent)/dirt_02.png"
-dest_files=["res://.godot/imported/dirt_02.png-e02f5a9451f3854dde4b49eabc0269d5.s3tc.ctex"]
+dest_files=["res://.godot/imported/dirt_02.png-e02f5a9451f3854dde4b49eabc0269d5.s3tc.ctex", "res://.godot/imported/dirt_02.png-e02f5a9451f3854dde4b49eabc0269d5.etc2.ctex"]
 
 [params]
 

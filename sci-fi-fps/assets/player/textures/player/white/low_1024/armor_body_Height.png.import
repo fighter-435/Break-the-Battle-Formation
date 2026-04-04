@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cx2y1nrassthe"
 path.s3tc="res://.godot/imported/armor_body_Height.png-ff1f8f253afffee4e82e2bd6f87ecbd4.s3tc.ctex"
+path.etc2="res://.godot/imported/armor_body_Height.png-ff1f8f253afffee4e82e2bd6f87ecbd4.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/white/low_1024/armor_body_Height.png"
-dest_files=["res://.godot/imported/armor_body_Height.png-ff1f8f253afffee4e82e2bd6f87ecbd4.s3tc.ctex"]
+dest_files=["res://.godot/imported/armor_body_Height.png-ff1f8f253afffee4e82e2bd6f87ecbd4.s3tc.ctex", "res://.godot/imported/armor_body_Height.png-ff1f8f253afffee4e82e2bd6f87ecbd4.etc2.ctex"]
 
 [params]
 

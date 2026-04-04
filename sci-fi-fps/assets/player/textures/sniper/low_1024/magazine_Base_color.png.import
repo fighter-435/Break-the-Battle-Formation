@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dn2tauqnjuhul"
 path.s3tc="res://.godot/imported/magazine_Base_color.png-636154567d496fa4f1af00ef59fb0909.s3tc.ctex"
+path.etc2="res://.godot/imported/magazine_Base_color.png-636154567d496fa4f1af00ef59fb0909.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/sniper/low_1024/magazine_Base_color.png"
-dest_files=["res://.godot/imported/magazine_Base_color.png-636154567d496fa4f1af00ef59fb0909.s3tc.ctex"]
+dest_files=["res://.godot/imported/magazine_Base_color.png-636154567d496fa4f1af00ef59fb0909.s3tc.ctex", "res://.godot/imported/magazine_Base_color.png-636154567d496fa4f1af00ef59fb0909.etc2.ctex"]
 
 [params]
 

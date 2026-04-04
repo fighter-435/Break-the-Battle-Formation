@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bfm4av30jwqok"
 path.s3tc="res://.godot/imported/book1_Roughness.png-eb66ec59a4e91a2e9c7d73c971b279fd.s3tc.ctex"
+path.etc2="res://.godot/imported/book1_Roughness.png-eb66ec59a4e91a2e9c7d73c971b279fd.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/scenes/office/book1/low_256/book1_Roughness.png"
-dest_files=["res://.godot/imported/book1_Roughness.png-eb66ec59a4e91a2e9c7d73c971b279fd.s3tc.ctex"]
+dest_files=["res://.godot/imported/book1_Roughness.png-eb66ec59a4e91a2e9c7d73c971b279fd.s3tc.ctex", "res://.godot/imported/book1_Roughness.png-eb66ec59a4e91a2e9c7d73c971b279fd.etc2.ctex"]
 
 [params]
 

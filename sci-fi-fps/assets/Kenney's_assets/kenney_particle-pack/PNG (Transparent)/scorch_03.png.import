@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://ck8nn2aphh3kk"
 path.s3tc="res://.godot/imported/scorch_03.png-99b7993847e222d89d0537ccb3d9a34a.s3tc.ctex"
+path.etc2="res://.godot/imported/scorch_03.png-99b7993847e222d89d0537ccb3d9a34a.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/Kenney's_assets/kenney_particle-pack/PNG (Transparent)/scorch_03.png"
-dest_files=["res://.godot/imported/scorch_03.png-99b7993847e222d89d0537ccb3d9a34a.s3tc.ctex"]
+dest_files=["res://.godot/imported/scorch_03.png-99b7993847e222d89d0537ccb3d9a34a.s3tc.ctex", "res://.godot/imported/scorch_03.png-99b7993847e222d89d0537ccb3d9a34a.etc2.ctex"]
 
 [params]
 

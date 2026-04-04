@@ -1,0 +1,9 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://bvxkk827qcyt2"]
+
+[ext_resource type="FontFile" uid="uid://buki0neaxvsrn" path="res://assets/my_UI/fonts/阿里巴巴普惠体/Alibaba-PuHuiTi-Medium.ttf" id="1_bepke"]
+
+[resource]
+font = ExtResource("1_bepke")
+font_size = 50
+font_color = Color(0.61450976, 3.970787e-07, 4.813075e-07, 1)
+outline_size = 7

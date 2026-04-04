@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bjoy1ild22cec"
 path.s3tc="res://.godot/imported/barrel_Normal_OpenGL.png-b48d01a207a8ccb174ce5a17237b5662.s3tc.ctex"
+path.etc2="res://.godot/imported/barrel_Normal_OpenGL.png-b48d01a207a8ccb174ce5a17237b5662.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/shotgun/low_256/barrel_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/barrel_Normal_OpenGL.png-b48d01a207a8ccb174ce5a17237b5662.s3tc.ctex"]
+dest_files=["res://.godot/imported/barrel_Normal_OpenGL.png-b48d01a207a8ccb174ce5a17237b5662.s3tc.ctex", "res://.godot/imported/barrel_Normal_OpenGL.png-b48d01a207a8ccb174ce5a17237b5662.etc2.ctex"]
 
 [params]
 

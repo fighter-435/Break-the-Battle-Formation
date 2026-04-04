@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c8ehj75s3v4bg"
 path.s3tc="res://.godot/imported/armor_shouder_Normal_OpenGL.png-6457cad702a065343c2d91fc8b915429.s3tc.ctex"
+path.etc2="res://.godot/imported/armor_shouder_Normal_OpenGL.png-6457cad702a065343c2d91fc8b915429.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/white/low_1024/armor_shouder_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/armor_shouder_Normal_OpenGL.png-6457cad702a065343c2d91fc8b915429.s3tc.ctex"]
+dest_files=["res://.godot/imported/armor_shouder_Normal_OpenGL.png-6457cad702a065343c2d91fc8b915429.s3tc.ctex", "res://.godot/imported/armor_shouder_Normal_OpenGL.png-6457cad702a065343c2d91fc8b915429.etc2.ctex"]
 
 [params]
 

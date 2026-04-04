@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://mkt0dkads0j6"
 path.s3tc="res://.godot/imported/bullet_set1_Roughness.png-ec56baa2754d1bb363f1d90e82891be8.s3tc.ctex"
+path.etc2="res://.godot/imported/bullet_set1_Roughness.png-ec56baa2754d1bb363f1d90e82891be8.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/sniper/low_512/bullet_set1_Roughness.png"
-dest_files=["res://.godot/imported/bullet_set1_Roughness.png-ec56baa2754d1bb363f1d90e82891be8.s3tc.ctex"]
+dest_files=["res://.godot/imported/bullet_set1_Roughness.png-ec56baa2754d1bb363f1d90e82891be8.s3tc.ctex", "res://.godot/imported/bullet_set1_Roughness.png-ec56baa2754d1bb363f1d90e82891be8.etc2.ctex"]
 
 [params]
 

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://coqsxx14hb031"
 path.s3tc="res://.godot/imported/color1_Roughness.png-a59a5a499db715cf42174c8e1275df7d.s3tc.ctex"
+path.etc2="res://.godot/imported/color1_Roughness.png-a59a5a499db715cf42174c8e1275df7d.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/scenes/main_game_scenes/blood_strike/stair/low_512/color1_Roughness.png"
-dest_files=["res://.godot/imported/color1_Roughness.png-a59a5a499db715cf42174c8e1275df7d.s3tc.ctex"]
+dest_files=["res://.godot/imported/color1_Roughness.png-a59a5a499db715cf42174c8e1275df7d.s3tc.ctex", "res://.godot/imported/color1_Roughness.png-a59a5a499db715cf42174c8e1275df7d.etc2.ctex"]
 
 [params]
 

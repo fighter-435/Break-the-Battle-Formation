@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bpypvesn0krlj"
 path.s3tc="res://.godot/imported/magazine_switch_Base_color.png-bdaf90a22fec6023212e52f5e27fed25.s3tc.ctex"
+path.etc2="res://.godot/imported/magazine_switch_Base_color.png-bdaf90a22fec6023212e52f5e27fed25.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/machine_gun/low_1024/magazine_switch_Base_color.png"
-dest_files=["res://.godot/imported/magazine_switch_Base_color.png-bdaf90a22fec6023212e52f5e27fed25.s3tc.ctex"]
+dest_files=["res://.godot/imported/magazine_switch_Base_color.png-bdaf90a22fec6023212e52f5e27fed25.s3tc.ctex", "res://.godot/imported/magazine_switch_Base_color.png-bdaf90a22fec6023212e52f5e27fed25.etc2.ctex"]
 
 [params]
 

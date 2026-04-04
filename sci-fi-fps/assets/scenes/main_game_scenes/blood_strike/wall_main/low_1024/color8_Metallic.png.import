@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://uqvswdtfhcxh"
 path.s3tc="res://.godot/imported/color8_Metallic.png-872a6af77c18173bc233a177cff3d583.s3tc.ctex"
+path.etc2="res://.godot/imported/color8_Metallic.png-872a6af77c18173bc233a177cff3d583.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/scenes/main_game_scenes/blood_strike/wall_main/low_1024/color8_Metallic.png"
-dest_files=["res://.godot/imported/color8_Metallic.png-872a6af77c18173bc233a177cff3d583.s3tc.ctex"]
+dest_files=["res://.godot/imported/color8_Metallic.png-872a6af77c18173bc233a177cff3d583.s3tc.ctex", "res://.godot/imported/color8_Metallic.png-872a6af77c18173bc233a177cff3d583.etc2.ctex"]
 
 [params]
 

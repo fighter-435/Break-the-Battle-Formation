@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c3iwuaq4ut4mh"
 path.s3tc="res://.godot/imported/ammo_sniper_Metallic.png-6b2e4a2eac9d4c2994281c4c742dd86f.s3tc.ctex"
+path.etc2="res://.godot/imported/ammo_sniper_Metallic.png-6b2e4a2eac9d4c2994281c4c742dd86f.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/sniper_ammo/low_512/ammo_sniper_Metallic.png"
-dest_files=["res://.godot/imported/ammo_sniper_Metallic.png-6b2e4a2eac9d4c2994281c4c742dd86f.s3tc.ctex"]
+dest_files=["res://.godot/imported/ammo_sniper_Metallic.png-6b2e4a2eac9d4c2994281c4c742dd86f.s3tc.ctex", "res://.godot/imported/ammo_sniper_Metallic.png-6b2e4a2eac9d4c2994281c4c742dd86f.etc2.ctex"]
 
 [params]
 

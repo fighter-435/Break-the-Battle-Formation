@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://tab3km8tm2r"
 path.s3tc="res://.godot/imported/book1_Normal_OpenGL.png-dc0a91683b877a36490bf3c08d6d8073.s3tc.ctex"
+path.etc2="res://.godot/imported/book1_Normal_OpenGL.png-dc0a91683b877a36490bf3c08d6d8073.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/scenes/office/book1/low_1024/book1_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/book1_Normal_OpenGL.png-dc0a91683b877a36490bf3c08d6d8073.s3tc.ctex"]
+dest_files=["res://.godot/imported/book1_Normal_OpenGL.png-dc0a91683b877a36490bf3c08d6d8073.s3tc.ctex", "res://.godot/imported/book1_Normal_OpenGL.png-dc0a91683b877a36490bf3c08d6d8073.etc2.ctex"]
 
 [params]
 

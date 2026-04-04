@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bx7nnv134iiw7"]
+
+[ext_resource type="Texture2D" uid="uid://c6em56rhintdb" path="res://assets/scenes/secret_laboratory/cabinet/512/drawer_Base_color.png" id="1_ig7hf"]
+[ext_resource type="Texture2D" uid="uid://ceg4c3a2tdp7v" path="res://assets/scenes/secret_laboratory/cabinet/512/drawer_Metallic.png" id="2_vae80"]
+[ext_resource type="Texture2D" uid="uid://bcyw1w0yy52ye" path="res://assets/scenes/secret_laboratory/cabinet/512/drawer_Normal_OpenGL.png" id="3_7u5t6"]
+[ext_resource type="Texture2D" uid="uid://dkplslidkxmmo" path="res://assets/scenes/secret_laboratory/cabinet/512/drawer_Roughness.png" id="4_8hiut"]
+
+[resource]
+albedo_texture = ExtResource("1_ig7hf")
+metallic = 1.0
+metallic_texture = ExtResource("2_vae80")
+roughness_texture = ExtResource("4_8hiut")
+normal_enabled = true
+normal_texture = ExtResource("3_7u5t6")
+clearcoat_enabled = true

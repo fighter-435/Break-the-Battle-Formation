@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://d2ror7x1a608p"
 path.s3tc="res://.godot/imported/flame_06.png-c816673c56ff42f425fc9ba78782aa82.s3tc.ctex"
+path.etc2="res://.godot/imported/flame_06.png-c816673c56ff42f425fc9ba78782aa82.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/Kenney's_assets/kenney_particle-pack/PNG (Transparent)/flame_06.png"
-dest_files=["res://.godot/imported/flame_06.png-c816673c56ff42f425fc9ba78782aa82.s3tc.ctex"]
+dest_files=["res://.godot/imported/flame_06.png-c816673c56ff42f425fc9ba78782aa82.s3tc.ctex", "res://.godot/imported/flame_06.png-c816673c56ff42f425fc9ba78782aa82.etc2.ctex"]
 
 [params]
 

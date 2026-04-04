@@ -1,4 +1,4 @@
-[gd_scene load_steps=3 format=4 uid="uid://n2xjeru5vq6v"]
+[gd_scene format=4 uid="uid://n2xjeru5vq6v"]
 
 [ext_resource type="Script" uid="uid://d28pl1sqtjvv" path="res://assets/audios/rifle_blood_audio.gd" id="1_5xagt"]
 
@@ -8,12 +8,11 @@ format = 3
 mix_rate = 48000
 stereo = true
 
-[node name="rifle_blood_audio" type="Node3D"]
+[node name="rifle_blood_audio" type="Node3D" unique_id=794974742]
 script = ExtResource("1_5xagt")
 
-[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=1951112318]
 stream = SubResource("AudioStreamWAV_gsvon")
-volume_db = 10.0
 max_db = -5.0
 autoplay = true
 

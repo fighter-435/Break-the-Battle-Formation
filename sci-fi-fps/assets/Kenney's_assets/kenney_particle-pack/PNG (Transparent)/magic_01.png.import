@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dwuc08qugl02v"
 path.s3tc="res://.godot/imported/magic_01.png-7c3c86ae19b76f85e8f3f47b12d396a0.s3tc.ctex"
+path.etc2="res://.godot/imported/magic_01.png-7c3c86ae19b76f85e8f3f47b12d396a0.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/Kenney's_assets/kenney_particle-pack/PNG (Transparent)/magic_01.png"
-dest_files=["res://.godot/imported/magic_01.png-7c3c86ae19b76f85e8f3f47b12d396a0.s3tc.ctex"]
+dest_files=["res://.godot/imported/magic_01.png-7c3c86ae19b76f85e8f3f47b12d396a0.s3tc.ctex", "res://.godot/imported/magic_01.png-7c3c86ae19b76f85e8f3f47b12d396a0.etc2.ctex"]
 
 [params]
 

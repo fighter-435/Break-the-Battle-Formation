@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dbrag6i5n1rib"
 path.s3tc="res://.godot/imported/book1_Metallic.png-3d932b872bc87c13237b81807cec8c2d.s3tc.ctex"
+path.etc2="res://.godot/imported/book1_Metallic.png-3d932b872bc87c13237b81807cec8c2d.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/scenes/office/book1/low_512/book1_Metallic.png"
-dest_files=["res://.godot/imported/book1_Metallic.png-3d932b872bc87c13237b81807cec8c2d.s3tc.ctex"]
+dest_files=["res://.godot/imported/book1_Metallic.png-3d932b872bc87c13237b81807cec8c2d.s3tc.ctex", "res://.godot/imported/book1_Metallic.png-3d932b872bc87c13237b81807cec8c2d.etc2.ctex"]
 
 [params]
 

@@ -78,3 +78,30 @@ func _on_area_3d_3_body_entered(body: Node3D) -> void:
 				body.murderer=player_master
 				area3_lock=true
 	
+
+
+func _on_area_3d_1_area_entered(area: Area3D) -> void:
+	if timer<0.01:
+		if area1_lock==false:
+			if area.has_method("hit_loss_health_event"):
+				area.hit_loss_health_event(damage1)
+				area.murderer=player_master
+				area1_lock=true
+
+
+func _on_area_3d_2_area_entered(area: Area3D) -> void:
+	if timer<0.01:
+		if area2_lock==false:
+			if area.has_method("hit_loss_health_event"):
+				area.hit_loss_health_event(damage2)
+				area.murderer=player_master
+				area2_lock=true
+
+
+func _on_area_3d_3_area_entered(area: Area3D) -> void:
+	if timer<0.01:
+		if area3_lock==false:
+			if area.has_method("hit_loss_health_event"):
+				area.hit_loss_health_event(damage3)
+				area.murderer=player_master
+				area3_lock=true

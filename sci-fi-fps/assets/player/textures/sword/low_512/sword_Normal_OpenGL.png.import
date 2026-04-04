@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://pe62504uede7"
 path.s3tc="res://.godot/imported/sword_Normal_OpenGL.png-aabd0007be7a8f7c7a86c43564ec544f.s3tc.ctex"
+path.etc2="res://.godot/imported/sword_Normal_OpenGL.png-aabd0007be7a8f7c7a86c43564ec544f.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/sword/low_512/sword_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/sword_Normal_OpenGL.png-aabd0007be7a8f7c7a86c43564ec544f.s3tc.ctex"]
+dest_files=["res://.godot/imported/sword_Normal_OpenGL.png-aabd0007be7a8f7c7a86c43564ec544f.s3tc.ctex", "res://.godot/imported/sword_Normal_OpenGL.png-aabd0007be7a8f7c7a86c43564ec544f.etc2.ctex"]
 
 [params]
 

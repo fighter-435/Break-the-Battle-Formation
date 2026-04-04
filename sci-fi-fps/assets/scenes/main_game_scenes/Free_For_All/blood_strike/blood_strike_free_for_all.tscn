@@ -183,6 +183,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.0362, 11.2224, 0.0285435)
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 5.68724, 0)
 light_color = Color(0, 2.000432, 2.9996202, 1)
 light_energy = 30.0
+shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 spot_range = 40.2757
 spot_angle = 34.4146
 
@@ -202,6 +206,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.9719, 11.2224, 28.8224)
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 5.68724, 0)
 light_color = Color(0, 2.000432, 2.9996202, 1)
 light_energy = 30.0
+shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 spot_range = 40.2757
 spot_angle = 34.4146
 
@@ -215,6 +223,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.0322, 11.2224, 28.8224)
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 5.68724, 0)
 light_color = Color(0, 2.000432, 2.9996202, 1)
 light_energy = 30.0
+shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 spot_range = 40.2757
 spot_angle = 34.4146
 
@@ -231,6 +243,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.976, 11.2224, 19.2244)
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 5.68724, 0)
 light_color = Color(0, 2.000432, 2.9996202, 1)
 light_energy = 30.0
+shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 spot_range = 40.2757
 spot_angle = 34.4146
 
@@ -244,6 +260,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.976, 11.2224, 0.0285435)
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 5.68724, 0)
 light_color = Color(0, 2.000432, 2.9996202, 1)
 light_energy = 30.0
+shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 spot_range = 40.2757
 spot_angle = 34.4146
 
@@ -257,6 +277,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.976, 11.2224, -19.1674)
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 5.68724, 0)
 light_color = Color(0, 2.000432, 2.9996202, 1)
 light_energy = 30.0
+shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 spot_range = 40.2757
 spot_angle = 34.4146
 
@@ -300,6 +324,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.0362, 11.2224, 19.2244)
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 5.68724, 0)
 light_color = Color(0, 2.000432, 2.9996202, 1)
 light_energy = 30.0
+shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 spot_range = 40.2757
 spot_angle = 34.4146
 
@@ -316,6 +344,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.0362, 11.2224, -19.1674)
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 5.68724, 0)
 light_color = Color(0, 2.000432, 2.9996202, 1)
 light_energy = 30.0
+shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 spot_range = 40.2757
 spot_angle = 34.4146
 
@@ -332,6 +364,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.0322, 11.2224, -28.7653)
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 5.68724, 0)
 light_color = Color(0, 2.000432, 2.9996202, 1)
 light_energy = 30.0
+shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 spot_range = 40.2757
 spot_angle = 34.4146
 
@@ -345,6 +381,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.9719, 11.2224, -28.7653)
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 5.68724, 0)
 light_color = Color(0, 2.000432, 2.9996202, 1)
 light_energy = 30.0
+shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 10.0
+distance_fade_shadow = 10.0
 spot_range = 40.2757
 spot_angle = 34.4146
 
@@ -920,3 +960,33 @@ data = SubResource("VoxelGIData_3xyu1")
 
 [node name="all_first_load_object" parent="." unique_id=865608490 instance=ExtResource("18_rin2i")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1000, 0)
+
+[node name="probes" type="Node3D" parent="." unique_id=1340804240]
+
+[node name="ReflectionProbe" type="ReflectionProbe" parent="probes" unique_id=2082986866]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.031044006, -3.3379822, 23.322704)
+max_distance = 10.0
+size = Vector3(97.17909, 63.242126, 49.49955)
+box_projection = true
+enable_shadows = true
+
+[node name="ReflectionProbe2" type="ReflectionProbe" parent="probes" unique_id=139823660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.031044006, -3.3379822, -22.586235)
+max_distance = 10.0
+size = Vector3(97.17909, 63.242126, 48.211952)
+box_projection = true
+enable_shadows = true
+
+[node name="ReflectionProbe3" type="ReflectionProbe" parent="probes" unique_id=1467636083]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -22.923426, -3.3379822, 0.36823362)
+max_distance = 10.0
+size = Vector3(97.17909, 63.242126, 49.49955)
+box_projection = true
+enable_shadows = true
+
+[node name="ReflectionProbe4" type="ReflectionProbe" parent="probes" unique_id=1585131966]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 22.985514, -3.3379822, 0.36823565)
+max_distance = 10.0
+size = Vector3(97.17909, 63.242126, 48.211952)
+box_projection = true
+enable_shadows = true

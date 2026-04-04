@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://vc85p52sbt3r"
 path.s3tc="res://.godot/imported/spark_07.png-4e7795dce8e3db380a5d93f4081c2c35.s3tc.ctex"
+path.etc2="res://.godot/imported/spark_07.png-4e7795dce8e3db380a5d93f4081c2c35.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/Kenney's_assets/kenney_particle-pack/PNG (Transparent)/spark_07.png"
-dest_files=["res://.godot/imported/spark_07.png-4e7795dce8e3db380a5d93f4081c2c35.s3tc.ctex"]
+dest_files=["res://.godot/imported/spark_07.png-4e7795dce8e3db380a5d93f4081c2c35.s3tc.ctex", "res://.godot/imported/spark_07.png-4e7795dce8e3db380a5d93f4081c2c35.etc2.ctex"]
 
 [params]
 

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://qsa3y3gkdkt7"
 path.s3tc="res://.godot/imported/ammo_rifle_Metallic.png-df147aa61c0f4351eb7ff639ed31560f.s3tc.ctex"
+path.etc2="res://.godot/imported/ammo_rifle_Metallic.png-df147aa61c0f4351eb7ff639ed31560f.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/rifle_ammo/low_512/ammo_rifle_Metallic.png"
-dest_files=["res://.godot/imported/ammo_rifle_Metallic.png-df147aa61c0f4351eb7ff639ed31560f.s3tc.ctex"]
+dest_files=["res://.godot/imported/ammo_rifle_Metallic.png-df147aa61c0f4351eb7ff639ed31560f.s3tc.ctex", "res://.godot/imported/ammo_rifle_Metallic.png-df147aa61c0f4351eb7ff639ed31560f.etc2.ctex"]
 
 [params]
 

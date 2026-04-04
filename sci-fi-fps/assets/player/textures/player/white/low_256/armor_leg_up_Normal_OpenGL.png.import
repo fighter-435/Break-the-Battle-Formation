@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bmtv6qb52k0dy"
 path.s3tc="res://.godot/imported/armor_leg_up_Normal_OpenGL.png-49d52a162f4ce556ec4b6b71b168b10c.s3tc.ctex"
+path.etc2="res://.godot/imported/armor_leg_up_Normal_OpenGL.png-49d52a162f4ce556ec4b6b71b168b10c.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/white/low_256/armor_leg_up_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/armor_leg_up_Normal_OpenGL.png-49d52a162f4ce556ec4b6b71b168b10c.s3tc.ctex"]
+dest_files=["res://.godot/imported/armor_leg_up_Normal_OpenGL.png-49d52a162f4ce556ec4b6b71b168b10c.s3tc.ctex", "res://.godot/imported/armor_leg_up_Normal_OpenGL.png-49d52a162f4ce556ec4b6b71b168b10c.etc2.ctex"]
 
 [params]
 

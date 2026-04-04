@@ -46,12 +46,12 @@ func _ready() -> void:
 func _physics_process(delta: float) -> void:
 	if player_master!=null:
 		bullet_main_func(weapon_type)
-var rifle_shoot_player_distance:float=10
-var pistol_shoot_player_distance:float=10
-var smg_shoot_player_distance:float=10
-var sniper_shoot_player_distance:float=20
-var shotgun_shoot_player_distance:float=10
-var machine_gun_shoot_player_distance:float=10
+var rifle_shoot_player_distance:float=50
+var pistol_shoot_player_distance:float=50
+var smg_shoot_player_distance:float=50
+var sniper_shoot_player_distance:float=50
+var shotgun_shoot_player_distance:float=50
+var machine_gun_shoot_player_distance:float=50
 
 
 var rifle_damage:Array[Array]=[[21,33,44,57]#"hip"

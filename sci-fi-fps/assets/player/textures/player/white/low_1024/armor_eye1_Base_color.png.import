@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bl0ulg07clit8"
 path.s3tc="res://.godot/imported/armor_eye1_Base_color.png-2b48803940186dd83b3a3c6c7fe94e99.s3tc.ctex"
+path.etc2="res://.godot/imported/armor_eye1_Base_color.png-2b48803940186dd83b3a3c6c7fe94e99.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/white/low_1024/armor_eye1_Base_color.png"
-dest_files=["res://.godot/imported/armor_eye1_Base_color.png-2b48803940186dd83b3a3c6c7fe94e99.s3tc.ctex"]
+dest_files=["res://.godot/imported/armor_eye1_Base_color.png-2b48803940186dd83b3a3c6c7fe94e99.s3tc.ctex", "res://.godot/imported/armor_eye1_Base_color.png-2b48803940186dd83b3a3c6c7fe94e99.etc2.ctex"]
 
 [params]
 

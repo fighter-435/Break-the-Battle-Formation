@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://djn2pp6gokdxk"
 path.s3tc="res://.godot/imported/armor_leg_down_Base_color.png-e11dd769dd359362571e0cb5a147139e.s3tc.ctex"
+path.etc2="res://.godot/imported/armor_leg_down_Base_color.png-e11dd769dd359362571e0cb5a147139e.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/red/low_1024/armor_leg_down_Base_color.png"
-dest_files=["res://.godot/imported/armor_leg_down_Base_color.png-e11dd769dd359362571e0cb5a147139e.s3tc.ctex"]
+dest_files=["res://.godot/imported/armor_leg_down_Base_color.png-e11dd769dd359362571e0cb5a147139e.s3tc.ctex", "res://.godot/imported/armor_leg_down_Base_color.png-e11dd769dd359362571e0cb5a147139e.etc2.ctex"]
 
 [params]
 

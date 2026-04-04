@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://j2r18cvtjvil"
 path.s3tc="res://.godot/imported/head_main_Base_color.png-d5b2528da96bee8f3749ef74967bf96b.s3tc.ctex"
+path.etc2="res://.godot/imported/head_main_Base_color.png-d5b2528da96bee8f3749ef74967bf96b.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/red/low_256/head_main_Base_color.png"
-dest_files=["res://.godot/imported/head_main_Base_color.png-d5b2528da96bee8f3749ef74967bf96b.s3tc.ctex"]
+dest_files=["res://.godot/imported/head_main_Base_color.png-d5b2528da96bee8f3749ef74967bf96b.s3tc.ctex", "res://.godot/imported/head_main_Base_color.png-d5b2528da96bee8f3749ef74967bf96b.etc2.ctex"]
 
 [params]
 

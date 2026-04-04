@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dljyf5n8kgwjx"
 path.s3tc="res://.godot/imported/barrel_Base_color.png-20995c62c2c692ef25ab13be3076da79.s3tc.ctex"
+path.etc2="res://.godot/imported/barrel_Base_color.png-20995c62c2c692ef25ab13be3076da79.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/sniper/low_1024/barrel_Base_color.png"
-dest_files=["res://.godot/imported/barrel_Base_color.png-20995c62c2c692ef25ab13be3076da79.s3tc.ctex"]
+dest_files=["res://.godot/imported/barrel_Base_color.png-20995c62c2c692ef25ab13be3076da79.s3tc.ctex", "res://.godot/imported/barrel_Base_color.png-20995c62c2c692ef25ab13be3076da79.etc2.ctex"]
 
 [params]
 

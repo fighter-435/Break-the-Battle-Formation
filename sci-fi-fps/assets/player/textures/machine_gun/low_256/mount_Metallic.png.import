@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cqr586e1wmwrx"
 path.s3tc="res://.godot/imported/mount_Metallic.png-7645ed6a5c976e67018ba4dc569d0663.s3tc.ctex"
+path.etc2="res://.godot/imported/mount_Metallic.png-7645ed6a5c976e67018ba4dc569d0663.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/machine_gun/low_256/mount_Metallic.png"
-dest_files=["res://.godot/imported/mount_Metallic.png-7645ed6a5c976e67018ba4dc569d0663.s3tc.ctex"]
+dest_files=["res://.godot/imported/mount_Metallic.png-7645ed6a5c976e67018ba4dc569d0663.s3tc.ctex", "res://.godot/imported/mount_Metallic.png-7645ed6a5c976e67018ba4dc569d0663.etc2.ctex"]
 
 [params]
 

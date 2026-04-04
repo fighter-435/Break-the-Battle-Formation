@@ -2,6 +2,12 @@ extends Node3D
 var player_models:Array[Node]=[]
 @onready var shoot_point_node:Node=$shoot_point
 @onready var mag_model_node:Node=$gun_main/magazine
+
+func FP_sight_open():
+	$gun_main/sight/RP2.get_surface_override_material(0).set_albedo($gun_main/sight/RP2.get_surface_override_material(0).get_albedo().lerp(Color(7.911, 1.397, 0.0, 1.0),0.05))
+func FP_sight_close():
+	$gun_main/sight/RP2.get_surface_override_material(0).set_albedo($gun_main/sight/RP2.get_surface_override_material(0).get_albedo().lerp(Color(0.0, 0.0, 0.0, 0.0),0.05))
+
 func _ready() -> void:
 	player_models.append($gun_main)
 	player_models.append($gun_main/trigger)

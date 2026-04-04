@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dlnkpubm0bbkj"
 path.s3tc="res://.godot/imported/drum_magazine_Roughness.png-afc43d2e532ffa45a89349a78bd9e255.s3tc.ctex"
+path.etc2="res://.godot/imported/drum_magazine_Roughness.png-afc43d2e532ffa45a89349a78bd9e255.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/machine_gun/low_1024/drum_magazine_Roughness.png"
-dest_files=["res://.godot/imported/drum_magazine_Roughness.png-afc43d2e532ffa45a89349a78bd9e255.s3tc.ctex"]
+dest_files=["res://.godot/imported/drum_magazine_Roughness.png-afc43d2e532ffa45a89349a78bd9e255.s3tc.ctex", "res://.godot/imported/drum_magazine_Roughness.png-afc43d2e532ffa45a89349a78bd9e255.etc2.ctex"]
 
 [params]
 

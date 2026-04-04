@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://j1yn4siqi1pe"
 path.s3tc="res://.godot/imported/table_wood_Normal_OpenGL.png-16a96396281d7f6f62213be8e34956a5.s3tc.ctex"
+path.etc2="res://.godot/imported/table_wood_Normal_OpenGL.png-16a96396281d7f6f62213be8e34956a5.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/scenes/office/big_table/low_512/table_wood_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/table_wood_Normal_OpenGL.png-16a96396281d7f6f62213be8e34956a5.s3tc.ctex"]
+dest_files=["res://.godot/imported/table_wood_Normal_OpenGL.png-16a96396281d7f6f62213be8e34956a5.s3tc.ctex", "res://.godot/imported/table_wood_Normal_OpenGL.png-16a96396281d7f6f62213be8e34956a5.etc2.ctex"]
 
 [params]
 

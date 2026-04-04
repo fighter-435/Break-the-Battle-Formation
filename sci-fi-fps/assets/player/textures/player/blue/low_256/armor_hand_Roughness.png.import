@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c7vfg4e2u5k8r"
 path.s3tc="res://.godot/imported/armor_hand_Roughness.png-85d97af219d92503d2e5ca2540399d54.s3tc.ctex"
+path.etc2="res://.godot/imported/armor_hand_Roughness.png-85d97af219d92503d2e5ca2540399d54.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/blue/low_256/armor_hand_Roughness.png"
-dest_files=["res://.godot/imported/armor_hand_Roughness.png-85d97af219d92503d2e5ca2540399d54.s3tc.ctex"]
+dest_files=["res://.godot/imported/armor_hand_Roughness.png-85d97af219d92503d2e5ca2540399d54.s3tc.ctex", "res://.godot/imported/armor_hand_Roughness.png-85d97af219d92503d2e5ca2540399d54.etc2.ctex"]
 
 [params]
 

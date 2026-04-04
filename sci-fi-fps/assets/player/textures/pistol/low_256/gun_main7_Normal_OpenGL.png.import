@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b7yqp3hjcletv"
 path.s3tc="res://.godot/imported/gun_main7_Normal_OpenGL.png-28c3b92c65bd5a0f666aabec636398df.s3tc.ctex"
+path.etc2="res://.godot/imported/gun_main7_Normal_OpenGL.png-28c3b92c65bd5a0f666aabec636398df.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/pistol/low_256/gun_main7_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/gun_main7_Normal_OpenGL.png-28c3b92c65bd5a0f666aabec636398df.s3tc.ctex"]
+dest_files=["res://.godot/imported/gun_main7_Normal_OpenGL.png-28c3b92c65bd5a0f666aabec636398df.s3tc.ctex", "res://.godot/imported/gun_main7_Normal_OpenGL.png-28c3b92c65bd5a0f666aabec636398df.etc2.ctex"]
 
 [params]
 

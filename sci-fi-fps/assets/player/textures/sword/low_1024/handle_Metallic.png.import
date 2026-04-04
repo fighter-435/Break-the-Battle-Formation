@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bvfmaa733yilm"
 path.s3tc="res://.godot/imported/handle_Metallic.png-31766c8e8bc528d8ff33214bad6b9275.s3tc.ctex"
+path.etc2="res://.godot/imported/handle_Metallic.png-31766c8e8bc528d8ff33214bad6b9275.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/sword/low_1024/handle_Metallic.png"
-dest_files=["res://.godot/imported/handle_Metallic.png-31766c8e8bc528d8ff33214bad6b9275.s3tc.ctex"]
+dest_files=["res://.godot/imported/handle_Metallic.png-31766c8e8bc528d8ff33214bad6b9275.s3tc.ctex", "res://.godot/imported/handle_Metallic.png-31766c8e8bc528d8ff33214bad6b9275.etc2.ctex"]
 
 [params]
 

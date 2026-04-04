@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bofis4grryt2x"
 path.s3tc="res://.godot/imported/color2_Roughness.png-4484b2a3baf0bc7fa0048c69bc5d422d.s3tc.ctex"
+path.etc2="res://.godot/imported/color2_Roughness.png-4484b2a3baf0bc7fa0048c69bc5d422d.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/scenes/main_game_scenes/blood_strike/center/low_512/color2_Roughness.png"
-dest_files=["res://.godot/imported/color2_Roughness.png-4484b2a3baf0bc7fa0048c69bc5d422d.s3tc.ctex"]
+dest_files=["res://.godot/imported/color2_Roughness.png-4484b2a3baf0bc7fa0048c69bc5d422d.s3tc.ctex", "res://.godot/imported/color2_Roughness.png-4484b2a3baf0bc7fa0048c69bc5d422d.etc2.ctex"]
 
 [params]
 

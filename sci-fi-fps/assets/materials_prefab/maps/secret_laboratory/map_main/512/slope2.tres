@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://mg76hppeckpc"]
+
+[ext_resource type="Texture2D" uid="uid://bguigglx5vj0s" path="res://assets/scenes/secret_laboratory/map_main/512/slope2_Base_color.png" id="1_vklc5"]
+[ext_resource type="Texture2D" uid="uid://brl80bwnjl8ko" path="res://assets/scenes/secret_laboratory/map_main/512/slope2_Metallic.png" id="2_aexn2"]
+[ext_resource type="Texture2D" uid="uid://c4px8jd1fdwfd" path="res://assets/scenes/secret_laboratory/map_main/512/slope2_Normal_OpenGL.png" id="3_twnto"]
+[ext_resource type="Texture2D" uid="uid://brdvul70dw4x8" path="res://assets/scenes/secret_laboratory/map_main/512/slope2_Roughness.png" id="4_7gt5d"]
+
+[resource]
+albedo_texture = ExtResource("1_vklc5")
+metallic = 1.0
+metallic_texture = ExtResource("2_aexn2")
+roughness_texture = ExtResource("4_7gt5d")
+normal_enabled = true
+normal_texture = ExtResource("3_twnto")
+clearcoat_enabled = true

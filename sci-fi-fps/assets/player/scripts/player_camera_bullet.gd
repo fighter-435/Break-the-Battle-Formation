@@ -46,12 +46,12 @@ func _ready() -> void:
 func _physics_process(delta: float) -> void:
 	if player_master!=null:
 		bullet_main_func(weapon_type)
-var rifle_shoot_player_distance:float=10
-var pistol_shoot_player_distance:float=10
-var smg_shoot_player_distance:float=10
-var sniper_shoot_player_distance:float=20
-var shotgun_shoot_player_distance:float=10
-var machine_gun_shoot_player_distance:float=10
+var rifle_shoot_player_distance:float=50
+var pistol_shoot_player_distance:float=50
+var smg_shoot_player_distance:float=50
+var sniper_shoot_player_distance:float=50
+var shotgun_shoot_player_distance:float=50
+var machine_gun_shoot_player_distance:float=50
 
 
 
@@ -241,7 +241,44 @@ func bullet_main_func(weapon_type):
 										sub_objects[i].queue_free()
 								else:
 									self.add_exception(self.get_collider())
-									
+							
+							if player_master.scene_root.mode=="zombie":
+								player_master.bullet_exp_event(get_collision_point(),false)
+								player_master.player_3rd_hit_blood_event(get_collision_point(),"rifle")
+								if self.get_collider().body_pos=="hip":
+									self.get_collider().hurt_event(rifle_damage[0].pick_random(),player_master)
+								if self.get_collider().body_pos=="spine":
+									self.get_collider().hurt_event(rifle_damage[1].pick_random(),player_master)
+								if self.get_collider().body_pos=="leg1_L":
+									self.get_collider().hurt_event(rifle_damage[2].pick_random(),player_master)
+								if self.get_collider().body_pos=="leg2_L":
+									self.get_collider().hurt_event(rifle_damage[3].pick_random(),player_master)
+								if self.get_collider().body_pos=="foot_L":
+									self.get_collider().hurt_event(rifle_damage[4].pick_random(),player_master)
+								if self.get_collider().body_pos=="leg1_R":
+									self.get_collider().hurt_event(rifle_damage[5].pick_random(),player_master)
+								if self.get_collider().body_pos=="leg2_R":
+									self.get_collider().hurt_event(rifle_damage[6].pick_random(),player_master)
+								if self.get_collider().body_pos=="foot_R":
+									self.get_collider().hurt_event(rifle_damage[7].pick_random(),player_master)
+								if self.get_collider().body_pos=="head":
+									self.get_collider().hurt_event(rifle_damage[8].pick_random(),player_master)
+								if self.get_collider().body_pos=="shouder_L":
+									self.get_collider().hurt_event(rifle_damage[9].pick_random(),player_master)
+								if self.get_collider().body_pos=="arm_L":
+									self.get_collider().hurt_event(rifle_damage[10].pick_random(),player_master)
+								if self.get_collider().body_pos=="hand_L":
+									self.get_collider().hurt_event(rifle_damage[11].pick_random(),player_master)
+								if self.get_collider().body_pos=="shouder_R":
+									self.get_collider().hurt_event(rifle_damage[12].pick_random(),player_master)
+								if self.get_collider().body_pos=="arm_R":
+									self.get_collider().hurt_event(rifle_damage[13].pick_random(),player_master)
+								if self.get_collider().body_pos=="hand_R":
+									self.get_collider().hurt_event(rifle_damage[14].pick_random(),player_master)
+								self.queue_free()
+								for i in range(sub_objects.size()):
+									sub_objects[i].queue_free()
+							
 						else:
 							self.add_exception(self.get_collider())
 				elif self.get_collider().get_collision_layer()==1:
@@ -350,6 +387,43 @@ func bullet_main_func(weapon_type):
 										sub_objects[i].queue_free()
 								else:
 									self.add_exception(self.get_collider())
+							if player_master.scene_root.mode=="zombie":
+								player_master.player_3rd_hit_blood_event(get_collision_point(),"pistol")
+								player_master.bullet_exp_event(get_collision_point(),false)
+								if self.get_collider().body_pos=="hip":
+									self.get_collider().hurt_event(pistol_damage[0].pick_random(),player_master)
+								if self.get_collider().body_pos=="spine":
+									self.get_collider().hurt_event(pistol_damage[1].pick_random(),player_master)
+								if self.get_collider().body_pos=="leg1_L":
+									self.get_collider().hurt_event(pistol_damage[2].pick_random(),player_master)
+								if self.get_collider().body_pos=="leg2_L":
+									self.get_collider().hurt_event(pistol_damage[3].pick_random(),player_master)
+								if self.get_collider().body_pos=="foot_L":
+									self.get_collider().hurt_event(pistol_damage[4].pick_random(),player_master)
+								if self.get_collider().body_pos=="leg1_R":
+									self.get_collider().hurt_event(pistol_damage[5].pick_random(),player_master)
+								if self.get_collider().body_pos=="leg2_R":
+									self.get_collider().hurt_event(pistol_damage[6].pick_random(),player_master)
+								if self.get_collider().body_pos=="foot_R":
+									self.get_collider().hurt_event(pistol_damage[7].pick_random(),player_master)
+								if self.get_collider().body_pos=="head":
+									self.get_collider().hurt_event(pistol_damage[8].pick_random(),player_master)
+								if self.get_collider().body_pos=="shouder_L":
+									self.get_collider().hurt_event(pistol_damage[9].pick_random(),player_master)
+								if self.get_collider().body_pos=="arm_L":
+									self.get_collider().hurt_event(pistol_damage[10].pick_random(),player_master)
+								if self.get_collider().body_pos=="hand_L":
+									self.get_collider().hurt_event(pistol_damage[11].pick_random(),player_master)
+								if self.get_collider().body_pos=="shouder_R":
+									self.get_collider().hurt_event(pistol_damage[12].pick_random(),player_master)
+								if self.get_collider().body_pos=="arm_R":
+									self.get_collider().hurt_event(pistol_damage[13].pick_random(),player_master)
+								if self.get_collider().body_pos=="hand_R":
+									self.get_collider().hurt_event(pistol_damage[14].pick_random(),player_master)
+							
+								self.queue_free()
+								for i in range(sub_objects.size()):
+									sub_objects[i].queue_free()
 						else:
 							self.add_exception(self.get_collider())
 				elif self.get_collider().get_collision_layer()==1:
@@ -455,6 +529,43 @@ func bullet_main_func(weapon_type):
 										sub_objects[i].queue_free()
 								else:
 									self.add_exception(self.get_collider())
+							if player_master.scene_root.mode=="zombie":
+								player_master.player_3rd_hit_blood_event(get_collision_point(),"smg")
+								player_master.bullet_exp_event(get_collision_point(),false)
+								if self.get_collider().body_pos=="hip":
+									self.get_collider().hurt_event(smg_damage[0].pick_random(),player_master)
+								if self.get_collider().body_pos=="spine":
+									self.get_collider().hurt_event(smg_damage[1].pick_random(),player_master)
+								if self.get_collider().body_pos=="leg1_L":
+									self.get_collider().hurt_event(smg_damage[2].pick_random(),player_master)
+								if self.get_collider().body_pos=="leg2_L":
+									self.get_collider().hurt_event(smg_damage[3].pick_random(),player_master)
+								if self.get_collider().body_pos=="foot_L":
+									self.get_collider().hurt_event(smg_damage[4].pick_random(),player_master)
+								if self.get_collider().body_pos=="leg1_R":
+									self.get_collider().hurt_event(smg_damage[5].pick_random(),player_master)
+								if self.get_collider().body_pos=="leg2_R":
+									self.get_collider().hurt_event(smg_damage[6].pick_random(),player_master)
+								if self.get_collider().body_pos=="foot_R":
+									self.get_collider().hurt_event(smg_damage[7].pick_random(),player_master)
+								if self.get_collider().body_pos=="head":
+									self.get_collider().hurt_event(smg_damage[8].pick_random(),player_master)
+								if self.get_collider().body_pos=="shouder_L":
+									self.get_collider().hurt_event(smg_damage[9].pick_random(),player_master)
+								if self.get_collider().body_pos=="arm_L":
+									self.get_collider().hurt_event(smg_damage[10].pick_random(),player_master)
+								if self.get_collider().body_pos=="hand_L":
+									self.get_collider().hurt_event(smg_damage[11].pick_random(),player_master)
+								if self.get_collider().body_pos=="shouder_R":
+									self.get_collider().hurt_event(smg_damage[12].pick_random(),player_master)
+								if self.get_collider().body_pos=="arm_R":
+									self.get_collider().hurt_event(smg_damage[13].pick_random(),player_master)
+								if self.get_collider().body_pos=="hand_R":
+									self.get_collider().hurt_event(smg_damage[14].pick_random(),player_master)
+							
+								self.queue_free()
+								for i in range(sub_objects.size()):
+									sub_objects[i].queue_free()
 						else:
 							self.add_exception(self.get_collider())
 				elif self.get_collider().get_collision_layer()==1:
@@ -559,6 +670,43 @@ func bullet_main_func(weapon_type):
 										sub_objects[i].queue_free()
 								else:
 									self.add_exception(self.get_collider())
+							if player_master.scene_root.mode=="zombie":
+								player_master.player_3rd_hit_blood_event(get_collision_point(),"sniper")
+								player_master.bullet_exp_event(get_collision_point(),false)
+								if self.get_collider().body_pos=="hip":
+									self.get_collider().hurt_event(sniper_damage[0].pick_random(),player_master)
+								if self.get_collider().body_pos=="spine":
+									self.get_collider().hurt_event(sniper_damage[1].pick_random(),player_master)
+								if self.get_collider().body_pos=="leg1_L":
+									self.get_collider().hurt_event(sniper_damage[2].pick_random(),player_master)
+								if self.get_collider().body_pos=="leg2_L":
+									self.get_collider().hurt_event(sniper_damage[3].pick_random(),player_master)
+								if self.get_collider().body_pos=="foot_L":
+									self.get_collider().hurt_event(sniper_damage[4].pick_random(),player_master)
+								if self.get_collider().body_pos=="leg1_R":
+									self.get_collider().hurt_event(sniper_damage[5].pick_random(),player_master)
+								if self.get_collider().body_pos=="leg2_R":
+									self.get_collider().hurt_event(sniper_damage[6].pick_random(),player_master)
+								if self.get_collider().body_pos=="foot_R":
+									self.get_collider().hurt_event(sniper_damage[7].pick_random(),player_master)
+								if self.get_collider().body_pos=="head":
+									self.get_collider().hurt_event(sniper_damage[8].pick_random(),player_master)
+								if self.get_collider().body_pos=="shouder_L":
+									self.get_collider().hurt_event(sniper_damage[9].pick_random(),player_master)
+								if self.get_collider().body_pos=="arm_L":
+									self.get_collider().hurt_event(sniper_damage[10].pick_random(),player_master)
+								if self.get_collider().body_pos=="hand_L":
+									self.get_collider().hurt_event(sniper_damage[11].pick_random(),player_master)
+								if self.get_collider().body_pos=="shouder_R":
+									self.get_collider().hurt_event(sniper_damage[12].pick_random(),player_master)
+								if self.get_collider().body_pos=="arm_R":
+									self.get_collider().hurt_event(sniper_damage[13].pick_random(),player_master)
+								if self.get_collider().body_pos=="hand_R":
+									self.get_collider().hurt_event(sniper_damage[14].pick_random(),player_master)
+							
+								self.queue_free()
+								for i in range(sub_objects.size()):
+									sub_objects[i].queue_free()
 						else:
 							self.add_exception(self.get_collider())
 				elif self.get_collider().get_collision_layer()==1:
@@ -679,6 +827,41 @@ func bullet_main_func(weapon_type):
 										ray1.queue_free()
 									else:
 										ray1.add_exception(ray1.get_collider())
+								
+								if player_master.scene_root.mode=="zombie":
+									player_master.player_3rd_hit_blood_event(ray1.get_collision_point(),"shotgun")
+									player_master.bullet_exp_event(ray1.get_collision_point(),false)
+									if ray1.get_collider().body_pos=="hip":
+										ray1.get_collider().hurt_event(shotgun_damage[0].pick_random(),player_master)
+									if ray1.get_collider().body_pos=="spine":
+										ray1.get_collider().hurt_event(shotgun_damage[1].pick_random(),player_master)
+									if ray1.get_collider().body_pos=="leg1_L":
+										ray1.get_collider().hurt_event(shotgun_damage[2].pick_random(),player_master)
+									if ray1.get_collider().body_pos=="leg2_L":
+										ray1.get_collider().hurt_event(shotgun_damage[3].pick_random(),player_master)
+									if ray1.get_collider().body_pos=="foot_L":
+										ray1.get_collider().hurt_event(shotgun_damage[4].pick_random(),player_master)
+									if ray1.get_collider().body_pos=="leg1_R":
+										ray1.get_collider().hurt_event(shotgun_damage[5].pick_random(),player_master)
+									if ray1.get_collider().body_pos=="leg2_R":
+										ray1.get_collider().hurt_event(shotgun_damage[6].pick_random(),player_master)
+									if ray1.get_collider().body_pos=="foot_R":
+										ray1.get_collider().hurt_event(shotgun_damage[7].pick_random(),player_master)
+									if ray1.get_collider().body_pos=="head":
+										ray1.get_collider().hurt_event(shotgun_damage[8].pick_random(),player_master)
+									if ray1.get_collider().body_pos=="shouder_L":
+										ray1.get_collider().hurt_event(shotgun_damage[9].pick_random(),player_master)
+									if ray1.get_collider().body_pos=="arm_L":
+										ray1.get_collider().hurt_event(shotgun_damage[10].pick_random(),player_master)
+									if ray1.get_collider().body_pos=="hand_L":
+										ray1.get_collider().hurt_event(shotgun_damage[11].pick_random(),player_master)
+									if ray1.get_collider().body_pos=="shouder_R":
+										ray1.get_collider().hurt_event(shotgun_damage[12].pick_random(),player_master)
+									if ray1.get_collider().body_pos=="arm_R":
+										ray1.get_collider().hurt_event(shotgun_damage[13].pick_random(),player_master)
+									if ray1.get_collider().body_pos=="hand_R":
+										ray1.get_collider().hurt_event(shotgun_damage[14].pick_random(),player_master)
+									ray1.queue_free()
 							else:
 								ray1.add_exception(ray1.get_collider())
 					elif ray1.get_collider().get_collision_layer()==1:
@@ -771,6 +954,40 @@ func bullet_main_func(weapon_type):
 										ray2.queue_free()
 									else:
 										ray2.add_exception(ray2.get_collider())
+								if player_master.scene_root.mode=="zombie":
+									player_master.player_3rd_hit_blood_event(ray2.get_collision_point(),"shotgun")
+									player_master.bullet_exp_event(ray2.get_collision_point(),false)
+									if ray2.get_collider().body_pos=="hip":
+										ray2.get_collider().hurt_event(shotgun_damage[0].pick_random(),player_master)
+									if ray2.get_collider().body_pos=="spine":
+										ray2.get_collider().hurt_event(shotgun_damage[1].pick_random(),player_master)
+									if ray2.get_collider().body_pos=="leg1_L":
+										ray2.get_collider().hurt_event(shotgun_damage[2].pick_random(),player_master)
+									if ray2.get_collider().body_pos=="leg2_L":
+										ray2.get_collider().hurt_event(shotgun_damage[3].pick_random(),player_master)
+									if ray2.get_collider().body_pos=="foot_L":
+										ray2.get_collider().hurt_event(shotgun_damage[4].pick_random(),player_master)
+									if ray2.get_collider().body_pos=="leg1_R":
+										ray2.get_collider().hurt_event(shotgun_damage[5].pick_random(),player_master)
+									if ray2.get_collider().body_pos=="leg2_R":
+										ray2.get_collider().hurt_event(shotgun_damage[6].pick_random(),player_master)
+									if ray2.get_collider().body_pos=="foot_R":
+										ray2.get_collider().hurt_event(shotgun_damage[7].pick_random(),player_master)
+									if ray2.get_collider().body_pos=="head":
+										ray2.get_collider().hurt_event(shotgun_damage[8].pick_random(),player_master)
+									if ray2.get_collider().body_pos=="shouder_L":
+										ray2.get_collider().hurt_event(shotgun_damage[9].pick_random(),player_master)
+									if ray2.get_collider().body_pos=="arm_L":
+										ray2.get_collider().hurt_event(shotgun_damage[10].pick_random(),player_master)
+									if ray2.get_collider().body_pos=="hand_L":
+										ray2.get_collider().hurt_event(shotgun_damage[11].pick_random(),player_master)
+									if ray2.get_collider().body_pos=="shouder_R":
+										ray2.get_collider().hurt_event(shotgun_damage[12].pick_random(),player_master)
+									if ray2.get_collider().body_pos=="arm_R":
+										ray2.get_collider().hurt_event(shotgun_damage[13].pick_random(),player_master)
+									if ray2.get_collider().body_pos=="hand_R":
+										ray2.get_collider().hurt_event(shotgun_damage[14].pick_random(),player_master)
+									ray2.queue_free()
 							else:
 								ray2.add_exception(ray2.get_collider())
 					elif ray2.get_collider().get_collision_layer()==1:
@@ -863,6 +1080,40 @@ func bullet_main_func(weapon_type):
 										ray3.queue_free()
 									else:
 										ray3.add_exception(ray3.get_collider())
+								if player_master.scene_root.mode=="zombie":
+									player_master.player_3rd_hit_blood_event(ray3.get_collision_point(),"shotgun")
+									player_master.bullet_exp_event(ray3.get_collision_point(),false)
+									if ray3.get_collider().body_pos=="hip":
+										ray3.get_collider().hurt_event(shotgun_damage[0].pick_random(),player_master)
+									if ray3.get_collider().body_pos=="spine":
+										ray3.get_collider().hurt_event(shotgun_damage[1].pick_random(),player_master)
+									if ray3.get_collider().body_pos=="leg1_L":
+										ray3.get_collider().hurt_event(shotgun_damage[2].pick_random(),player_master)
+									if ray3.get_collider().body_pos=="leg2_L":
+										ray3.get_collider().hurt_event(shotgun_damage[3].pick_random(),player_master)
+									if ray3.get_collider().body_pos=="foot_L":
+										ray3.get_collider().hurt_event(shotgun_damage[4].pick_random(),player_master)
+									if ray3.get_collider().body_pos=="leg1_R":
+										ray3.get_collider().hurt_event(shotgun_damage[5].pick_random(),player_master)
+									if ray3.get_collider().body_pos=="leg2_R":
+										ray3.get_collider().hurt_event(shotgun_damage[6].pick_random(),player_master)
+									if ray3.get_collider().body_pos=="foot_R":
+										ray3.get_collider().hurt_event(shotgun_damage[7].pick_random(),player_master)
+									if ray3.get_collider().body_pos=="head":
+										ray3.get_collider().hurt_event(shotgun_damage[8].pick_random(),player_master)
+									if ray3.get_collider().body_pos=="shouder_L":
+										ray3.get_collider().hurt_event(shotgun_damage[9].pick_random(),player_master)
+									if ray3.get_collider().body_pos=="arm_L":
+										ray3.get_collider().hurt_event(shotgun_damage[10].pick_random(),player_master)
+									if ray3.get_collider().body_pos=="hand_L":
+										ray3.get_collider().hurt_event(shotgun_damage[11].pick_random(),player_master)
+									if ray3.get_collider().body_pos=="shouder_R":
+										ray3.get_collider().hurt_event(shotgun_damage[12].pick_random(),player_master)
+									if ray3.get_collider().body_pos=="arm_R":
+										ray3.get_collider().hurt_event(shotgun_damage[13].pick_random(),player_master)
+									if ray3.get_collider().body_pos=="hand_R":
+										ray3.get_collider().hurt_event(shotgun_damage[14].pick_random(),player_master)
+									ray3.queue_free()
 							else:
 								ray3.add_exception(ray3.get_collider())
 					elif ray3.get_collider().get_collision_layer()==1:
@@ -955,6 +1206,40 @@ func bullet_main_func(weapon_type):
 										ray4.queue_free()
 									else:
 										ray4.add_exception(ray4.get_collider())
+								if player_master.scene_root.mode=="zombie":
+									player_master.player_3rd_hit_blood_event(ray4.get_collision_point(),"shotgun")
+									player_master.bullet_exp_event(ray4.get_collision_point(),false)
+									if ray4.get_collider().body_pos=="hip":
+										ray4.get_collider().hurt_event(shotgun_damage[0].pick_random(),player_master)
+									if ray4.get_collider().body_pos=="spine":
+										ray4.get_collider().hurt_event(shotgun_damage[1].pick_random(),player_master)
+									if ray4.get_collider().body_pos=="leg1_L":
+										ray4.get_collider().hurt_event(shotgun_damage[2].pick_random(),player_master)
+									if ray4.get_collider().body_pos=="leg2_L":
+										ray4.get_collider().hurt_event(shotgun_damage[3].pick_random(),player_master)
+									if ray4.get_collider().body_pos=="foot_L":
+										ray4.get_collider().hurt_event(shotgun_damage[4].pick_random(),player_master)
+									if ray4.get_collider().body_pos=="leg1_R":
+										ray4.get_collider().hurt_event(shotgun_damage[5].pick_random(),player_master)
+									if ray4.get_collider().body_pos=="leg2_R":
+										ray4.get_collider().hurt_event(shotgun_damage[6].pick_random(),player_master)
+									if ray4.get_collider().body_pos=="foot_R":
+										ray4.get_collider().hurt_event(shotgun_damage[7].pick_random(),player_master)
+									if ray4.get_collider().body_pos=="head":
+										ray4.get_collider().hurt_event(shotgun_damage[8].pick_random(),player_master)
+									if ray4.get_collider().body_pos=="shouder_L":
+										ray4.get_collider().hurt_event(shotgun_damage[9].pick_random(),player_master)
+									if ray4.get_collider().body_pos=="arm_L":
+										ray4.get_collider().hurt_event(shotgun_damage[10].pick_random(),player_master)
+									if ray4.get_collider().body_pos=="hand_L":
+										ray4.get_collider().hurt_event(shotgun_damage[11].pick_random(),player_master)
+									if ray4.get_collider().body_pos=="shouder_R":
+										ray4.get_collider().hurt_event(shotgun_damage[12].pick_random(),player_master)
+									if ray4.get_collider().body_pos=="arm_R":
+										ray4.get_collider().hurt_event(shotgun_damage[13].pick_random(),player_master)
+									if ray4.get_collider().body_pos=="hand_R":
+										ray4.get_collider().hurt_event(shotgun_damage[14].pick_random(),player_master)
+									ray4.queue_free()
 							else:
 								ray4.add_exception(ray4.get_collider())
 					elif ray4.get_collider().get_collision_layer()==1:
@@ -1047,6 +1332,40 @@ func bullet_main_func(weapon_type):
 										ray5.queue_free()
 									else:
 										ray5.add_exception(ray5.get_collider())
+								if player_master.scene_root.mode=="zombie":
+									player_master.player_3rd_hit_blood_event(ray5.get_collision_point(),"shotgun")
+									player_master.bullet_exp_event(ray5.get_collision_point(),false)
+									if ray5.get_collider().body_pos=="hip":
+										ray5.get_collider().hurt_event(shotgun_damage[0].pick_random(),player_master)
+									if ray5.get_collider().body_pos=="spine":
+										ray5.get_collider().hurt_event(shotgun_damage[1].pick_random(),player_master)
+									if ray5.get_collider().body_pos=="leg1_L":
+										ray5.get_collider().hurt_event(shotgun_damage[2].pick_random(),player_master)
+									if ray5.get_collider().body_pos=="leg2_L":
+										ray5.get_collider().hurt_event(shotgun_damage[3].pick_random(),player_master)
+									if ray5.get_collider().body_pos=="foot_L":
+										ray5.get_collider().hurt_event(shotgun_damage[4].pick_random(),player_master)
+									if ray5.get_collider().body_pos=="leg1_R":
+										ray5.get_collider().hurt_event(shotgun_damage[5].pick_random(),player_master)
+									if ray5.get_collider().body_pos=="leg2_R":
+										ray5.get_collider().hurt_event(shotgun_damage[6].pick_random(),player_master)
+									if ray5.get_collider().body_pos=="foot_R":
+										ray5.get_collider().hurt_event(shotgun_damage[7].pick_random(),player_master)
+									if ray5.get_collider().body_pos=="head":
+										ray5.get_collider().hurt_event(shotgun_damage[8].pick_random(),player_master)
+									if ray5.get_collider().body_pos=="shouder_L":
+										ray5.get_collider().hurt_event(shotgun_damage[9].pick_random(),player_master)
+									if ray5.get_collider().body_pos=="arm_L":
+										ray5.get_collider().hurt_event(shotgun_damage[10].pick_random(),player_master)
+									if ray5.get_collider().body_pos=="hand_L":
+										ray5.get_collider().hurt_event(shotgun_damage[11].pick_random(),player_master)
+									if ray5.get_collider().body_pos=="shouder_R":
+										ray5.get_collider().hurt_event(shotgun_damage[12].pick_random(),player_master)
+									if ray5.get_collider().body_pos=="arm_R":
+										ray5.get_collider().hurt_event(shotgun_damage[13].pick_random(),player_master)
+									if ray5.get_collider().body_pos=="hand_R":
+										ray5.get_collider().hurt_event(shotgun_damage[14].pick_random(),player_master)
+									ray5.queue_free()
 							else:
 								ray5.add_exception(ray5.get_collider())
 					elif ray5.get_collider().get_collision_layer()==1:
@@ -1139,6 +1458,40 @@ func bullet_main_func(weapon_type):
 										ray6.queue_free()
 									else:
 										ray6.add_exception(ray6.get_collider())
+								if player_master.scene_root.mode=="zombie":
+									player_master.player_3rd_hit_blood_event(ray6.get_collision_point(),"shotgun")
+									player_master.bullet_exp_event(ray6.get_collision_point(),false)
+									if ray6.get_collider().body_pos=="hip":
+										ray6.get_collider().hurt_event(shotgun_damage[0].pick_random(),player_master)
+									if ray6.get_collider().body_pos=="spine":
+										ray6.get_collider().hurt_event(shotgun_damage[1].pick_random(),player_master)
+									if ray6.get_collider().body_pos=="leg1_L":
+										ray6.get_collider().hurt_event(shotgun_damage[2].pick_random(),player_master)
+									if ray6.get_collider().body_pos=="leg2_L":
+										ray6.get_collider().hurt_event(shotgun_damage[3].pick_random(),player_master)
+									if ray6.get_collider().body_pos=="foot_L":
+										ray6.get_collider().hurt_event(shotgun_damage[4].pick_random(),player_master)
+									if ray6.get_collider().body_pos=="leg1_R":
+										ray6.get_collider().hurt_event(shotgun_damage[5].pick_random(),player_master)
+									if ray6.get_collider().body_pos=="leg2_R":
+										ray6.get_collider().hurt_event(shotgun_damage[6].pick_random(),player_master)
+									if ray6.get_collider().body_pos=="foot_R":
+										ray6.get_collider().hurt_event(shotgun_damage[7].pick_random(),player_master)
+									if ray6.get_collider().body_pos=="head":
+										ray6.get_collider().hurt_event(shotgun_damage[8].pick_random(),player_master)
+									if ray6.get_collider().body_pos=="shouder_L":
+										ray6.get_collider().hurt_event(shotgun_damage[9].pick_random(),player_master)
+									if ray6.get_collider().body_pos=="arm_L":
+										ray6.get_collider().hurt_event(shotgun_damage[10].pick_random(),player_master)
+									if ray6.get_collider().body_pos=="hand_L":
+										ray6.get_collider().hurt_event(shotgun_damage[11].pick_random(),player_master)
+									if ray6.get_collider().body_pos=="shouder_R":
+										ray6.get_collider().hurt_event(shotgun_damage[12].pick_random(),player_master)
+									if ray6.get_collider().body_pos=="arm_R":
+										ray6.get_collider().hurt_event(shotgun_damage[13].pick_random(),player_master)
+									if ray6.get_collider().body_pos=="hand_R":
+										ray6.get_collider().hurt_event(shotgun_damage[14].pick_random(),player_master)
+									ray6.queue_free()
 							else:
 								ray6.add_exception(ray6.get_collider())
 					elif ray6.get_collider().get_collision_layer()==1:
@@ -1231,6 +1584,40 @@ func bullet_main_func(weapon_type):
 										ray7.queue_free()
 									else:
 										ray7.add_exception(ray7.get_collider())
+								if player_master.scene_root.mode=="zombie":
+									player_master.player_3rd_hit_blood_event(ray7.get_collision_point(),"shotgun")
+									player_master.bullet_exp_event(ray7.get_collision_point(),false)
+									if ray7.get_collider().body_pos=="hip":
+										ray7.get_collider().hurt_event(shotgun_damage[0].pick_random(),player_master)
+									if ray7.get_collider().body_pos=="spine":
+										ray7.get_collider().hurt_event(shotgun_damage[1].pick_random(),player_master)
+									if ray7.get_collider().body_pos=="leg1_L":
+										ray7.get_collider().hurt_event(shotgun_damage[2].pick_random(),player_master)
+									if ray7.get_collider().body_pos=="leg2_L":
+										ray7.get_collider().hurt_event(shotgun_damage[3].pick_random(),player_master)
+									if ray7.get_collider().body_pos=="foot_L":
+										ray7.get_collider().hurt_event(shotgun_damage[4].pick_random(),player_master)
+									if ray7.get_collider().body_pos=="leg1_R":
+										ray7.get_collider().hurt_event(shotgun_damage[5].pick_random(),player_master)
+									if ray7.get_collider().body_pos=="leg2_R":
+										ray7.get_collider().hurt_event(shotgun_damage[6].pick_random(),player_master)
+									if ray7.get_collider().body_pos=="foot_R":
+										ray7.get_collider().hurt_event(shotgun_damage[7].pick_random(),player_master)
+									if ray7.get_collider().body_pos=="head":
+										ray7.get_collider().hurt_event(shotgun_damage[8].pick_random(),player_master)
+									if ray7.get_collider().body_pos=="shouder_L":
+										ray7.get_collider().hurt_event(shotgun_damage[9].pick_random(),player_master)
+									if ray7.get_collider().body_pos=="arm_L":
+										ray7.get_collider().hurt_event(shotgun_damage[10].pick_random(),player_master)
+									if ray7.get_collider().body_pos=="hand_L":
+										ray7.get_collider().hurt_event(shotgun_damage[11].pick_random(),player_master)
+									if ray7.get_collider().body_pos=="shouder_R":
+										ray7.get_collider().hurt_event(shotgun_damage[12].pick_random(),player_master)
+									if ray7.get_collider().body_pos=="arm_R":
+										ray7.get_collider().hurt_event(shotgun_damage[13].pick_random(),player_master)
+									if ray7.get_collider().body_pos=="hand_R":
+										ray7.get_collider().hurt_event(shotgun_damage[14].pick_random(),player_master)
+									ray7.queue_free()
 							else:
 								ray7.add_exception(ray7.get_collider())
 					elif ray7.get_collider().get_collision_layer()==1:
@@ -1323,6 +1710,40 @@ func bullet_main_func(weapon_type):
 										ray8.queue_free()
 									else:
 										ray8.add_exception(ray8.get_collider())
+								if player_master.scene_root.mode=="zombie":
+									player_master.player_3rd_hit_blood_event(ray8.get_collision_point(),"shotgun")
+									player_master.bullet_exp_event(ray8.get_collision_point(),false)
+									if ray8.get_collider().body_pos=="hip":
+										ray8.get_collider().hurt_event(shotgun_damage[0].pick_random(),player_master)
+									if ray8.get_collider().body_pos=="spine":
+										ray8.get_collider().hurt_event(shotgun_damage[1].pick_random(),player_master)
+									if ray8.get_collider().body_pos=="leg1_L":
+										ray8.get_collider().hurt_event(shotgun_damage[2].pick_random(),player_master)
+									if ray8.get_collider().body_pos=="leg2_L":
+										ray8.get_collider().hurt_event(shotgun_damage[3].pick_random(),player_master)
+									if ray8.get_collider().body_pos=="foot_L":
+										ray8.get_collider().hurt_event(shotgun_damage[4].pick_random(),player_master)
+									if ray8.get_collider().body_pos=="leg1_R":
+										ray8.get_collider().hurt_event(shotgun_damage[5].pick_random(),player_master)
+									if ray8.get_collider().body_pos=="leg2_R":
+										ray8.get_collider().hurt_event(shotgun_damage[6].pick_random(),player_master)
+									if ray8.get_collider().body_pos=="foot_R":
+										ray8.get_collider().hurt_event(shotgun_damage[7].pick_random(),player_master)
+									if ray8.get_collider().body_pos=="head":
+										ray8.get_collider().hurt_event(shotgun_damage[8].pick_random(),player_master)
+									if ray8.get_collider().body_pos=="shouder_L":
+										ray8.get_collider().hurt_event(shotgun_damage[9].pick_random(),player_master)
+									if ray8.get_collider().body_pos=="arm_L":
+										ray8.get_collider().hurt_event(shotgun_damage[10].pick_random(),player_master)
+									if ray8.get_collider().body_pos=="hand_L":
+										ray8.get_collider().hurt_event(shotgun_damage[11].pick_random(),player_master)
+									if ray8.get_collider().body_pos=="shouder_R":
+										ray8.get_collider().hurt_event(shotgun_damage[12].pick_random(),player_master)
+									if ray8.get_collider().body_pos=="arm_R":
+										ray8.get_collider().hurt_event(shotgun_damage[13].pick_random(),player_master)
+									if ray8.get_collider().body_pos=="hand_R":
+										ray8.get_collider().hurt_event(shotgun_damage[14].pick_random(),player_master)
+									ray8.queue_free()
 							else:
 								ray8.add_exception(ray8.get_collider())
 					elif ray8.get_collider().get_collision_layer()==1:
@@ -1415,6 +1836,40 @@ func bullet_main_func(weapon_type):
 										ray9.queue_free()
 									else:
 										ray9.add_exception(ray9.get_collider())
+								if player_master.scene_root.mode=="zombie":
+									player_master.player_3rd_hit_blood_event(ray9.get_collision_point(),"shotgun")
+									player_master.bullet_exp_event(ray9.get_collision_point(),false)
+									if ray9.get_collider().body_pos=="hip":
+										ray9.get_collider().hurt_event(shotgun_damage[0].pick_random(),player_master)
+									if ray9.get_collider().body_pos=="spine":
+										ray9.get_collider().hurt_event(shotgun_damage[1].pick_random(),player_master)
+									if ray9.get_collider().body_pos=="leg1_L":
+										ray9.get_collider().hurt_event(shotgun_damage[2].pick_random(),player_master)
+									if ray9.get_collider().body_pos=="leg2_L":
+										ray9.get_collider().hurt_event(shotgun_damage[3].pick_random(),player_master)
+									if ray9.get_collider().body_pos=="foot_L":
+										ray9.get_collider().hurt_event(shotgun_damage[4].pick_random(),player_master)
+									if ray9.get_collider().body_pos=="leg1_R":
+										ray9.get_collider().hurt_event(shotgun_damage[5].pick_random(),player_master)
+									if ray9.get_collider().body_pos=="leg2_R":
+										ray9.get_collider().hurt_event(shotgun_damage[6].pick_random(),player_master)
+									if ray9.get_collider().body_pos=="foot_R":
+										ray9.get_collider().hurt_event(shotgun_damage[7].pick_random(),player_master)
+									if ray9.get_collider().body_pos=="head":
+										ray9.get_collider().hurt_event(shotgun_damage[8].pick_random(),player_master)
+									if ray9.get_collider().body_pos=="shouder_L":
+										ray9.get_collider().hurt_event(shotgun_damage[9].pick_random(),player_master)
+									if ray9.get_collider().body_pos=="arm_L":
+										ray9.get_collider().hurt_event(shotgun_damage[10].pick_random(),player_master)
+									if ray9.get_collider().body_pos=="hand_L":
+										ray9.get_collider().hurt_event(shotgun_damage[11].pick_random(),player_master)
+									if ray9.get_collider().body_pos=="shouder_R":
+										ray9.get_collider().hurt_event(shotgun_damage[12].pick_random(),player_master)
+									if ray9.get_collider().body_pos=="arm_R":
+										ray9.get_collider().hurt_event(shotgun_damage[13].pick_random(),player_master)
+									if ray9.get_collider().body_pos=="hand_R":
+										ray9.get_collider().hurt_event(shotgun_damage[14].pick_random(),player_master)
+									ray9.queue_free()
 							else:
 								ray9.add_exception(ray9.get_collider())
 					elif ray9.get_collider().get_collision_layer()==1:
@@ -1522,6 +1977,43 @@ func bullet_main_func(weapon_type):
 										sub_objects[i].queue_free()
 								else:
 									self.add_exception(self.get_collider())
+							if player_master.scene_root.mode=="zombie":
+								player_master.player_3rd_hit_blood_event(get_collision_point(),"machine_gun")
+								player_master.bullet_exp_event(get_collision_point(),false)
+								if self.get_collider().body_pos=="hip":
+									self.get_collider().hurt_event(machine_gun_damage[0].pick_random(),player_master)
+								if self.get_collider().body_pos=="spine":
+									self.get_collider().hurt_event(machine_gun_damage[1].pick_random(),player_master)
+								if self.get_collider().body_pos=="leg1_L":
+									self.get_collider().hurt_event(machine_gun_damage[2].pick_random(),player_master)
+								if self.get_collider().body_pos=="leg2_L":
+									self.get_collider().hurt_event(machine_gun_damage[3].pick_random(),player_master)
+								if self.get_collider().body_pos=="foot_L":
+									self.get_collider().hurt_event(machine_gun_damage[4].pick_random(),player_master)
+								if self.get_collider().body_pos=="leg1_R":
+									self.get_collider().hurt_event(machine_gun_damage[5].pick_random(),player_master)
+								if self.get_collider().body_pos=="leg2_R":
+									self.get_collider().hurt_event(machine_gun_damage[6].pick_random(),player_master)
+								if self.get_collider().body_pos=="foot_R":
+									self.get_collider().hurt_event(machine_gun_damage[7].pick_random(),player_master)
+								if self.get_collider().body_pos=="head":
+									self.get_collider().hurt_event(machine_gun_damage[8].pick_random(),player_master)
+								if self.get_collider().body_pos=="shouder_L":
+									self.get_collider().hurt_event(machine_gun_damage[9].pick_random(),player_master)
+								if self.get_collider().body_pos=="arm_L":
+									self.get_collider().hurt_event(machine_gun_damage[10].pick_random(),player_master)
+								if self.get_collider().body_pos=="hand_L":
+									self.get_collider().hurt_event(machine_gun_damage[11].pick_random(),player_master)
+								if self.get_collider().body_pos=="shouder_R":
+									self.get_collider().hurt_event(machine_gun_damage[12].pick_random(),player_master)
+								if self.get_collider().body_pos=="arm_R":
+									self.get_collider().hurt_event(machine_gun_damage[13].pick_random(),player_master)
+								if self.get_collider().body_pos=="hand_R":
+									self.get_collider().hurt_event(machine_gun_damage[14].pick_random(),player_master)
+							
+								self.queue_free()
+								for i in range(sub_objects.size()):
+									sub_objects[i].queue_free()
 						else:
 							self.add_exception(self.get_collider())
 				elif self.get_collider().get_collision_layer()==1:

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b8es72auxhche"
 path.s3tc="res://.godot/imported/armor_shoes_Normal_OpenGL.png-f3c6fdec204939a393a5cf99b04c455a.s3tc.ctex"
+path.etc2="res://.godot/imported/armor_shoes_Normal_OpenGL.png-f3c6fdec204939a393a5cf99b04c455a.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/player/blue/low_512/armor_shoes_Normal_OpenGL.png"
-dest_files=["res://.godot/imported/armor_shoes_Normal_OpenGL.png-f3c6fdec204939a393a5cf99b04c455a.s3tc.ctex"]
+dest_files=["res://.godot/imported/armor_shoes_Normal_OpenGL.png-f3c6fdec204939a393a5cf99b04c455a.s3tc.ctex", "res://.godot/imported/armor_shoes_Normal_OpenGL.png-f3c6fdec204939a393a5cf99b04c455a.etc2.ctex"]
 
 [params]
 

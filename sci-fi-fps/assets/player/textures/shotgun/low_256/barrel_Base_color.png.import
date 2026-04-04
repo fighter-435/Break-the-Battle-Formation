@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cm1m1wlu5lfka"
 path.s3tc="res://.godot/imported/barrel_Base_color.png-6bbd4ad7a17e7ba8554626f2892f3a94.s3tc.ctex"
+path.etc2="res://.godot/imported/barrel_Base_color.png-6bbd4ad7a17e7ba8554626f2892f3a94.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/player/textures/shotgun/low_256/barrel_Base_color.png"
-dest_files=["res://.godot/imported/barrel_Base_color.png-6bbd4ad7a17e7ba8554626f2892f3a94.s3tc.ctex"]
+dest_files=["res://.godot/imported/barrel_Base_color.png-6bbd4ad7a17e7ba8554626f2892f3a94.s3tc.ctex", "res://.godot/imported/barrel_Base_color.png-6bbd4ad7a17e7ba8554626f2892f3a94.etc2.ctex"]
 
 [params]
 
