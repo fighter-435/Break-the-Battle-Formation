@@ -913,7 +913,7 @@ anchor_bottom = 0.5
 offset_left = -192.0
 offset_top = 165.0
 offset_right = 192.0
-offset_bottom = 324.00174
+offset_bottom = 324.00192
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("4_qncuu")
@@ -930,7 +930,7 @@ anchor_bottom = 0.5
 offset_left = -192.0
 offset_top = 165.0
 offset_right = 192.0
-offset_bottom = 324.00174
+offset_bottom = 324.00192
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("5_0yyb1")
@@ -1868,6 +1868,7 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_0hr04")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_uv6bf")
 theme_override_styles/hover = SubResource("StyleBoxFlat_0yyb1")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_385kf")
+text = "OK"
 
 [node name="VSeparator2" type="VSeparator" parent="user_first_login/MarginContainer/VBoxContainer" unique_id=610032424]
 custom_minimum_size = Vector2(0, 33.665)
